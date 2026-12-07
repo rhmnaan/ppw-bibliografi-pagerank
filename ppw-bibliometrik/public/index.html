@@ -223,7 +223,7 @@
 
 <div class="wrap hero">
   <span class="eyebrow">● UAS Pencarian &amp; Penambangan Web</span>
-  <h1>Citation Network Explorer:<br><span>Analisis Bibliografi Berbasis Graf</span></h1>
+  <h1>Citation Network Explorer:<br><span>Analisis Bibliometrik Berbasis Graf</span></h1>
   <p>Crawling paper dari <b>OpenAlex</b> dan <b>Scopus</b> beserta daftar referensinya dengan kedalaman 1, lalu dibentuk graf untuk melihat
      <b>sitasi langsung</b>, <b>ko-sitasi</b>, <b>kopling bibliografis</b>, dan <b>link analysis (PageRank)</b>.</p>
 </div>
@@ -289,7 +289,7 @@
 <!-- =============================================================== KONSEP -->
 <section id="tentang">
   <div class="sh"><span class="no">02</span><h2>Apa ini dan untuk apa?</h2></div>
-  <p class="lead">Setiap paper punya <b>bibliografi</b> (daftar pustaka), jadi satu paper bisa punya puluhan referensi. <b>Analisis bibliografi</b>
+  <p class="lead">Setiap paper punya <b>bibliografi</b> (daftar pustaka), jadi satu paper bisa punya puluhan referensi. <b>Analisis bibliometrik</b>
     tidak membaca isi paper, tetapi menghitung pola keterhubungan lewat daftar pustaka itu. Hasilnya berbentuk graf dan membantu
     <i>Systematic Literature Review</i> (SLR) menemukan karya kunci, kelompok tema, dan studi yang terlewat.</p>
   <div class="grid g4">
@@ -448,7 +448,7 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/force-graph@1.43.5/dist/force-graph.min.js"></script>
 <script>
-const API_BASE = window.API_BASE || (location.pathname.startsWith("/bibliografi") ? "/bibliografi" : "");
+const API_BASE = window.API_BASE || (location.pathname.startsWith("/bibliometrik") ? "/bibliometrik" : "");
 const TAU = Math.PI * 2;
 const C = { paper: "#ff5ca8", ref2: "#ffd54a", ref1: "#8aa0b5", coc: "#ffd54a", cpl: "#4fd1ff", direct: "#ff5ca8", out: "#7cf2ff", in: "#ffb454" };
 const BLOCK_C = ["#ff5ca8", "#4fd1ff", "#7cf29a", "#ffd54a", "#b794f6"];
@@ -938,7 +938,7 @@ function showPreset() {
 }
 $("preset").onchange = showPreset;
 $("reset").onclick = () => { D = SAVED; fillPresets(); render(); $("status").className = "muted"; $("status").textContent = "Menampilkan data tersimpan."; };
-$("dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(D, null, 2)], { type: "application/json" })); a.download = "bibliografi.json"; a.click(); };
+$("dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(D, null, 2)], { type: "application/json" })); a.download = "bibliometrik.json"; a.click(); };
 
 fetch(API_BASE + "/data.json").then(r => r.json()).then(j => {
   SAVED = D = j; $("n").value = j.meta.n; fillPresets(); render();

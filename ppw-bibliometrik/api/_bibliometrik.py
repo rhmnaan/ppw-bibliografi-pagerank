@@ -1,5 +1,5 @@
 # =============================================================================
-# _bibliografi.py — inti crawling + analisis bibliografi berbasis graf
+# _bibliometrik.py — inti crawling + analisis bibliometrik berbasis graf
 #
 # Fungsi dasarnya diambil dari sitasi_graph.py (paket SLR) lalu disederhanakan:
 # referensi tidak dibaca dari PDF, tetapi langsung dari OpenAlex berdasarkan DOI,

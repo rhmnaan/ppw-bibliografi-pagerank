@@ -1,4 +1,4 @@
-# PPW: Analisis Bibliografi Berbasis Graf
+# PPW: Analisis Bibliometrik Berbasis Graf
 
 Tugas UAS Pencarian & Penambangan Web. Program ini melakukan crawling paper dari [OpenAlex](https://openalex.org)
 dan **Scopus**, lalu daftar referensinya dengan **kedalaman 1**, lalu membangun graf sitasi, ko-sitasi, dan kopling
@@ -41,7 +41,7 @@ Untuk menambah kueri, salin salah satu blok di `api/_kueri.py`.
 
 | File | Isi |
 | --- | --- |
-| `api/_bibliografi.py` | Inti crawling + analisis. Fungsi `norm_doi`, `squash`, `OpenAlex`, `oa_record`, perhitungan ko-sitasi dan kopling diadaptasi dari `sitasi_graph.py` |
+| `api/_bibliometrik.py` | Inti crawling + analisis. Fungsi `norm_doi`, `squash`, `OpenAlex`, `oa_record`, perhitungan ko-sitasi dan kopling diadaptasi dari `sitasi_graph.py` |
 | `api/_kueri.py` | Preset kata kunci (backend) |
 | `api/index.py` | Backend FastAPI: `POST /api/crawl` (pilih preset), `GET /api/kueri`, `GET /api/health` |
 | `crawl_lokal.py` | Crawling dari laptop → `public/data.json` + CSV di `hasil/` |
