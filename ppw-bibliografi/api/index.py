@@ -16,10 +16,10 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _bibliometrik import DEFAULT_N, MAX_N, crawl_and_analyze  # noqa: E402
+from _bibliografi import DEFAULT_N, MAX_N, crawl_and_analyze  # noqa: E402
 from _kueri import DEFAULT_PRESET, KUERI, daftar_preset  # noqa: E402
 
-app = FastAPI(title="PPW Analisis Bibliometrik Berbasis Graf")
+app = FastAPI(title="PPW Analisis Bibliografi Berbasis Graf")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
 

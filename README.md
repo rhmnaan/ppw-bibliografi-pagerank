@@ -6,14 +6,14 @@ Repositori ini berisi **dua aplikasi web** untuk tugas mata kuliah **Pencarian d
 
 | Aplikasi | Folder | URL (via Nginx) | Deskripsi |
 | --- | --- | --- | --- |
-| **Analisis Bibliometrik Berbasis Graf** | `ppw-bibliometrik/` | `/bibliometrik/` | Crawling paper dari OpenAlex + Scopus (kedalaman 1), membangun graf sitasi, ko-sitasi, kopling bibliografis, lalu menghitung PageRank. |
+| **Analisis Bibliografi Berbasis Graf** | `ppw-bibliografi/` | `/bibliografi/` | Crawling paper dari OpenAlex + Scopus (kedalaman 1), membangun graf sitasi, ko-sitasi, kopling bibliografis, lalu menghitung PageRank. |
 | **Crawler + PageRank** | `ppw-pagerank/` | `/pagerank/` | Crawler website secara snowball per level sampai kedalaman tertentu, membentuk graf link, lalu menghitung PageRank top 10 halaman. |
 
-Seluruh akses lewat **satu port publik `9006`** yang dilayani **Nginx**. Kedua aplikasi tetap terpisah di jaringan internal Docker (masing-masing port internal `8000`). Setelah `docker compose up`:
+Seluruh akses lewat **satu port publik `9007`** yang dilayani **Nginx**. Kedua aplikasi tetap terpisah di jaringan internal Docker (masing-masing port internal `8000`). Setelah `docker compose up`:
 
-- Portal (pemilih aplikasi) → http://localhost:9006/
-- Bibliometrik → http://localhost:9006/bibliometrik/
-- PageRank → http://localhost:9006/pagerank/
+- Portal (pemilih aplikasi) → http://localhost:9007/
+- Bibliografi → http://localhost:9007/bibliografi/
+- PageRank → http://localhost:9007/pagerank/
 
 ## Struktur Folder
 
@@ -22,14 +22,14 @@ Deploy/
 ├── docker-compose.yml        # Menjalankan kedua aplikasi + Nginx
 ├── README.md                 # Dokumen ini
 ├── nginx/
-│   └── nginx.conf            # Reverse proxy: /bibliometrik/ & /pagerank/ → 9006
+│   └── nginx.conf            # Reverse proxy: /bibliografi/ & /pagerank/ → 9007
 ├── portal/
 │   └── index.html            # Halaman pemilih di root (/)
 │
-├── ppw-bibliometrik/
+├── ppw-bibliografi/
 │   ├── api/
 │   │   ├── index.py          # Backend FastAPI (endpoint crawl, kueri, health)
-│   │   ├── _bibliometrik.py  # Inti crawling + analisis graf
+│   │   ├── _bibliografi.py  # Inti crawling + analisis graf
 │   │   └── _kueri.py         # Preset kata kunci pencarian (backend)
 │   ├── public/
 │   │   ├── index.html        # Website (graf interaktif force-graph + d3)
@@ -57,23 +57,23 @@ Prasyarat: **Docker** dan **Docker Compose** sudah terpasang.
 docker compose up --build
 ```
 
-Lalu buka http://localhost:9006/ (portal) atau langsung ke subpath aplikasi. Hentikan dengan `Ctrl+C`, atau jalankan di latar belakang:
+Lalu buka http://localhost:9007/ (portal) atau langsung ke subpath aplikasi. Hentikan dengan `Ctrl+C`, atau jalankan di latar belakang:
 
 ```bash
 docker compose up --build -d
 docker compose down
 ```
 
-Hanya layanan **Nginx** yang membuka port publik (`9006`); `ppw-bibliometrik` dan `ppw-pagerank` tidak diekspos langsung.
+Hanya layanan **Nginx** yang membuka port publik (`9007`); `ppw-bibliografi` dan `ppw-pagerank` tidak diekspos langsung.
 
 ## Menjalankan Tanpa Docker (lokal)
 
 Setiap aplikasi bisa dijalankan sendiri-sendiri dengan Python (disarankan PowerShell di Windows).
 
-### ppw-bibliometrik
+### ppw-bibliografi
 
 ```powershell
-cd ppw-bibliometrik
+cd ppw-bibliografi
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -102,7 +102,7 @@ Buka http://localhost:8000.
 
 ## Ringkasan Alur Tiap Aplikasi
 
-### 1. Analisis Bibliometrik
+### 1. Analisis Bibliografi
 
 1. **Kueri** — kata kunci topik skripsi (AND/OR) yang tersimpan sebagai preset di `api/_kueri.py`.
 2. **Crawling kedalaman 0** — cari paper di OpenAlex **dan** Scopus, gabung, lalu buang duplikat berdasarkan DOI.
@@ -134,7 +134,7 @@ Endpoint backend:
 
 ## Variabel Lingkungan
 
-Aplikasi bibliometrik mendukung variabel berikut (opsional):
+Aplikasi bibliografi mendukung variabel berikut (opsional):
 
 | Variabel | Fungsi |
 | --- | --- |
@@ -156,15 +156,15 @@ $env:SCOPUS_API_KEY="key_elsevier_anda"
 docker compose up --build -d
 ```
 
-Satu port publik `9006` dilayani Nginx dengan pembagian path:
+Satu port publik `9007` dilayani Nginx dengan pembagian path:
 
 | URL | Diteruskan ke |
 | --- | --- |
-| `http://IP-SERVER:9006/` | Portal (pemilih aplikasi) |
-| `http://IP-SERVER:9006/bibliometrik/` | `ppw-bibliometrik:8000` |
-| `http://IP-SERVER:9006/pagerank/` | `ppw-pagerank:8000` |
+| `http://IP-SERVER:9007/` | Portal (pemilih aplikasi) |
+| `http://IP-SERVER:9007/bibliografi/` | `ppw-bibliografi:8000` |
+| `http://IP-SERVER:9007/pagerank/` | `ppw-pagerank:8000` |
 
-Konfigurasi proxy ada di `nginx/nginx.conf`. Prefix `/bibliometrik/` dan `/pagerank/` di-strip saat diteruskan ke container, sedangkan root path diberikan ke **Uvicorn** lewat environment `UVICORN_ROOT_PATH` (bukan lagi parameter `FastAPI(root_path=...)` yang sudah deprecated) agar `/docs` dan OpenAPI tetap benar di bawah subpath.
+Konfigurasi proxy ada di `nginx/nginx.conf`. Prefix `/bibliografi/` dan `/pagerank/` di-strip saat diteruskan ke container, sedangkan root path diberikan ke **Uvicorn** lewat environment `UVICORN_ROOT_PATH` (bukan lagi parameter `FastAPI(root_path=...)` yang sudah deprecated) agar `/docs` dan OpenAPI tetap benar di bawah subpath.
 
 ### Vercel
 
@@ -172,7 +172,7 @@ Kedua folder memiliki `vercel.json` dan bisa di-deploy terpisah:
 
 1. Push repo ke GitHub.
 2. Di [vercel.com](https://vercel.com) pilih **Add New → Project → Import** repo.
-3. Atur **Root Directory** ke `ppw-bibliometrik` atau `ppw-pagerank`.
+3. Atur **Root Directory** ke `ppw-bibliografi` atau `ppw-pagerank`.
 4. Isi Environment Variables (`OPENALEX_API_KEY`, `SCOPUS_API_KEY`) bila perlu, lalu **Deploy**.
 
 Atau lewat CLI dari dalam folder aplikasi: `vercel` (preview) / `vercel --prod`.

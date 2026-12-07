@@ -28,7 +28,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE / "api"))
 
-from _bibliometrik import DEFAULT_N, crawl_and_analyze  # noqa: E402
+from _bibliografi import DEFAULT_N, crawl_and_analyze  # noqa: E402
 from _kueri import DEFAULT_PRESET, KUERI  # noqa: E402
 
 
