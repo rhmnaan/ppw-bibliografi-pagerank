@@ -14,3 +14,5 @@ __pycache__/
 .mypy_cache/
 .DS_Store
 "@ | Set-Content .gitignore
+**/__pycache__/
+*.py[cod]
