@@ -1,0 +1,938 @@
+﻿kode_paper,doi_paper,ref_id,ref_doi,ref_judul,ref_tahun,jumlah_paper_pengutip
+P01,10.53339/aimdr.2023.9.3.28,W1529292861,10.1108/jd-06-2012-0078,A classification scheme for content analyses of YouTube video comments,2013,1
+P01,10.53339/aimdr.2023.9.3.28,W1969396793,10.1016/j.yebeh.2010.02.004,YouTube: A gauge of public perception and awareness surrounding epilepsy,2010,1
+P01,10.53339/aimdr.2023.9.3.28,W1991032455,10.1001/jama.298.21.2482,YouTube as a Source of Information on Immunization: A Content Analysis,2007,1
+P01,10.53339/aimdr.2023.9.3.28,W2018223244,10.1007/s00276-012-0935-x,Can “YouTube” help students in learning surface anatomy?,2012,1
+P01,10.53339/aimdr.2023.9.3.28,W2047716649,10.1016/j.yebeh.2014.06.003,YouTube as a potential learning tool to help distinguish tonic–clonic seizures from nonepileptic attacks,2014,1
+P01,10.53339/aimdr.2023.9.3.28,W2056736776,10.1016/j.aanat.2010.05.005,A multimedia approach for teaching human embryology: Development and evaluation of a methodology,2010,1
+P01,10.53339/aimdr.2023.9.3.28,W2102892407,10.2196/ijmr.2465,Identifying Measures Used for Assessing Quality of YouTube Videos with Patient Health Information: A Review of Current Literature,2013,1
+P01,10.53339/aimdr.2023.9.3.28,W2103873596,,Assessment in medical education: evolving perspectives and contemporary trends.,2012,1
+P01,10.53339/aimdr.2023.9.3.28,W2618332468,10.1016/j.acra.2017.03.018,Use of Hyperlinks in PowerPoint Presentations as an Educational Tool,2017,1
+P01,10.53339/aimdr.2023.9.3.28,W2893621778,10.1016/j.compedu.2018.09.003,Modelling and statistical analysis of YouTube's educational videos: A channel Owner's perspective,2018,1
+P01,10.53339/aimdr.2023.9.3.28,W2897298014,10.1109/tip.2018.2875363,Online Data Organizer: Micro-Video Categorization by Structure-Guided Multimodal Dictionary Learning,2018,1
+P01,10.53339/aimdr.2023.9.3.28,W2971640505,10.1007/s41870-019-00338-2,"A method for video categorization by analyzing text, audio, and frames",2019,1
+P01,10.53339/aimdr.2023.9.3.28,W3215092760,10.3390/healthcare9111579,Deep Learning Approaches to Automated Video Classification of Upper Limb Tension Test,2021,1
+P01,10.53339/aimdr.2023.9.3.28,W4200509672,10.1093/jbcr/irab231,A Survey of YouTube Videos as a Source of Useful/Unuseful Information in the Field of the Prevention and Management of Burn Injuries: A Cross-sectional Analysis of the English Language Content,2021,1
+P01,10.53339/aimdr.2023.9.3.28,W4220714467,10.3390/ijerph19063732,Variables Influencing Professors’ Adaptation to Digital Learning Environments during the COVID-19 Pandemic,2022,1
+P01,10.53339/aimdr.2023.9.3.28,W4280492063,10.1186/s12909-022-03446-z,Is YouTube a reliable source of health-related information? A systematic review,2022,1
+P02,10.1016/j.osnem.2026.100345,W1614298861,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,2013,2
+P02,10.1016/j.osnem.2026.100345,W1936349616,10.1007/978-3-642-36973-5_4,Exploiting User Comments for Audio-Visual Content Indexing and Retrieval,2013,1
+P02,10.1016/j.osnem.2026.100345,W1970191301,10.1145/2009916.2010028,Improved video categorization from text metadata and user comments,2011,2
+P02,10.1016/j.osnem.2026.100345,W2133564696,10.48550/arxiv.1409.0473,Neural Machine Translation by Jointly Learning to Align and Translate,2014,1
+P02,10.1016/j.osnem.2026.100345,W2148143831,10.1613/jair.953,SMOTE: Synthetic Minority Over-sampling Technique,2002,1
+P02,10.1016/j.osnem.2026.100345,W2159981908,,Rumor has it: Identifying Misinformation in Microblogs,2011,1
+P02,10.1016/j.osnem.2026.100345,W2250539671,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,2014,2
+P02,10.1016/j.osnem.2026.100345,W2516338333,10.18653/v1/w16-0802,Fake News or Truth? Using Satirical Cues to Detect Potentially Misleading News,2016,1
+P02,10.1016/j.osnem.2026.100345,W2582561810,10.1257/jep.31.2.211,Social Media and Fake News in the 2016 Election,2017,1
+P02,10.1016/j.osnem.2026.100345,W2597655663,10.48550/arxiv.1703.03130,A Structured Self-attentive Sentence Embedding,2017,1
+P02,10.1016/j.osnem.2026.100345,W2610561411,10.1016/j.chb.2017.05.007,The effects of news consumption via social media and news information overload on perceptions of journalistic norms and practices,2017,1
+P02,10.1016/j.osnem.2026.100345,W2740560510,10.18653/v1/p17-2102,Separating Facts from Fiction: Linguistic Models to Classify Suspicious and Trusted News Posts on Twitter,2017,1
+P02,10.1016/j.osnem.2026.100345,W2742330194,10.1145/3137597.3137600,Fake News Detection on Social Media: A Data Mining Perspective,2017,1
+P02,10.1016/j.osnem.2026.100345,W2749784378,10.48550/arxiv.1708.07104,Automatic Detection of Fake News,2017,1
+P02,10.1016/j.osnem.2026.100345,W2767300949,10.1145/3136755.3136788,Text based user comments as a signal for automatic language identification of online videos,2017,1
+P02,10.1016/j.osnem.2026.100345,W2792307011,10.1038/s41467-018-07761-2,Influence of fake news in Twitter during the 2016 US presidential election,2019,1
+P02,10.1016/j.osnem.2026.100345,W2792312695,10.1080/21645515.2018.1454572,Misinformation on vaccination: A quantitative analysis of YouTube videos,2018,1
+P02,10.1016/j.osnem.2026.100345,W2808554530,10.48550/arxiv.1806.05180,A Retrospective Analysis of the Fake News Challenge Stance Detection Task,2018,1
+P02,10.1016/j.osnem.2026.100345,W2845859134,,Attending Sentences to detect Satirical Fake News.,2018,1
+P02,10.1016/j.osnem.2026.100345,W2890523554,10.23919/fruct.2018.8468301,Automatic Online Fake News Detection Combining Content and Social Signals,2018,1
+P02,10.1016/j.osnem.2026.100345,W2890801081,10.18653/v1/d18-1003,DeClarE: Debunking Fake News and False Claims using Evidence-Aware Deep Learning,2018,1
+P02,10.1016/j.osnem.2026.100345,W2898510718,10.1109/asonam.2018.8508766,Analyzing Disinformation and Crowd Manipulation Tactics on YouTube,2018,1
+P02,10.1016/j.osnem.2026.100345,W2908399705,10.1513/annalsats.201809-644oc,YouTube Videos as a Source of Misinformation on Idiopathic Pulmonary Fibrosis,2019,1
+P02,10.1016/j.osnem.2026.100345,W2910027323,10.1126/sciadv.aau4586,Less than you think: Prevalence and predictors of fake news dissemination on Facebook,2019,1
+P02,10.1016/j.osnem.2026.100345,W2934222232,10.1109/jec-ecc.2018.8679539,A Text Classifier Using Weighted Average Word Embedding,2018,1
+P02,10.1016/j.osnem.2026.100345,W2944851425,10.1162/neco_a_01199,A Review of Recurrent Neural Networks: LSTM Cells and Network Architectures,2019,1
+P02,10.1016/j.osnem.2026.100345,W2950720493,10.18653/v1/p19-1498,Tree LSTMs with Convolution Units to Predict Stance and Rumor Veracity in Social Media Conversations,2019,1
+P02,10.1016/j.osnem.2026.100345,W2953559754,10.1609/icwsm.v13i01.3229,Bias Misperceived:The Role of Partisanship and Misinformation in YouTube Comment Moderation,2019,1
+P02,10.1016/j.osnem.2026.100345,W2963341956,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2019,4
+P02,10.1016/j.osnem.2026.100345,W2963567867,10.17863/cam.78745,"Automated Fact Checking: Task formulations, methods and future directions",2018,1
+P02,10.1016/j.osnem.2026.100345,W2972722028,10.18653/v1/d19-5012,Neural Architectures for Fine-Grained Propaganda Detection in News,2019,1
+P02,10.1016/j.osnem.2026.100345,W2987229106,10.18653/v1/d19-5008,"Rumor Detection on Social Media: Datasets, Methods and Opportunities",2019,1
+P02,10.1016/j.osnem.2026.100345,W2994507840,,"Custodians of the Internet: Platforms, Content Moderation, and the Hidden Decisions That Shape Social Media",2018,1
+P02,10.1016/j.osnem.2026.100345,W3016317684,10.1136/bmjgh-2020-002604,YouTube as a source of information on COVID-19: a pandemic of misinformation?,2020,1
+P02,10.1016/j.osnem.2026.100345,W3031696893,10.1109/tnnls.2020.3019893,Attention in Natural Language Processing,2020,1
+P02,10.1016/j.osnem.2026.100345,W3032474305,10.1145/3392854,Measuring Misinformation in Video Search Platforms: An Audit Study on YouTube,2020,1
+P02,10.1016/j.osnem.2026.100345,W3032981809,10.5210/fm.v25i6.10633,What types of COVID-19 conspiracies are populated by Twitter bots?,2020,1
+P02,10.1016/j.osnem.2026.100345,W3033904515,10.1609/icwsm.v14i1.7302,Modeling and Measuring Expressed (Dis)belief in (Mis)information,2020,1
+P02,10.1016/j.osnem.2026.100345,W3037097658,10.1177/2056305120935102,Misinformation on Instagram: The Impact of Trusted Endorsements on Message Credibility,2020,1
+P02,10.1016/j.osnem.2026.100345,W3048804322,10.48550/arxiv.2008.04636,A Comparison of Synthetic Oversampling Methods for Multi-class Text Classification,2020,1
+P02,10.1016/j.osnem.2026.100345,W3107062525,10.1177/0163443720977301,Fake news as fake politics: the digital materialities of YouTube misinformation videos about Brazilian oil spill catastrophe,2020,1
+P02,10.1016/j.osnem.2026.100345,W3120079110,10.1016/j.ijmedinf.2021.104375,Healthcare professionals’ acts of correcting health misinformation on social media,2021,1
+P02,10.1016/j.osnem.2026.100345,W3172188347,,Behind the Screen,2019,1
+P02,10.1016/j.osnem.2026.100345,W3179994474,10.1109/ijcnn52387.2021.9534185,Identifying Possible Rumor Spreaders on Twitter: A Weak Supervised Learning Approach,2021,1
+P02,10.1016/j.osnem.2026.100345,W3193667465,10.1109/tcss.2022.3225216,(Mis)leading the COVID-19 Vaccination Discourse on Twitter: An Exploratory Study of Infodemic Around the Pandemic,2022,1
+P02,10.1016/j.osnem.2026.100345,W3202890358,10.1109/tmtt.2021.3112199,Self-Attention Bi-LSTM Networks for Radar Signal Modulation Recognition,2021,1
+P02,10.1016/j.osnem.2026.100345,W4206025496,10.12987/9780300245318-002,1. Behind the Screen,2019,1
+P02,10.1016/j.osnem.2026.100345,W4226159243,10.1016/j.chb.2022.107345,What goes on inside rumour and non-rumour tweets and their reactions: A psycholinguistic analyses,2022,1
+P02,10.1016/j.osnem.2026.100345,W4231779508,10.1002/asi.21291,Text‐based video content classification for online video‐sharing sites,2010,2
+P02,10.1016/j.osnem.2026.100345,W4288079542,10.1145/3395046,"A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities",2020,1
+P02,10.1016/j.osnem.2026.100345,W4309618080,10.1145/3555611,Who's in the Crowd Matters: Cognitive Factors and Beliefs Predict Misinformation Assessment Accuracy,2022,1
+P02,10.1016/j.osnem.2026.100345,W4310934721,10.1145/3570748.3570753,Exploring Crowdsourced Content Moderation Through Lens of Reddit during COVID-19,2022,1
+P02,10.1016/j.osnem.2026.100345,W4312204325,10.1016/j.im.2022.103745,Fake news believability: The effects of political beliefs and espoused cultural values,2022,1
+P02,10.1016/j.osnem.2026.100345,W4321177583,10.1145/3544548.3580846,Assessing enactment of content regulation policies: A post hoc crowd-sourced audit of election misinformation on YouTube,2023,1
+P02,10.1016/j.osnem.2026.100345,W4380880035,10.1145/3563359.3596989,Susceptibility of Online Users to Persuasive Strategies to Curb the Spread of Misinformation,2023,1
+P02,10.1016/j.osnem.2026.100345,W4385969476,10.1177/17456916231190388,Crowds Can Effectively Identify Misinformation at Scale,2023,1
+P02,10.1016/j.osnem.2026.100345,W4387849041,10.1145/3583780.3614746,Misinformation Concierge: A Proof-of-Concept with Curated Twitter Dataset on COVID-19 Vaccination,2023,1
+P02,10.1016/j.osnem.2026.100345,W4401246937,10.1109/tcss.2024.3429526,AMIR: An Automated Misinformation Rebuttal System—A COVID-19 Vaccination Datasets-Based Exposition,2024,1
+P02,10.1016/j.osnem.2026.100345,W4405602610,10.47974/jdmsc-1859,Understanding user polarisation regarding COVID-19 vaccines through social network analysis,2024,1
+P02,10.1016/j.osnem.2026.100345,W4416628974,10.1007/s42001-025-00443-2,Exposing the behavior of rumour spreaders on Twitter: targeted versus non-targeted rumour,2025,1
+P02,10.1016/j.osnem.2026.100345,W6967138338,,(metadata tidak tersedia: W6967138338),,1
+P02,10.1016/j.osnem.2026.100345,W7115097999,,The Llama 3 herd of models,2025,1
+P03,10.1186/s40537-024-00946-1,W1614298861,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,2013,2
+P03,10.1186/s40537-024-00946-1,W2016053056,10.1109/cvpr.2014.223,Large-Scale Video Classification with Convolutional Neural Networks,2014,1
+P03,10.1186/s40537-024-00946-1,W2250539671,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,2014,2
+P03,10.1186/s40537-024-00946-1,W2524365899,10.48550/arxiv.1609.08675,YouTube-8M: A Large-Scale Video Classification Benchmark,2016,1
+P03,10.1186/s40537-024-00946-1,W2765242813,10.1109/icaicta.2017.8090986,Emotion classification on youtube comments using word embedding,2017,2
+P03,10.1186/s40537-024-00946-1,W2890953671,10.18653/v1/d18-1388,Multi-view Models for Political Ideology Detection of News Articles,2018,1
+P03,10.1186/s40537-024-00946-1,W2896457183,10.48550/arxiv.1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2018,2
+P03,10.1186/s40537-024-00946-1,W2911489562,10.1093/bioinformatics/btz682,BioBERT: a pre-trained biomedical language representation model for biomedical text mining,2019,1
+P03,10.1186/s40537-024-00946-1,W2949911880,10.18653/v1/p19-1247,Encoding Social Information with Graph Convolutional Networks forPolitical Perspective Detection in News Media,2019,1
+P03,10.1186/s40537-024-00946-1,W2950946912,10.48550/arxiv.1809.03485,Multi-view Models for Political Ideology Detection of News Articles,2018,1
+P03,10.1186/s40537-024-00946-1,W2951700705,10.18653/v1/w19-4809,Detecting Political Bias in News Articles Using Headline Attention,2019,1
+P03,10.1186/s40537-024-00946-1,W2969399596,10.1145/3351095.3372879,Auditing radicalization pathways on YouTube,2020,1
+P03,10.1186/s40537-024-00946-1,W2971258845,10.18653/v1/w19-5006,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,2019,1
+P03,10.1186/s40537-024-00946-1,W2972901607,10.21437/interspeech.2019-2965,"Predicting the Leading Political Ideology of YouTube Channels Using Acoustic, Textual, and Metadata Information",2019,1
+P03,10.1186/s40537-024-00946-1,W3004334530,10.1109/icccis48478.2019.8974514,YouTube Video Classification based on Title and Description Text,2019,2
+P03,10.1186/s40537-024-00946-1,W3120093105,10.1109/tnnls.2020.3047335,Dynamically Weighted Balanced Loss: Class Imbalanced Learning and Confidence Calibration of Deep Neural Networks,2021,1
+P03,10.1186/s40537-024-00946-1,W3127869043,10.1145/3443279.3443304,A Comparative Study on Word Embeddings in Deep Learning for Text Classification,2020,1
+P03,10.1186/s40537-024-00946-1,W3144041472,10.1007/s11227-021-03743-2,Considerations about learning Word2Vec,2021,1
+P03,10.1186/s40537-024-00946-1,W3153018527,10.1109/esci50559.2021.9396875,Political Ideology Prediction from Bengali Text Using Word Embedding Models,2021,1
+P03,10.1186/s40537-024-00946-1,W3184074798,10.18653/v1/2021.woah-1.13,Fine-grained Classification of Political Bias in German News: A Data Set and Initial Experiments,2021,1
+P03,10.1186/s40537-024-00946-1,W3189072387,10.1073/pnas.2101967118,Examining the consumption of radical content on YouTube,2021,1
+P03,10.1186/s40537-024-00946-1,W3194628895,10.1093/poq/nfab023,Comparing Estimates of News Consumption from Survey and Passively Collected Behavioral Data,2021,1
+P03,10.1186/s40537-024-00946-1,W3198866930,10.1371/journal.pone.0271947,Machine-learning media bias,2022,1
+P03,10.1186/s40537-024-00946-1,W3206834484,10.1109/conf-spml54095.2021.00062,Prediction of Political Leanings of Chinese Speaking Twitter Users,2021,1
+P03,10.1186/s40537-024-00946-1,W4200002231,10.1109/icftic54370.2021.9647258,Comparison of Text Sentiment Analysis based on Bert and Word2vec,2021,1
+P03,10.1186/s40537-024-00946-1,W4293150093,10.1073/pnas.2122636119,Taxonomic classification of DNA sequences beyond sequence similarity using deep neural networks,2022,1
+P03,10.1186/s40537-024-00946-1,W4378072572,10.1007/s40747-023-01098-0,Fake news detection based on a hybrid BERT and LightGBM models,2023,1
+P03,10.1186/s40537-024-00946-1,W4380048732,10.1140/epjds/s13688-023-00386-6,Detecting political biases of named entities and hashtags on Twitter,2023,1
+P03,10.1186/s40537-024-00946-1,W4380360506,10.1609/icwsm.v17i1.22160,Retweet-BERT: Political Leaning Detection Using Language Features and Information Diffusion on Social Networks,2023,1
+P03,10.1186/s40537-024-00946-1,W4385325063,10.1038/s41586-023-06297-w,Like-minded sources on Facebook are prevalent but not polarizing,2023,1
+P03,10.1186/s40537-024-00946-1,W4385802839,10.1093/pnasnexus/pgad264,YouTube’s recommendation algorithm is left-leaning in the United States,2023,1
+P04,10.1136/bmjopen-2021-059239,W1033013915,10.1177/1938640015592840,"Evaluating the Quality, Accuracy, and Readability of Online Resources Pertaining to Hallux Valgus",2015,1
+P04,10.1136/bmjopen-2021-059239,W1968333868,10.1016/j.arthro.2005.02.015,Video Informed Consent Improves Knee Arthroscopy Patient Comprehension,2005,1
+P04,10.1136/bmjopen-2021-059239,W1983658022,10.1016/j.arthro.2014.06.009,YouTube As an Information Source for Femoroacetabular Impingement: A Systematic Review of Video Content,2014,2
+P04,10.1136/bmjopen-2021-059239,W1990637701,10.3899/jrheum.111114,YouTube for Information on Rheumatoid Arthritis — A Wakeup Call?,2012,2
+P04,10.1136/bmjopen-2021-059239,W1993333047,10.1097/rhu.0b013e3182a69fb2,Educational Quality of YouTube Videos on Knee Arthrocentesis,2013,1
+P04,10.1136/bmjopen-2021-059239,W2008097251,10.1007/s00586-010-1377-y,Prevalence of Internet use amongst an elective spinal surgery outpatient population,2010,2
+P04,10.1136/bmjopen-2021-059239,W2086360684,10.3928/01477447-20130724-20,Quality of Information on the Internet About Carpal Tunnel Syndrome: An Update,2013,1
+P04,10.1136/bmjopen-2021-059239,W2091286691,10.1056/nejmcp013018,Carpal Tunnel Syndrome,2002,1
+P04,10.1136/bmjopen-2021-059239,W2143386650,10.2106/jbjs.g.00347,Readability of Patient Education Materials from the American Academy of Orthopaedic Surgeons and Pediatric Orthopaedic Society of North America Web Sites,2008,1
+P04,10.1136/bmjopen-2021-059239,W2183975632,10.1016/j.arthro.2015.09.005,The Expectation Game: Patient Comprehension Is a Determinant of Outcome,2015,1
+P04,10.1136/bmjopen-2021-059239,W2185148094,10.2106/00004623-200011000-00004,Evaluating the Source and Content of Orthopaedic Information on the Internet: The Case of Carpal Tunnel Syndrome*,2000,1
+P04,10.1136/bmjopen-2021-059239,W2312228046,10.1097/brs.0000000000001137,Online Curves: A Quality Analysis of Scoliosis Videos on YouTube,2015,2
+P04,10.1136/bmjopen-2021-059239,W2313090048,10.5435/jaaos-d-15-00324,Readability of Orthopaedic Oncology-related Patient Education Materials Available on the Internet,2015,1
+P04,10.1136/bmjopen-2021-059239,W2327037637,10.1016/j.jcm.2016.02.012,A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research,2016,2
+P04,10.1136/bmjopen-2021-059239,W2396291300,10.1001/jama.1997.03540390074039,"Assessing, Controlling, and Assuring the Quality of Medical Information on the Internet: Caveant Lector et Viewor—Let the Reader and Viewer Beware",1997,2
+P04,10.1136/bmjopen-2021-059239,W2397011557,10.1177/1947603516648737,"Evaluation of the Quality, Accuracy, and Readability of Online Patient Resources for the Management of Articular Cartilage Defects",2016,1
+P04,10.1136/bmjopen-2021-059239,W2530747755,10.1016/s1474-4422(16)30231-9,"Carpal tunnel syndrome: clinical features, diagnosis, and management",2016,1
+P04,10.1136/bmjopen-2021-059239,W2596254459,10.1007/s00167-017-4514-x,YouTube provides poor information regarding anterior cruciate ligament injury and reconstruction,2017,2
+P04,10.1136/bmjopen-2021-059239,W2598908142,10.1016/j.jsurg.2017.03.002,Assessment of “YouTube” Content for Distal Radius Fracture Immobilization,2017,1
+P04,10.1136/bmjopen-2021-059239,W2802097148,10.1097/brs.0000000000002691,Evaluating the Accuracy and Quality of the Information in Kyphosis Videos Shared on YouTube,2018,2
+P04,10.1136/bmjopen-2021-059239,W2909277806,10.1177/1558944718821417,Comparing Diagnostic and Treatment Recommendations of Carpal Tunnel Syndrome Available on the Internet With AAOS Clinical Practice Guidelines,2019,1
+P04,10.1136/bmjopen-2021-059239,W2911926897,10.1016/j.wneu.2019.01.146,A Quality Analysis of Disc Herniation Videos on YouTube,2019,1
+P04,10.1136/bmjopen-2021-059239,W2954049841,10.1177/1753193419857246,Quality and readability of online information on carpal tunnel syndrome,2019,1
+P04,10.1136/bmjopen-2021-059239,W2972749265,10.1177/0033354919874074,Online Health Information Seeking Among US Adults: Measuring Progress Toward a Healthy People 2020 Objective,2019,3
+P04,10.1136/bmjopen-2021-059239,W2996560972,10.1016/j.arthro.2019.07.033,Quality of Online Video Resources Concerning Patient Education for the Meniscus: A YouTube‐Based Quality‐Control Study,2020,3
+P04,10.1136/bmjopen-2021-059239,W3000295618,10.1007/s00238-020-01621-3,YouTube as a source of patient information for carpal tunnel syndrome,2020,1
+P04,10.1136/bmjopen-2021-059239,W3144741052,10.1136/bmj.g6437,Carpal tunnel syndrome,2014,1
+P04,10.1136/bmjopen-2021-059239,W3155700726,10.1097/corr.0000000000001773,Most YouTube Videos About Carpal Tunnel Syndrome Have the Potential to Reinforce Misconceptions,2021,1
+P04,10.1136/bmjopen-2021-059239,W3165201451,10.1007/s43465-021-00430-5,Quality and Content Analysis of Carpal Tunnel Videos on YouTube,2021,1
+P05,10.13052/jwe1540-9589.2211,W1525595230,,TextRank: Bringing Order into Text,2004,1
+P05,10.13052/jwe1540-9589.2211,W1582482241,10.1007/978-3-540-76336-9_3,OpenFst: A General and Efficient Weighted Finite-State Transducer Library,2007,1
+P05,10.13052/jwe1540-9589.2211,W1631260214,10.21437/icslp.2002-303,SRILM - an extensible language modeling toolkit,2002,1
+P05,10.13052/jwe1540-9589.2211,W1989085630,10.1145/1101149.1101236,Early versus late fusion in semantic video analysis,2005,1
+P05,10.13052/jwe1540-9589.2211,W2013598660,10.1109/slt.2012.6424210,Improving wideband speech recognition using mixed-bandwidth training data in CD-DNN-HMM,2012,1
+P05,10.13052/jwe1540-9589.2211,W2046932483,10.1006/csla.2001.0184,Weighted finite-state transducers in speech recognition,2002,1
+P05,10.13052/jwe1540-9589.2211,W2062164080,10.1109/icassp.2013.6639100,An investigation of deep neural networks for noise robust speech recognition,2013,1
+P05,10.13052/jwe1540-9589.2211,W2082418604,10.1038/nbt1004-1315,What is a hidden Markov model?,2004,1
+P05,10.13052/jwe1540-9589.2211,W2107789863,,Unsupervised feature learning for audio classification using convolutional deep belief networks,2009,1
+P05,10.13052/jwe1540-9589.2211,W2108819501,10.1109/tsp.2006.874403,Voice activity detection based on multiple statistical models,2006,1
+P05,10.13052/jwe1540-9589.2211,W2110215948,10.1145/500141.500173,A robust audio classification and segmentation method,2001,1
+P05,10.13052/jwe1540-9589.2211,W2116206474,10.1109/icassp.2009.4959998,Non-speech audio event detection,2009,1
+P05,10.13052/jwe1540-9589.2211,W2125493559,10.1080/15427951.2005.10129098,A Survey on PageRank Computing,2005,1
+P05,10.13052/jwe1540-9589.2211,W2125838338,10.1109/5.18626,A tutorial on hidden Markov models and selected applications in speech recognition,1989,1
+P05,10.13052/jwe1540-9589.2211,W2140679639,,A Neural Probabilistic Language Model,,1
+P05,10.13052/jwe1540-9589.2211,W2147768505,10.1109/tasl.2011.2134090,Context-Dependent Pre-Trained Deep Neural Networks for Large-Vocabulary Speech Recognition,2011,1
+P05,10.13052/jwe1540-9589.2211,W2160451571,10.1109/icassp.2015.7179007,Bidirectional recurrent neural network language models for automatic speech recognition,2015,1
+P05,10.13052/jwe1540-9589.2211,W2167665852,10.1109/icassp.2008.4517534,A background music detection method based on robust feature extraction,2008,1
+P05,10.13052/jwe1540-9589.2211,W2194775991,10.1109/cvpr.2016.90,Deep Residual Learning for Image Recognition,2016,1
+P05,10.13052/jwe1540-9589.2211,W2327501763,10.1109/icassp.2016.7472621,"Listen, attend and spell: A neural network for large vocabulary conversational speech recognition",2016,1
+P05,10.13052/jwe1540-9589.2211,W2626778328,10.48550/arxiv.1706.03762,Attention Is All You Need,2017,4
+P05,10.13052/jwe1540-9589.2211,W2747917286,10.21437/interspeech.2017-513,Investigating Bidirectional Recurrent Neural Network Language Models for Speech Recognition,2017,1
+P05,10.13052/jwe1540-9589.2211,W2764067741,10.1016/j.procs.2017.09.040,The Application of One-Class Classifier Based on CNN in Image Defect Detection,2017,1
+P05,10.13052/jwe1540-9589.2211,W2811482466,10.3837/tiis.2018.06.017,Convolutional Neural Network based Audio Event Classification,2018,1
+P05,10.13052/jwe1540-9589.2211,W2883935097,10.48550/arxiv.1807.09840,A multi-device dataset for urban acoustic scene classification,2018,1
+P05,10.13052/jwe1540-9589.2211,W2896642929,10.1109/percomw.2018.8480380,Providing Semantic Annotation for the CMU Grand Challenge Dataset,2018,1
+P05,10.13052/jwe1540-9589.2211,W2936774411,10.21437/interspeech.2019-2680,SpecAugment: A Simple Data Augmentation Method for Automatic Speech Recognition,2019,1
+P05,10.13052/jwe1540-9589.2211,W2939021222,10.1109/icassp.2019.8683481,Improvements to N-gram Language Model Using Text Generated from Neural Language Model,2019,1
+P05,10.13052/jwe1540-9589.2211,W2949021450,10.13052/jwe1540-9589.1785,A Review of Question Answering Systems,2019,1
+P05,10.13052/jwe1540-9589.2211,W2963163009,10.1109/cvpr.2018.00474,MobileNetV2: Inverted Residuals and Linear Bottlenecks,2018,2
+P05,10.13052/jwe1540-9589.2211,W2989883879,10.1016/j.buildenv.2019.106544,Effects of audio-visual interactions on soundscape and landscape perception and their influence on satisfaction with the urban environment,2019,1
+P05,10.13052/jwe1540-9589.2211,W3003679281,10.1007/978-981-15-0187-6_37,Design and Construction of Intelligent Voice Control System,2020,1
+P05,10.13052/jwe1540-9589.2211,W3020953892,10.1109/ic-etite47903.2020.173,Deep Learning Based Video Analytics For Person Tracking,2020,1
+P05,10.13052/jwe1540-9589.2211,W3048093647,10.1109/tcsvt.2020.3014889,Multimodal Local-Global Attention Network for Affective Video Content Analysis,2020,1
+P05,10.13052/jwe1540-9589.2211,W3091427154,10.3390/app10196936,KsponSpeech: Korean Spontaneous Speech Corpus for Automatic Speech Recognition,2020,1
+P05,10.13052/jwe1540-9589.2211,W3119664422,10.18653/v1/2020.wmt-1.44,Transformer-based Neural Machine Translation System for Hindi – Marathi: WMT20 Shared Task,2020,1
+P05,10.13052/jwe1540-9589.2211,W3135275227,10.3837/tiis.2021.02.019,Improvement of Vocal Detection Accuracy Using Convolutional Neural Networks,2021,1
+P05,10.13052/jwe1540-9589.2211,W3136653561,10.3837/tiis.2021.02.008,Audio Fingerprint Retrieval Method Based on Feature Dimension Reduction and Feature Combination,2021,1
+P05,10.13052/jwe1540-9589.2211,W3153516629,10.1016/j.iheduc.2021.100806,Video learning analytics: Investigating behavioral patterns and learner clusters in video-based online learning,2021,1
+P05,10.13052/jwe1540-9589.2211,W3177052299,10.1109/cvpr46437.2021.01350,Coordinate Attention for Efficient Mobile Network Design,2021,1
+P05,10.13052/jwe1540-9589.2211,W3199174752,10.3397/in-2021-11599,A real-time music detection method based on convolutional neural network using Mel-spectrogram and spectral flux,2021,1
+P05,10.13052/jwe1540-9589.2211,W3200265224,10.48550/arxiv.2109.11059,Exploring Heterogeneous Metadata for Video Recommendation with Two-tower Model,2021,1
+P05,10.13052/jwe1540-9589.2211,W3217246468,10.13052/jwe1540-9589.2084,Efficient Retrieval of Data Using Semantic Search Engine Based on NLP and RDF,2021,1
+P05,10.13052/jwe1540-9589.2211,W4206923831,10.13052/jwe1540-9589.21216,Convolutional Neural Networks Using Log Mel-Spectrogram Separation for Audio Event Classification with Unknown Devices,2022,1
+P05,10.13052/jwe1540-9589.2211,W4295101003,10.1609/aaai.v35i2.16203,DramaQA: Character-Centered Video Story Understanding with Hierarchical QA,2021,1
+P05,10.13052/jwe1540-9589.2211,W7027429494,,(metadata tidak tersedia: W7027429494),,1
+P06,10.3389/fpubh.2022.972348,W1983658022,10.1016/j.arthro.2014.06.009,YouTube As an Information Source for Femoroacetabular Impingement: A Systematic Review of Video Content,2014,2
+P06,10.3389/fpubh.2022.972348,W1987094633,10.1089/cpb.2004.7.497,"How Internet Users Find, Evaluate, and Use Online Health Information: A Cross-Cultural Review",2004,1
+P06,10.3389/fpubh.2022.972348,W1989935913,10.1227/01.neu.0000215376.14375.d,SURGERY FOR NECK PAIN,2007,1
+P06,10.3389/fpubh.2022.972348,W1990637701,10.3899/jrheum.111114,YouTube for Information on Rheumatoid Arthritis — A Wakeup Call?,2012,2
+P06,10.3389/fpubh.2022.972348,W1999019062,10.1007/s00586-009-1011-z,"Individual, physical and psychological risk factors for neck pain in Australian office workers: a 1-year longitudinal study",2009,1
+P06,10.3389/fpubh.2022.972348,W2003095469,10.1007/s00586-004-0864-4,The prevalence of neck pain in the world population: a systematic critical review of the literature,2005,1
+P06,10.3389/fpubh.2022.972348,W2003892673,10.1016/j.berh.2011.01.019,The epidemiology of neck pain,2010,1
+P06,10.3389/fpubh.2022.972348,W2008097251,10.1007/s00586-010-1377-y,Prevalence of Internet use amongst an elective spinal surgery outpatient population,2010,2
+P06,10.3389/fpubh.2022.972348,W2016807223,10.1097/brs.0b013e3181643ee4,The Burden and Determinants of Neck Pain in Workers: Results of the Bone and Joint Decade 2000–2010 Task Force on Neck Pain and Its Associated Disorders,2008,1
+P06,10.3389/fpubh.2022.972348,W2024902173,10.1179/jmt.2008.16.3.155,Predictor Variables for a Positive Long-Term Functional Outcome in Patients with Acute and Chronic Neck and Back Pain Treated with a McKenzie Approach: A Secondary Analysis,2008,1
+P06,10.3389/fpubh.2022.972348,W2042772149,10.1097/brs.0b013e31816454c8,The Burden and Determinants of Neck Pain in the General Population: Results of the Bone and Joint Decade 2000–2010 Task Force on Neck Pain and Its Associated Disorders,2008,1
+P06,10.3389/fpubh.2022.972348,W2050718087,10.1016/j.berh.2010.01.012,Epidemiology of chronic musculoskeletal pain,2011,1
+P06,10.3389/fpubh.2022.972348,W2057036700,10.1097/brs.0b013e3181d952c2,Prevalence of Neck and Low Back Pain in Community-Dwelling Adults in Spain: A Population-Based National Study,2010,1
+P06,10.3389/fpubh.2022.972348,W2069761333,10.1016/j.mayocp.2014.09.008,"Epidemiology, Diagnosis, and Treatment of Neck Pain",2015,1
+P06,10.3389/fpubh.2022.972348,W2077144988,10.2519/jospt.1996.24.4.268,Head and Neck Pain Review: Traditional and New Perspectives,1996,1
+P06,10.3389/fpubh.2022.972348,W2085365194,10.1097/brs.0b013e31816445be,Course and Prognostic Factors for Neck Pain in the General Population: Results of the Bone and Joint Decade 2000–2010 Task Force on Neck Pain and Its Associated Disorders,2008,1
+P06,10.3389/fpubh.2022.972348,W2097636661,10.1136/bmj.327.7413.475,"Effectiveness of dynamic muscle training, relaxation training, or ordinary activity for chronic neck pain: randomised controlled trial",2003,1
+P06,10.3389/fpubh.2022.972348,W2112231061,10.1016/j.jadohealth.2012.01.013,Helpful or Harmful? An Examination of Viewers' Responses to Nonsuicidal Self-Injury Videos on YouTube,2012,1
+P06,10.3389/fpubh.2022.972348,W2126563661,10.1177/1460458213512220,Healthcare information on YouTube: A systematic review,2014,2
+P06,10.3389/fpubh.2022.972348,W2167758536,10.1186/2045-709x-20-27,Predictors of outcome in neck pain patients undergoing chiropractic care: comparison of acute and chronic patients,2012,1
+P06,10.3389/fpubh.2022.972348,W2197767782,10.1016/j.spinee.2015.08.024,"Are manual therapies, passive physical modalities, or acupuncture effective for the management of patients with whiplash-associated disorders or neck pain and associated disorders? An update of the Bone and Joint Decade Task Force on Neck Pain and Its Associated Disorders by the OPTIMa collaboration",2015,1
+P06,10.3389/fpubh.2022.972348,W2312228046,10.1097/brs.0000000000001137,Online Curves: A Quality Analysis of Scoliosis Videos on YouTube,2015,2
+P06,10.3389/fpubh.2022.972348,W2325456534,10.1007/s00264-016-3174-7,YouTube provides irrelevant information for the diagnosis and treatment of hip arthritis,2016,1
+P06,10.3389/fpubh.2022.972348,W2327037637,10.1016/j.jcm.2016.02.012,A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research,2016,2
+P06,10.3389/fpubh.2022.972348,W2396291300,10.1001/jama.1997.03540390074039,"Assessing, Controlling, and Assuring the Quality of Medical Information on the Internet: Caveant Lector et Viewor—Let the Reader and Viewer Beware",1997,2
+P06,10.3389/fpubh.2022.972348,W2596254459,10.1007/s00167-017-4514-x,YouTube provides poor information regarding anterior cruciate ligament injury and reconstruction,2017,2
+P06,10.3389/fpubh.2022.972348,W2618096841,10.1186/s12966-017-0525-8,Sedentary Behavior Research Network (SBRN) – Terminology Consensus Project process and outcome,2017,1
+P06,10.3389/fpubh.2022.972348,W2745732476,10.1136/bmj.j3221,Advances in the diagnosis and management of neck pain,2017,1
+P06,10.3389/fpubh.2022.972348,W2775940706,10.2319/090717-602.1,Lingual orthodontic treatment: A YouTube™ video analysis,2017,1
+P06,10.3389/fpubh.2022.972348,W2781527490,10.1007/s00586-017-5444-5,Text neck and neck pain in 18–21-year-old young adults,2018,1
+P06,10.3389/fpubh.2022.972348,W2788914217,10.1007/s00586-017-5432-9,The Global Spine Care Initiative: a summary of the global burden of low back and neck pain studies,2018,1
+P06,10.3389/fpubh.2022.972348,W2802097148,10.1097/brs.0000000000002691,Evaluating the Accuracy and Quality of the Information in Kyphosis Videos Shared on YouTube,2018,2
+P06,10.3389/fpubh.2022.972348,W2890372218,10.1007/s11845-018-1902-2,YouTube as a source of information in retinopathy of prematurity,2018,1
+P06,10.3389/fpubh.2022.972348,W2900608286,10.2147/jpr.s180018,Cervical disc degeneration and neck pain,2018,1
+P06,10.3389/fpubh.2022.972348,W2908555109,10.1007/s10067-018-04413-0,YouTube as a source of patient information for ankylosing spondylitis exercises,2019,1
+P06,10.3389/fpubh.2022.972348,W2961993094,10.1186/s12889-019-7297-9,YouTube™ as a source of information on food poisoning,2019,1
+P06,10.3389/fpubh.2022.972348,W2972749265,10.1177/0033354919874074,Online Health Information Seeking Among US Adults: Measuring Progress Toward a Healthy People 2020 Objective,2019,3
+P06,10.3389/fpubh.2022.972348,W2996255334,10.1016/j.mcna.2019.11.003,Neck Pain and Lower Back Pain,2019,1
+P06,10.3389/fpubh.2022.972348,W2996560972,10.1016/j.arthro.2019.07.033,Quality of Online Video Resources Concerning Patient Education for the Meniscus: A YouTube‐Based Quality‐Control Study,2020,3
+P06,10.3389/fpubh.2022.972348,W3013381570,10.1136/bmj.m791,"Global, regional, and national burden of neck pain in the general population, 1990-2017: systematic analysis of the Global Burden of Disease Study 2017",2020,1
+P06,10.3389/fpubh.2022.972348,W3016886948,10.1093/ptj/pzaa069,The Essential Role of Home- and Community-Based Physical Therapists During the COVID-19 Pandemic,2020,1
+P06,10.3389/fpubh.2022.972348,W3017805079,10.1002/pmrj.12392,Redefining Pathways into Acute Rehabilitation during the COVID ‐19 Crisis,2020,1
+P06,10.3389/fpubh.2022.972348,W3025663099,10.1111/1756-185x.13852,Quality of English‐language videos on YouTube as a source of information on systemic lupus erythematosus,2020,1
+P06,10.3389/fpubh.2022.972348,W3027070158,10.1016/j.ijmedinf.2020.104175,Examining algorithmic biases in YouTube’s recommendations of vaccine videos,2020,1
+P06,10.3389/fpubh.2022.972348,W3036874186,10.1590/1806-9282.66.4.491,Physiotherapy services in the face of a pandemic,2020,1
+P06,10.3389/fpubh.2022.972348,W3043731877,10.1016/j.arthro.2020.07.013,"Online Videos Provide Poor Information Quality, Reliability, and Accuracy Regarding Rehabilitation and Return to Sport After Anterior Cruciate Ligament Reconstruction",2020,1
+P06,10.3389/fpubh.2022.972348,W3083424902,10.2196/19668,Xigua Video as a Source of Information on Breast Cancer: Content Analysis,2020,1
+P06,10.3389/fpubh.2022.972348,W3087400094,10.7759/cureus.10563,"Telerehabilitation: Development, Application, and Need for Increased Usage in the COVID-19 Era for Patients with Spinal Pathology",2020,1
+P06,10.3389/fpubh.2022.972348,W3092812279,10.1002/ejp.1679,Evidence‐based treatment recommendations for neck and low back pain across Europe: A systematic review of guidelines,2020,1
+P06,10.3389/fpubh.2022.972348,W3097873445,10.1111/ner.13303,YouTube as a Source of Medical Information About Spinal Cord Stimulation,2020,1
+P06,10.3389/fpubh.2022.972348,W3132522428,10.14444/8023,Comprehensiveness and Reliability of YouTube as an Information Portal for Lumbar Spinal Fusion: A Systematic Review of Video Content,2021,1
+P06,10.3389/fpubh.2022.972348,W3164473941,10.1007/s10067-021-05793-6,Educational quality of YouTube videos on musculoskeletal ultrasound,2021,1
+P06,10.3389/fpubh.2022.972348,W3165235403,10.1002/jor.25104,Low back pain: What is the role of YouTube content in patient education?,2021,1
+P06,10.3389/fpubh.2022.972348,W3183712940,10.1016/j.bjpt.2021.06.009,Popular videos related to low back pain on YouTube™ do not reflect current clinical guidelines: a cross-sectional study,2021,1
+P06,10.3389/fpubh.2022.972348,W3186979053,10.1055/s-0041-1732453,YouTube as a Source of Patient Information Regarding Placenta Accreta Spectrum,2021,1
+P06,10.3389/fpubh.2022.972348,W3195188797,10.1136/bmjopen-2021-051751,Association of decreased physical activity due to the COVID-19 pandemic with new-onset neck pain in survivors of the Great East Japan Earthquake: a prospective cohort study,2021,1
+P06,10.3389/fpubh.2022.972348,W3198955105,10.2478/aiht-2021-72-3559,Work from home and musculoskeletal pain in telecommunications workers during COVID-19 pandemic: a pilot study,2021,1
+P06,10.3389/fpubh.2022.972348,W3200177826,10.1002/nau.24802,YouTubeTM as a source of information on bladder pain syndrome: A contemporary analysis,2021,1
+P06,10.3389/fpubh.2022.972348,W4200527767,10.1001/jamanetworkopen.2021.38453,Substitution of Nonpharmacologic Therapy With Opioid Prescribing for Pain During the COVID-19 Pandemic,2021,1
+P06,10.3389/fpubh.2022.972348,W4205216060,10.1111/1744-9987.13801,YouTube as a source of information on COVID ‐19 and dialysis,2022,1
+P06,10.3389/fpubh.2022.972348,W4205242448,10.1186/s12891-021-04957-4,"Neck pain: global epidemiology, trends and risk factors",2022,1
+P06,10.3389/fpubh.2022.972348,W4210267252,10.1016/j.wneu.2022.01.102,Content Quality and Audience Engagement Analysis of Online Videos for Anterior Lumbar Interbody Fusion,2022,1
+P06,10.3389/fpubh.2022.972348,W4214564731,10.1016/j.ijmedinf.2022.104732,YouTube™ as an information source for regenerative endodontic treatment procedures: Quality and content analysis,2022,1
+P06,10.3389/fpubh.2022.972348,W4220666165,10.1007/s40122-022-00371-3,Comparison the Effect of Pain Neuroscience and Pain Biomechanics Education on Neck Pain and Fear of Movement in Patients with Chronic Nonspecific Neck Pain During the COVID-19 Pandemic,2022,1
+P06,10.3389/fpubh.2022.972348,W4224006099,10.1136/bmjopen-2021-059239,Quality and reliability evaluation of online videos on carpal tunnel syndrome: a YouTube video-based study,2022,1
+P07,10.1057/s41599-023-02336-z,W34891194,,Imperfect media : the poetics of indigenous media in Chile,2004,1
+P07,10.1057/s41599-023-02336-z,W124071462,,National images in the age of the information superhighway: African perspectives,1995,1
+P07,10.1057/s41599-023-02336-z,W230161745,,Journalism and indigenous health policy,2011,1
+P07,10.1057/s41599-023-02336-z,W1568348287,,No morirá la flor de la palabra... La radio comunitaria indígena en Guerrero y Oaxaca,2012,1
+P07,10.1057/s41599-023-02336-z,W1590278288,10.1080/17524032.2014.981559,"Frames, Stories, and Images: The Advantages of a Multimodal Approach in Comparative Media Content Research on Climate Change",2014,1
+P07,10.1057/s41599-023-02336-z,W1594295409,,Indigenous people in cyberspace,2013,1
+P07,10.1057/s41599-023-02336-z,W1675524080,10.30854/anf.v19.n33.2012.82,Investigaciones radiofónicas: de la radio a la radio indígena. Una revisión en Colombia y Latinoamérica,2016,1
+P07,10.1057/s41599-023-02336-z,W1987311119,10.1525/ae.2006.33.4.634,Reclaiming modernity: Indigenous cosmopolitanism and the coming of the second revolution in Bolivia,2006,1
+P07,10.1057/s41599-023-02336-z,W1990769557,10.1353/dsp.1991.0004,Diasporas in Modern Societies: Myths of Homeland and Return,1991,1
+P07,10.1057/s41599-023-02336-z,W2015411663,10.1057/dev.2011.86,Buen Vivir: Today's tomorrow,2011,1
+P07,10.1057/s41599-023-02336-z,W2059022377,10.1163/157181112x639078,Cultural Genocide and Key International Instruments: Framing the Indigenous Experience,2012,1
+P07,10.1057/s41599-023-02336-z,W2072152653,10.1111/j.1460-2466.1979.tb01740.x,Developing Indigenous Communication in Nigeria,1979,1
+P07,10.1057/s41599-023-02336-z,W2075517967,10.1177/109821409902000102,Inclusive Evaluation: Implications of Transformative Theory for Evaluation,1999,1
+P07,10.1057/s41599-023-02336-z,W2100603298,10.1525/can.1994.9.3.02a00080,Embedded Aesthetics: Creating a Discursive Space for Indigenous Media,1994,1
+P07,10.1057/s41599-023-02336-z,W2116566933,10.1177/1748048513482265,"Framing climate change and indigenous peoples: Intermediaries of urgency, spirituality and de-nationalization",2013,1
+P07,10.1057/s41599-023-02336-z,W2125910575,10.1609/icwsm.v3i1.13937,Gephi: An Open Source Software for Exploring and Manipulating Networks,2009,1
+P07,10.1057/s41599-023-02336-z,W2138801840,,"The Use of Social Media Technologies to Create, Preserve, and Disseminate Indigenous Knowledge and Skills to Communities in East Africa",2014,1
+P07,10.1057/s41599-023-02336-z,W2222456878,10.1108/jkm-12-2014-0513,Inclusive perspectives or in-depth learning? A longitudinal case study of past debates and future directions in knowledge management for development,2016,1
+P07,10.1057/s41599-023-02336-z,W2256295183,,Africa and the information superhighway: silent majorities in search of a footpath,1996,1
+P07,10.1057/s41599-023-02336-z,W2258204729,10.1177/117718011501100403,Indigenous Social Media Practices in Southwestern Amazonia,2015,1
+P07,10.1057/s41599-023-02336-z,W2277553788,,Apropiación social de los medios de comunicación. Una estrategia por la afirmación identitaria de las comunidades indígenas diaguitas,2013,1
+P07,10.1057/s41599-023-02336-z,W2327508679,10.1177/0971333614549137,‘It is Medicine’: Narratives of Healing from the Aotearoa Digital Storytelling as Indigenous Media Project (ADSIMP),2014,1
+P07,10.1057/s41599-023-02336-z,W2343864768,10.17645/mac.v4i2.416,Media Portrayals of Hashtag Activism: A Framing Analysis of Canada’s #Idlenomore Movement,2016,1
+P07,10.1057/s41599-023-02336-z,W2349968624,10.1016/j.poetic.2016.05.001,Follow the algorithm: An exploratory investigation of music on YouTube,2016,1
+P07,10.1057/s41599-023-02336-z,W2400886571,10.1186/s12939-016-0366-0,Social media and digital technology use among Indigenous young people in Australia: a literature review,2016,1
+P07,10.1057/s41599-023-02336-z,W2408128713,10.1080/09669582.2016.1177066,"Sustainability and Indigenous tourism insights from social media: worldview differences, cultural friction and negotiation",2016,1
+P07,10.1057/s41599-023-02336-z,W2512971201,10.1145/2959100.2959190,Deep Neural Networks for YouTube Recommendations,2016,1
+P07,10.1057/s41599-023-02336-z,W2559965194,10.20507/alternative.2016.12.5.8,“I'M Just as Indian Standing before you with no Feathers Popping Out of my Head”: Critiquing Indigenous performativity in the YouTube performances of the 1491s,2016,1
+P07,10.1057/s41599-023-02336-z,W2579580923,10.1590/2238-38752016v632,INDIGENOUS MEDIA FROM U-MATIC TO YOUTUBE: MEDIA SOVEREIGNTY IN THE DIGITAL AGE,2016,1
+P07,10.1057/s41599-023-02336-z,W2590072789,10.24251/hicss.2017.278,Preservation of Indigenous Culture among Indigenous Migrants through Social Media: The Igorot Peoples,2017,1
+P07,10.1057/s41599-023-02336-z,W2590492326,10.1080/1369118x.2017.1293130,"Platformed racism: the mediation and circulation of an Australian race-based controversy on Twitter, Facebook and YouTube",2017,1
+P07,10.1057/s41599-023-02336-z,W2606618471,10.1177/0267323116674112,Turning the inside out: Social media and the broadcasting of indigenous discourse,2016,1
+P07,10.1057/s41599-023-02336-z,W2617320488,10.2307/j.ctt1qft0pq,Indigenous Media and Political Imaginaries in Contemporary Bolivia,2017,1
+P07,10.1057/s41599-023-02336-z,W2736526346,,Jóvenes indígenas y globalización en América Latina,2008,1
+P07,10.1057/s41599-023-02336-z,W2737064486,10.33178/alpha.13.04,"The fight for self-representation: Ainu imaginary, ethnicity and assimilation",2017,1
+P07,10.1057/s41599-023-02336-z,W2738349500,10.3127/ajis.v21i0.1525,Connected Activism: Indigenous Uses of Social Media for Shaping Political Change,2017,1
+P07,10.1057/s41599-023-02336-z,W2738990397,10.3127/ajis.v21i0.1570,"Trauma, Shared Recognition and Indigenous Resistance on Social media",2017,1
+P07,10.1057/s41599-023-02336-z,W2782569902,10.1177/1354856517736983,Capitalizing intimacy: New subcultural forms of micro-celebrity strategies and affective labour on YouTube,2018,1
+P07,10.1057/s41599-023-02336-z,W2792490423,10.5057/ijae.ijae-d-17-00010,Sustainable Design in YouTube: A Comparison of Contexts,2018,1
+P07,10.1057/s41599-023-02336-z,W2800706626,10.1093/heapro/day018,Social media and health information sharing among Australian Indigenous people,2018,1
+P07,10.1057/s41599-023-02336-z,W2803479585,10.1093/ct/qty004,From Media to Buen Vivir: Latin American Approaches to Indigenous Communication,2018,1
+P07,10.1057/s41599-023-02336-z,W2805638822,10.14506/ca33.2.01,Indigenous Media Futures: An Introduction,2018,1
+P07,10.1057/s41599-023-02336-z,W2806226967,10.1080/14664208.2018.1468960,Micro-level language planning and YouTube comments: destigmatising indigenous languages through rap music,2018,1
+P07,10.1057/s41599-023-02336-z,W2903660190,10.22459/ie.2018.02,Cikornay National Trust: Emancipation of Our Ainu land from Colonial Land Use and for the Enjoyment of Ainu Culture,2018,1
+P07,10.1057/s41599-023-02336-z,W2932100518,,Las luchas por territorios ancestrales en los medios indígenas. El caso de FM La Voz Indígena,2018,1
+P07,10.1057/s41599-023-02336-z,W2954916486,10.24265/cian.2019.n9.05,Tratamiento informativo de los mapuches en el diario El Mercurio. Un análisis de contenido desde la teoría del framing,2019,1
+P07,10.1057/s41599-023-02336-z,W2968334875,10.4324/9780429424649-12,YouTube and the rising trend of indigenous folk dance,2019,1
+P07,10.1057/s41599-023-02336-z,W2996919645,10.1080/23251042.2019.1706262,"Dangerous pipelines, dangerous people: colonial ecological violence and media framing of threat in the dakota access pipeline conflict",2019,1
+P07,10.1057/s41599-023-02336-z,W3007920464,10.5876/9781607329558,Thanks for Watching: An Anthropological Study of Video Sharing on YouTube,2019,1
+P07,10.1057/s41599-023-02336-z,W3014899784,10.22459/ie.2018,Indigenous Efflorescence: Beyond Revitalisation in Sapmi and Ainu Mosir,2018,1
+P07,10.1057/s41599-023-02336-z,W3019871350,,Indigenous Peoples'use of media as a form of self-representation : analysis of Japanese government and Ainu discourses relating to the issue of Ainu ancestral remains repatriation,2020,1
+P07,10.1057/s41599-023-02336-z,W3022143651,10.7560/slapc3801,YouTube Kitsch and the Racial Politics of Taste in the Andes: The Case of Delfín Quishpe,2020,1
+P07,10.1057/s41599-023-02336-z,W3035429953,10.1177/2056305120925261,"“They Got Filters”: Indigenous Social Media, the Settler Gaze, and a Politics of Hope",2020,1
+P07,10.1057/s41599-023-02336-z,W3092826054,10.21900/j.jams.v1.502,"Indigenous Shôjo: Transmedia Representations of Ainu Femininity in Japan’s Samurai Spirits, 1993–2019",2020,1
+P07,10.1057/s41599-023-02336-z,W3111678733,10.5209/reaa.70398,"Hipertexto, multivocalidad y multimodalidad para una etnografía sobre los medios de comunicación: la web MEDIOS INDÍGENAS",2020,1
+P07,10.1057/s41599-023-02336-z,W3131929542,,El rol de los medios de comunicación en la exclusión de los pueblos indígenas del Perú en tiempos de globalización. El Comercio y su perspectiva sobre el Baguazo,2020,1
+P07,10.1057/s41599-023-02336-z,W3135076265,,Charanke And Hip Hop: The Argument For Re-storying The Education Of Ainu In Diaspora Through Performance Ethnography,2020,1
+P07,10.1057/s41599-023-02336-z,W3184932548,10.1093/pubmed/fdab290,Migration and indigenous health during COVID-19,2021,1
+P07,10.1057/s41599-023-02336-z,W4232279276,10.2307/j.ctvfjcwwj,"Indigenous Interfaces: Spaces, Technology, and Social Networks in Mexico and Central America",2019,1
+P07,10.1057/s41599-023-02336-z,W4232796925,,(metadata tidak tersedia: W4232796925),,1
+P07,10.1057/s41599-023-02336-z,W4238011488,10.4324/9781315815435,Japan's Ainu Minority in Tokyo,2014,1
+P07,10.1057/s41599-023-02336-z,W4243547575,10.5354/0716-3991.2011.19895,Estéticas enraizadas: aproximaciones al video indígena en América Latina,2012,1
+P07,10.1057/s41599-023-02336-z,W4249742400,10.1177/1354856517737222,Researching YouTube,2018,1
+P07,10.1057/s41599-023-02336-z,W4254620859,,(metadata tidak tersedia: W4254620859),,1
+P07,10.1057/s41599-023-02336-z,W4408501164,10.1017/s1557466017018587,Ainu Women and Indigenous Modernity in Settler Colonial Japan,2017,1
+P07,10.1057/s41599-023-02336-z,W4410182046,10.1017/s1557466007022486,The Ainu and Their Culture: A Critical Twenty-First Century Assessment,2007,1
+P07,10.1057/s41599-023-02336-z,W7054158527,,(metadata tidak tersedia: W7054158527),,1
+P08,10.1016/j.simpa.2025.100759,W44710161,10.21437/interspeech.2010-609,Content-based advertisement detection,2010,1
+P08,10.1016/j.simpa.2025.100759,W293128556,,YouTube Marketing: Legality of Sponsorship and Endorsement in Advertising,2016,1
+P08,10.1016/j.simpa.2025.100759,W2017279832,10.1145/1291233.1291467,VideoSense: towards effective online video advertising,2007,1
+P08,10.1016/j.simpa.2025.100759,W2032296614,10.1016/s0031-3203(01)00251-5,Automatic TV advertisement detection from MPEG bitstream,2002,1
+P08,10.1016/j.simpa.2025.100759,W2039630683,10.1016/j.chb.2014.01.015,"Why smartphone advertising attracts customers: A model of Web advertising, flow, and personalization",2014,1
+P08,10.1016/j.simpa.2025.100759,W2052685698,10.1362/026725706777978703,Branded Entertainment: A New Advertising Technique or Product Placement in Disguise?,2006,1
+P08,10.1016/j.simpa.2025.100759,W2106728444,10.1145/1526709.1526745,How much can behavioral targeting help online advertising?,2009,1
+P08,10.1016/j.simpa.2025.100759,W2115316459,10.1509/jmr.13.0439,The Economic and Cognitive Costs of Annoying Display Advertisements,2014,1
+P08,10.1016/j.simpa.2025.100759,W2120452880,10.1109/mmsp.2006.285351,Advertisement Detection and Replacement using Acoustic and Visual Repetition,2006,1
+P08,10.1016/j.simpa.2025.100759,W2171121044,10.1109/iwqos.2008.32,Statistics and Social Network of YouTube Videos,2008,1
+P08,10.1016/j.simpa.2025.100759,W2526377930,10.1145/2964284.2964326,Video eCommerce: Towards Online Video Advertising,2016,1
+P08,10.1016/j.simpa.2025.100759,W2626778328,10.48550/arxiv.1706.03762,Attention Is All You Need,2017,4
+P08,10.1016/j.simpa.2025.100759,W2742343242,10.1109/iccv.2017.618,Localizing Moments in Video with Natural Language,2017,1
+P08,10.1016/j.simpa.2025.100759,W2754570033,10.1109/icdm.2017.149,Multimodal Content Analysis for Effective Advertisements on YouTube,2017,1
+P08,10.1016/j.simpa.2025.100759,W2924590720,10.2991/icbmr-18.2019.16,Evaluating The Effect of YouTube Advertising towards Young Customers’ Purchase Intention,2019,1
+P08,10.1016/j.simpa.2025.100759,W2985875790,10.1017/s1351324919000457,Keyword extraction: Issues and methods,2019,2
+P08,10.1016/j.simpa.2025.100759,W3040354655,10.1080/23311975.2020.1787733,"Exploring YouTube Marketing Communication: Brand awareness, brand image and purchase intention in the millennial generation",2020,1
+P08,10.1016/j.simpa.2025.100759,W4205802693,10.1109/smc52423.2021.9659291,Identifying Sponsored Content in YouTube using Information Extraction,2021,1
+P08,10.1016/j.simpa.2025.100759,W4229023897,10.1136/tobaccocontrol-2021-057243,Understanding e-cigarette content and promotion on YouTube through machine learning,2022,1
+P08,10.1016/j.simpa.2025.100759,W4281768282,10.7717/peerj-cs.967,Impact analysis of keyword extraction using contextual word embedding,2022,1
+P08,10.1016/j.simpa.2025.100759,W4286110977,10.1177/01634437221111951,Towards the engagement economy: interconnected processes of commodification on YouTube,2022,1
+P08,10.1016/j.simpa.2025.100759,W4292760860,10.1145/3526113.3545672,Beyond Text Generation: Supporting Writers with Continuous Automatic Text Summaries,2022,1
+P08,10.1016/j.simpa.2025.100759,W4308887121,10.1017/pan.2022.26,Automated Coding of Political Campaign Advertisement Videos: An Empirical Validation Study,2022,1
+P08,10.1016/j.simpa.2025.100759,W4313152851,10.1007/978-3-031-19833-5_41,"GEB+: A Benchmark for Generic Event Boundary Captioning, Grounding and Retrieval",2022,1
+P08,10.1016/j.simpa.2025.100759,W4388105019,10.1109/icset59111.2023.10295108,A Comparative Study on Embedding Models for Keyword Extraction Using KeyBERT Method,2023,1
+P08,10.1016/j.simpa.2025.100759,W4394929444,10.1016/j.caeai.2024.100225,AI literacy and its implications for prompt engineering strategies,2024,1
+P08,10.1016/j.simpa.2025.100759,W4396734465,10.1145/3589334.3645585,Analyzing Ad Exposure and Content in Child-Oriented Videos on YouTube,2024,1
+P08,10.1016/j.simpa.2025.100759,W4402409658,10.1145/3643795.3648391,Toward a New Era of Rapid Development: Assessing GPT-4-Vision's Capabilities in UML-Based Code Generation,2024,1
+P08,10.1016/j.simpa.2025.100759,W4411233909,10.1109/i-coste63786.2024.11024962,Leveraging ChatGPT for Sponsored Ad Detection and Keyword Extraction in Youtube Videos,2024,1
+P09,10.1007/s44322-024-00016-7,W613985321,10.4135/9781849209441,Managing Quality in Qualitative Research,2007,1
+P09,10.1007/s44322-024-00016-7,W658305870,10.4324/9781315421575,Qualitative Inquiry and Human Rights,2016,1
+P09,10.1007/s44322-024-00016-7,W1542932561,10.4324/9780203029053,Research Methods in Education,2007,1
+P09,10.1007/s44322-024-00016-7,W1779308955,10.3109/09638288.2015.1045990,"“We definitely need an audience”: experiences of Twitter, Twitter networks and tweet content in adults with severe communication disabilities who use augmentative and alternative communication (AAC)",2015,1
+P09,10.1007/s44322-024-00016-7,W1981825942,10.1080/01463373.2013.776988,Consuming Image: How Mass Media Impact the Identity of People with Disabilities,2013,1
+P09,10.1007/s44322-024-00016-7,W2013398238,10.5964/jspp.v1i1.96,The Role of the Media in the Construction of Public Belief and Social Change,2013,1
+P09,10.1007/s44322-024-00016-7,W2020366741,10.1080/01488376.2014.896850,"Advocacy by Parents of Young Children With Special Needs: Activities, Processes, and Perceived Effectiveness",2014,1
+P09,10.1007/s44322-024-00016-7,W2024722741,10.2196/jmir.2466,Preferred Sources of Health Information in Persons With Multiple Sclerosis: Degree of Trust and Information Sought,2013,1
+P09,10.1007/s44322-024-00016-7,W2067015438,10.1080/09620210100200073,Excluding the included: A reconsideration of inclusive education,2001,1
+P09,10.1007/s44322-024-00016-7,W2145389931,10.1111/1467-9604.12036,The impact of media representation of disabilities on teachers' perceptions,2013,1
+P09,10.1007/s44322-024-00016-7,W2339297111,10.1177/1329878x1515400111,"Disability Media Participation: Opportunities, Obstacles and Politics",2015,1
+P09,10.1007/s44322-024-00016-7,W2473508694,,Participatory Culture in a Networked Era,2016,1
+P09,10.1007/s44322-024-00016-7,W2604504381,10.1080/09687599.2017.1307717,iConstruct: virtual disabilities in online settings,2017,1
+P09,10.1007/s44322-024-00016-7,W2735731324,10.1080/13603116.2017.1350324,Positioning young refugees in Australia: media discourse and social exclusion,2017,1
+P09,10.1007/s44322-024-00016-7,W2794775296,10.1016/j.tourman.2018.03.017,Using big data from Customer Relationship Management information systems to determine the client profile in the hotel sector,2018,1
+P09,10.1007/s44322-024-00016-7,W2797191246,,Alfabetización mediática y discapacidad: Análisis documental de literatura científica en Web of Science (WoS) y Scopus,2018,1
+P09,10.1007/s44322-024-00016-7,W2797202416,10.2139/ssrn.3144139,"Social Media, Political Polarization, and Political Disinformation: A Review of the Scientific Literature",2018,1
+P09,10.1007/s44322-024-00016-7,W2900555548,10.1093/ccc/tcy030,Rhetoric of Online Disability Activism: #CripTheVote and Civic Participation,2018,1
+P09,10.1007/s44322-024-00016-7,W2936437102,10.1080/13603116.2019.1602366,Belonging in an age of exclusion,2019,1
+P09,10.1007/s44322-024-00016-7,W2941291804,10.1145/3290605.3300757,#HandsOffMyADA: A Twitter Response to the ADA Education and Reform Act,2019,1
+P09,10.1007/s44322-024-00016-7,W2964134405,10.25019/mdke/7.2.07,Like Me: Generation Z and the Use of Social Media for Personal Branding,2019,1
+P09,10.1007/s44322-024-00016-7,W2964567219,10.1111/jcal.12377,Community building and knowledge sharing by individuals with disabilities using social media,2019,1
+P09,10.1007/s44322-024-00016-7,W2974361156,10.1080/02680939.2019.1664768,The rise of global policy networks in education: analyzing Twitter debates on inclusive education using social network analysis,2019,1
+P09,10.1007/s44322-024-00016-7,W2986176155,,Learn Power BI,2019,1
+P09,10.1007/s44322-024-00016-7,W2988450407,10.1080/01612840.2019.1648617,An Analysis of Twitter Discourse Regarding Identifying Language for People on the Autism Spectrum,2019,1
+P09,10.1007/s44322-024-00016-7,W2989891136,,Identidad y comunicación interactiva en salud: el discurso de las personas con baja visión en las redes sociales,2019,1
+P09,10.1007/s44322-024-00016-7,W3010141001,10.14201/scero20195047598,"Inclusiva sí, especial también: ¿revolución o resistencia? El ciberdebate sobre el cierre de los Centros de Educación Especial en España",2020,1
+P09,10.1007/s44322-024-00016-7,W3012132007,10.1016/j.alter.2020.02.001,Self-representations on social media: Reproducing and challenging discourses on disability,2020,1
+P09,10.1007/s44322-024-00016-7,W3023059212,10.1186/s40008-020-00214-4,Does financial inclusion reduce poverty and income inequality in developing countries? A panel data analysis,2020,1
+P09,10.1007/s44322-024-00016-7,W3092440760,10.3389/feduc.2020.492010,The Global Diffusion of Social Innovations – An Analysis of Twitter Communication Networks Related to Inclusive Education,2020,1
+P09,10.1007/s44322-024-00016-7,W3122606487,10.3145/epi.2021.ene.06,Percepción de las personas con discapacidad sobre su representación en los medios de comunicación,2021,1
+P09,10.1007/s44322-024-00016-7,W3122771337,10.1145/3428757.3429104,Web Scraping versus Twitter API: A Comparison for a Credibility Analysis,2020,1
+P09,10.1007/s44322-024-00016-7,W3131431022,10.1109/rita.2021.3052679,Functional Resignification and Technological Innovation as a Digital Teaching Competence,2021,1
+P09,10.1007/s44322-024-00016-7,W3187056701,10.1109/access.2021.3097492,Sentiment Analysis of Political Tweets From the 2019 Spanish Elections,2021,1
+P09,10.1007/s44322-024-00016-7,W3188508059,10.1016/j.energy.2021.121608,Combined vehicle to building (V2B) and vehicle to home (V2H) strategy to increase electric vehicle market share,2021,1
+P09,10.1007/s44322-024-00016-7,W3192083045,10.1080/1369118x.2021.1963463,‘Which part of my group do I represent?’: disability activism and social media users with concealable communicative disabilities,2021,1
+P09,10.1007/s44322-024-00016-7,W3204268184,10.1080/10705422.2021.1982802,"“Good morning, Twitter! What are you doing today to support the voice of people with #disability?”: disability and digital organizing",2021,1
+P09,10.1007/s44322-024-00016-7,W3214029749,,"Ciudadanía inclusiva, redes sociales y mujeres con discapacidad: oportunidades y riesgos",2021,1
+P09,10.1007/s44322-024-00016-7,W4221015637,10.26522/ssj.v16i2.2650,"Stim, Like, and Subscribe: Autistic Children and Family YouTube Channels (Dispatch)",2022,1
+P09,10.1007/s44322-024-00016-7,W4221115237,10.29333/ejmste/11927,Integrating Artificial Intelligence into Research on Emotions and Behaviors in Science Education,2022,1
+P09,10.1007/s44322-024-00016-7,W4225792552,10.1080/23297018.2022.2051198,Threats to valuing diverse voices in public debates about disability. A case study from social media*,2022,1
+P09,10.1007/s44322-024-00016-7,W4233849672,10.1007/978-1-4842-7176-6,Beginning Azure Cognitive Services: Data-Driven Decision Making Through Artificial Intelligence,2021,1
+P09,10.1007/s44322-024-00016-7,W4242609399,10.4135/9781526441867,Analyzing Qualitative Data,2018,1
+P09,10.1007/s44322-024-00016-7,W4290643746,10.1080/13603116.2022.2108512,"Education, power, and segregation. The psychoeducational report as an obstacle to inclusive education",2022,1
+P09,10.1007/s44322-024-00016-7,W4297333611,10.3916/c74-2023-04,Big Data and Business Intelligence on Twitter and Instagram for digital inclusion,2023,1
+P09,10.1007/s44322-024-00016-7,W4299557921,10.1007/978-1-349-86058-6,Social Work with Disabled People,1983,1
+P09,10.1007/s44322-024-00016-7,W4309745312,10.3145/epi.2022.nov.12,"Influencers with physical disabilities on Instagram: Features, visibility and business collaboration",2022,1
+P09,10.1007/s44322-024-00016-7,W4309921717,10.1080/09687599.2022.2143325,What’s in a news image? Framing people with disabilities in the changing society of China,2022,1
+P09,10.1007/s44322-024-00016-7,W4319813723,10.1111/jar.13080,Real change or more of the same? Analysing Australian media's portrayal of intellectual disability during the NDIS rollout,2023,1
+P09,10.1007/s44322-024-00016-7,W4382866885,10.7195/ri14.v21i2.2018,Percepción de las organizaciones de personas con discapacidad sobre el tratamiento mediático del colectivo en espacios informativos,2023,1
+P09,10.1007/s44322-024-00016-7,W4386074266,10.7195/ri14.v21i2.2006,Empleabilidad inclusiva y el papel de las redes sociales en la sociedad digital.,2023,1
+P09,10.1007/s44322-024-00016-7,W4397293892,10.1007/s44322-024-00010-z,Social media and non-university teachers from a gender perspective in Spain,2024,1
+P09,10.1007/s44322-024-00016-7,W7072577459,,(metadata tidak tersedia: W7072577459),,1
+P10,10.1145/3723349,W950853366,10.1007/978-3-642-24797-2_2,Supervised Sequence Labelling,2012,1
+P10,10.1145/3723349,W1940872118,10.48550/arxiv.1508.01991,Bidirectional LSTM-CRF Models for Sequence Tagging,2015,1
+P10,10.1145/3723349,W1979290264,10.1191/1478088706qp063oa,Using thematic analysis in psychology,2006,1
+P10,10.1145/3723349,W2032609839,10.1177/0963662515572068,Science communication on YouTube: Factors that affect channel and video popularity,2015,1
+P10,10.1145/3723349,W2066350381,10.1109/2.881692,The challenges of automatic summarization,2000,1
+P10,10.1145/3723349,W2170505850,10.1016/j.ipm.2009.03.002,A systematic analysis of performance measures for classification tasks,2009,1
+P10,10.1145/3723349,W2588531557,10.1145/2998181.2998256,"Video-based Evanescent, Anonymous, Asynchronous Social Interaction: Motivation and Adaption to Medium",2017,1
+P10,10.1145/3723349,W2626778328,10.48550/arxiv.1706.03762,Attention Is All You Need,2017,4
+P10,10.1145/3723349,W2749929993,10.1145/3098885,Exploring the Emerging Type of Comment for Online Videos,2017,1
+P10,10.1145/3723349,W2765242813,10.1109/icaicta.2017.8090986,Emotion classification on youtube comments using word embedding,2017,2
+P10,10.1145/3723349,W2794506852,10.1145/3191753,Joint Modeling of Heterogeneous Sensing Data for Depression Assessment via Multi-task Learning,2018,1
+P10,10.1145/3723349,W2896457183,10.48550/arxiv.1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2018,2
+P10,10.1145/3723349,W2908594383,10.1177/1049732318821692,What Influences Saturation? Estimating Sample Sizes in Focus Group Research,2019,1
+P10,10.1145/3723349,W2933991146,10.1007/978-3-030-16142-2_32,Gossiping the Videos: An Embedding-Based Generative Adversarial Framework for Time-Sync Comments Generation,2019,1
+P10,10.1145/3723349,W2936624838,10.1080/17501229.2019.1607356,Learning English from YouTubers: English L2 learners’ self-regulated language learning on YouTube,2019,1
+P10,10.1145/3723349,W2940790929,10.1145/3290605.3300719,"""Can you believe [1:21]?!"": Content and Time-Based Reference Patterns in Video Comments",2019,1
+P10,10.1145/3723349,W2952687932,10.1145/3329485,Danmaku: A New Paradigm of Social Interaction via Online Videos,2019,1
+P10,10.1145/3723349,W2962944176,10.1609/aaai.v33i01.33016810,LiveBot: Generating Live Video Comments Based on Visual and Textual Contexts,2019,2
+P10,10.1145/3723349,W2981372261,10.3389/fcomm.2019.00055,"Why Science Communication, and Does It Work? A Taxonomy of Science Communication Aims and a Survey of the Empirical Evidence",2019,1
+P10,10.1145/3723349,W2981852735,10.48550/arxiv.1910.10683,Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,2019,1
+P10,10.1145/3723349,W2985875790,10.1017/s1351324919000457,Keyword extraction: Issues and methods,2019,2
+P10,10.1145/3723349,W3011594683,10.1109/tkde.2020.2981314,A Survey on Deep Learning for Named Entity Recognition,2020,1
+P10,10.1145/3723349,W3030790448,10.1145/3313831.3376390,Snapstream: Snapshot-based Interaction in Live Streaming for Visual Art,2020,1
+P10,10.1145/3723349,W3033313169,10.48550/arxiv.2006.03022,Response to LiveBot: Generating Live Video Comments Based on Visual and Textual Contexts,2020,1
+P10,10.1145/3723349,W3091702048,10.1109/icccn49398.2020.9209649,SmartBullets: A Cloud-Assisted Bullet Screen Filter based on Deep Learning,2020,1
+P10,10.1145/3723349,W3093187109,10.1145/3394171.3413890,VideoIC: A Video Interactive Comments Dataset and Multimodal Multitask Learning for Comments Generation,2020,1
+P10,10.1145/3723349,W3093517588,10.48550/arxiv.2010.11934,mT5: A massively multilingual pre-trained text-to-text transformer,2020,1
+P10,10.1145/3723349,W3094066760,10.1145/3415166,Exploring Design Principles for Sharing of Personal Informatics Data on Ephemeral Social Media,2020,1
+P10,10.1145/3723349,W3127448204,10.1007/s11227-021-03652-4,Entity-level sentiment prediction in Danmaku video interaction,2021,1
+P10,10.1145/3723349,W3141797743,10.1109/tkde.2021.3070203,A Survey on Multi-Task Learning,2021,1
+P10,10.1145/3723349,W3156333129,10.1145/3439726,Deep Learning--based Text Classification: A Comprehensive Review,2021,1
+P10,10.1145/3723349,W3167057046,10.18653/v1/2021.maiworkshop-1.8,Cold Start Problem For Automated Live Video Comments,2021,1
+P10,10.1145/3723349,W3186582088,10.1016/j.ipm.2021.102687,Sending or not? A multimodal framework for Danmaku comment prediction,2021,1
+P10,10.1145/3723349,W3205011285,10.1145/3479555,Beyond Entertainment: Unpacking Danmaku and Comments' Role of Information Sharing and Sentiment Expression in Online Crisis Videos,2021,1
+P10,10.1145/3723349,W3207154678,10.1145/3462244.3479942,Knowing Where and What to Write in Automated Live Video Comments: A Unified Multi-Task Approach,2021,1
+P10,10.1145/3723349,W4205228460,10.1145/3492840,Understanding the Effects of Structured Note-taking Systems for Video-based Learners in Individual and Social Learning Contexts,2022,1
+P10,10.1145/3723349,W4205402135,10.17645/mac.v10i1.4737,Why Do People Return to Video Platforms? Millennials and Centennials on TikTok,2022,1
+P10,10.1145/3723349,W4206806269,10.1145/3487664.3487682,Selective Classification of Danmaku Comments Using Distributed Representations,2021,1
+P10,10.1145/3723349,W4225012760,10.1145/3491102.3517509,"“As Uploaders, We Have the Responsibility”: Individualized Professionalization of Bilibili Uploaders",2022,1
+P10,10.1145/3723349,W4225166778,10.17645/mac.v10i2.4996,Community-Building on Bilibili: The Social Impact of Danmu Comments,2022,1
+P10,10.1145/3723349,W4249354496,10.1109/icise-ie53922.2021.00253,"Analysis of the Role of Short Knowledge Videos in Bridging the ""Knowledge Gap"" in School Education in the 5G Era : ——Take bilibili as an Example",2021,1
+P10,10.1145/3723349,W4282053192,10.1145/3491140.3528279,Millions and Billions of Views: Understanding Popular Science and Knowledge Communication on Video-Sharing Platforms,2022,1
+P10,10.1145/3723349,W4293038479,10.1145/3487553.3524699,A Large-scale Temporal Analysis of User Lifespan Durability on the Reddit Social Media Platform,2022,1
+P10,10.1145/3723349,W4297499129,10.1016/j.inffus.2022.09.025,"Multimodal sentiment analysis: A systematic review of history, datasets, multimodal fusion methods, applications, challenges and future directions",2022,1
+P10,10.1145/3723349,W4309617553,10.1145/3555657,Building a Personalized Model for Social Media Textual Content Censorship,2022,1
+P10,10.1145/3723349,W4366587417,10.1145/3544548.3581476,Understanding Communication Strategies and Viewer Engagement with Science Knowledge Videos on Bilibili,2023,1
+P10,10.1145/3723349,W4367310191,10.1186/s40537-023-00737-0,Governance and sustainability of distributed continuum systems: a big data approach,2023,1
+P10,10.1145/3723349,W4385682256,10.1145/3581783.3612425,TikTalk: A Video-Based Dialogue Dataset for Multi-Modal Chitchat in Real World,2023,1
+P10,10.1145/3723349,W4387092439,10.1109/tetc.2023.3315131,A Privacy Enforcing Framework for Data Streams on the Edge,2023,1
+P10,10.1145/3723349,W4387100712,10.1038/d41586-023-03023-4,What’s the best chatbot for me? Researchers put LLMs through their paces,2023,1
+P10,10.1145/3723349,W4388189383,10.1145/3581783.3612078,VCMaster: Generating Diverse and Fluent Live Video Comments Based on Multimodal Contexts,2023,1
+P10,10.1145/3723349,W4390264293,10.1145/3638775,BNoteHelper: A Note-based Outline Generation Tool for Structured Learning on Video-sharing Platforms,2024,1
+P10,10.1145/3723349,W4391136507,10.1145/3641289,A Survey on Evaluation of Large Language Models,2024,1
+P10,10.1145/3723349,W4391473457,10.1145/3643829,"“HOT” ChatGPT: The Promise of ChatGPT in Detecting and Discriminating Hateful, Offensive, and Toxic Comments on Social Media",2024,1
+P10,10.1145/3723349,W4392131573,10.1145/3649447,Deep Multimodal Data Fusion,2024,1
+P10,10.1145/3723349,W4392270924,10.1145/3613904.3642490,Viblio: Introducing Credibility Signals and Citations to Video-Sharing Platforms,2024,1
+P10,10.1145/3723349,W4403790092,10.1145/3696472,DOMAIN: Explainable Credibility Assessment Tools for Empowering Online Readers Coping with Misinformation,2024,1
+P10,10.1145/3723349,W7062455584,,(metadata tidak tersedia: W7062455584),,1
+P10,10.1145/3723349,W7155906632,10.64346/plop2023p05,A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT,2024,1
+P11,10.15366/chimera2023.10.002,W163760944,10.5860/choice.47-2989,YouTube: online video and participatory culture,2010,1
+P11,10.15366/chimera2023.10.002,W205260337,10.1163/9789401203791,Corpus Linguistics and the Web,2007,1
+P11,10.15366/chimera2023.10.002,W1485140338,,Techniques for Sentiment Analysis and Topic Detection of Spanish Tweets: Preliminary Report,2012,1
+P11,10.15366/chimera2023.10.002,W1601068082,10.1007/978-1-4615-0933-2_1,Introduction to Topic Detection and Tracking,2002,1
+P11,10.15366/chimera2023.10.002,W1999562886,10.9781/ijimai.2014.254,Graph-based Techniques for Topic Classification of Tweets in Spanish,2014,1
+P11,10.15366/chimera2023.10.002,W2053968437,10.1145/1835449.1835643,Short text classification in twitter to improve information filtering,2010,1
+P11,10.15366/chimera2023.10.002,W2062946872,10.1177/0075424204269894,"Querying Keywords: Questions of Difference, Frequency, and Sense in Keywords Analysis",2004,1
+P11,10.15366/chimera2023.10.002,W2066649178,10.1515/jplr.2010.011,Trolling in asynchronous computer-mediated communication: From user discussions to academic definitions,2010,1
+P11,10.15366/chimera2023.10.002,W2102831150,10.1109/tkde.2005.66,Toward integrating feature selection algorithms for classification and clustering,2005,1
+P11,10.15366/chimera2023.10.002,W2128065064,10.5120/3358-4633,Automatic Text Classification: A Technical Review,2011,1
+P11,10.15366/chimera2023.10.002,W2137349054,10.1109/icdmw.2011.171,Twitter Trending Topic Classification,2011,1
+P11,10.15366/chimera2023.10.002,W2146645312,10.1177/0165551514561652,A linguistic approach for determining the topics of Spanish Twitter messages,2014,1
+P11,10.15366/chimera2023.10.002,W2162223169,10.1016/j.ipm.2011.12.005,A new feature selection based on comprehensive measurement both in inter-category and intra-category for text categorization,2012,1
+P11,10.15366/chimera2023.10.002,W2171645516,10.1145/1871437.1871741,Classifying sentiment in microblogs: is brevity an advantage?,2010,1
+P11,10.15366/chimera2023.10.002,W2340455726,10.1515/cllt-2015-0030,Log-likelihood and odds ratio: Keyness statistics for different purposes of keyword analysis,2018,1
+P11,10.15366/chimera2023.10.002,W2478930746,10.5040/9781472593740,Antagonism on YouTube : Metaphor in Online Discourse,2014,1
+P11,10.15366/chimera2023.10.002,W2800318991,10.1007/s11042-018-6083-5,Feature selection for text classification: A review,2018,1
+P11,10.15366/chimera2023.10.002,W2803528929,10.1007/978-3-319-91947-8_6,Automatic Identification and Classification of Misogynistic Language on Twitter,2018,1
+P11,10.15366/chimera2023.10.002,W2889062478,,Misogyny Identification Through SVM at IberEval 2018.,2018,1
+P11,10.15366/chimera2023.10.002,W2906979176,10.4000/books.aaccademia.4497,Overview of the Evalita 2018 Task on Automatic Misogyny Identification (AMI),2018,1
+P11,10.15366/chimera2023.10.002,W2954226438,10.18653/v1/s19-2007,SemEval-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in Twitter,2019,1
+P11,10.15366/chimera2023.10.002,W2955640859,10.18653/v1/s19-2084,SINAI at SemEval-2019 Task 5: Ensemble learning to detect hate speech against inmigrants and women in English and Spanish tweets,2019,1
+P11,10.15366/chimera2023.10.002,W2967052790,,Authorship Attributionon Crime–Related Social Media. Research on the Darknet in Forensic Linguistics,2018,1
+P11,10.15366/chimera2023.10.002,W3035119815,10.1109/jbhi.2020.3001216,Deep Sentiment Classification and Topic Discovery on Novel Coronavirus or COVID-19 Online Discussions: NLP Using LSTM Recurrent Neural Network Approach,2020,1
+P11,10.15366/chimera2023.10.002,W3081483437,10.1016/j.future.2020.08.032,Detecting misogyny in Spanish tweets. An approach based on linguistics features and word embeddings,2020,1
+P11,10.15366/chimera2023.10.002,W3131247433,,Practical Natural Language Processing: A Comprehensive Guide to Building Real-World NLP Systems,2020,1
+P11,10.15366/chimera2023.10.002,W3163841364,10.1016/j.knosys.2021.107134,"A comprehensive survey on sentiment analysis: Approaches, challenges and trends",2021,1
+P11,10.15366/chimera2023.10.002,W3201772626,10.3390/su131910856,"Applying Text Mining, Clustering Analysis, and Latent Dirichlet Allocation Techniques for Topic Classification of Environmental Education Journals",2021,1
+P11,10.15366/chimera2023.10.002,W4205184193,10.1561/1500000011,Opinion Mining and Sentiment Analysis,2008,1
+P11,10.15366/chimera2023.10.002,W4205905939,10.1075/scl.22,Textual Patterns: Key words and corpus analysis in language education,2006,1
+P11,10.15366/chimera2023.10.002,W4234630637,,(metadata tidak tersedia: W4234630637),,1
+P11,10.15366/chimera2023.10.002,W4387449659,10.1007/s12652-023-04712-8,Emotion detection and semantic trends during COVID-19 social isolation using artificial intelligence techniques,2023,1
+P12,10.1177/17479541251380027,W1832693441,10.3115/v1/d14-1181,Convolutional Neural Networks for Sentence Classification,2014,1
+P12,10.1177/17479541251380027,W2079735306,10.1016/j.neunet.2005.06.042,Framewise phoneme classification with bidirectional LSTM and other neural network architectures,2005,1
+P12,10.1177/17479541251380027,W2122517769,10.1207/s15327965pli1104_01,"The ""What"" and ""Why"" of Goal Pursuits: Human Needs and the Self-Determination of Behavior",2000,1
+P12,10.1177/17479541251380027,W2142306706,10.1145/2665065,On the Dynamics of Social Media Popularity: A YouTube Case Study,2014,1
+P12,10.1177/17479541251380027,W2156909104,10.1007/978-1-4757-2440-0,The Nature of Statistical Learning Theory,1995,1
+P12,10.1177/17479541251380027,W2295598076,10.1145/2939672.2939785,XGBoost: A Scalable Tree Boosting System,2016,1
+P12,10.1177/17479541251380027,W2568449313,10.3389/fpubh.2016.00289,Behavior Change with Fitness Technology in Sedentary Adults: A Review of the Evidence for Increasing Physical Activity,2017,1
+P12,10.1177/17479541251380027,W2667076282,10.1007/978-981-10-8438-6_2,A Deep Neural Architecture for Sentence-Level Sentiment Classification in Twitter Social Networking,2018,1
+P12,10.1177/17479541251380027,W2774455770,10.48550/arxiv.1711.10718,Predicting the Popularity of Online Videos via Deep Neural Networks,2017,1
+P12,10.1177/17479541251380027,W2786090428,10.1007/978-3-319-74690-6_31,Comparative Sentiment Analysis on a Set of Movie Reviews Using Deep Learning Approach,2018,1
+P12,10.1177/17479541251380027,W2805180890,10.1016/j.procs.2018.05.029,Sentiment classification of online consumer reviews using word vector representations,2018,1
+P12,10.1177/17479541251380027,W2945597220,10.1007/978-3-030-20912-4_51,Sentiment Analysis of YouTube Video Comments Using Deep Neural Networks,2019,2
+P12,10.1177/17479541251380027,W2963341956,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2019,4
+P12,10.1177/17479541251380027,W2972086971,10.1504/ijbem.2019.102654,"Social Media Management, Objectification and Measurement in an Emerging Market",2019,1
+P12,10.1177/17479541251380027,W2979513396,10.1007/s00500-019-04402-8,Exploration of social media for sentiment analysis using deep learning,2019,1
+P12,10.1177/17479541251380027,W2984839740,10.1108/intr-07-2018-0346,"The network ROI: Concept, metrics, and measurement of social media returns (a Facebook experiment)",2019,1
+P12,10.1177/17479541251380027,W3048659618,10.1007/s13042-020-01175-7,Cross-domain sentiment aware word embeddings for review sentiment analysis,2020,1
+P12,10.1177/17479541251380027,W3093753128,10.3390/ijerph17207639,The Use of Smartphone Fitness Applications: The Role of Self-Efficacy and Self-Regulation,2020,1
+P12,10.1177/17479541251380027,W3121650685,10.2196/23389,The Use of Digital Platforms for Adults’ and Adolescents’ Physical Activity During the COVID-19 Pandemic (Our Life at Home): Survey Study,2021,1
+P12,10.1177/17479541251380027,W3156627980,10.1109/icais50930.2021.9396049,Sentiment Analysis for Youtube Videos with User Comments: Review,2021,1
+P12,10.1177/17479541251380027,W3161351950,10.1111/joca.12375,Web workouts and consumer well‐being: The role of digital‐physical activity during the UK COVID ‐19 lockdown,2021,1
+P12,10.1177/17479541251380027,W3193487488,10.1007/s43039-021-00035-8,Conceptualising and measuring social media engagement: A systematic literature review,2021,1
+P12,10.1177/17479541251380027,W4283032097,10.1016/j.ijhcs.2022.102870,Workout connections: Investigating social interactions in online group exercise classes,2022,1
+P12,10.1177/17479541251380027,W4283802017,10.1145/3524617,Learning Pixel Affinity Pyramid for Arbitrary-Shaped Text Detection,2023,1
+P12,10.1177/17479541251380027,W4285096978,10.2147/prbm.s369020,The COVID-19 Pandemic and Overall Wellbeing: Mediating Role of Virtual Reality Fitness for Physical-Psychological Health and Physical Activity,2022,1
+P12,10.1177/17479541251380027,W4308416042,10.3389/fpubh.2022.1027694,Exploring public attitudes toward live-streaming fitness in China: A sentiment and content analysis of China's social media Weibo,2022,1
+P12,10.1177/17479541251380027,W4311680652,10.1007/s10660-022-09642-9,Predicting video views of web series based on comment sentiment analysis and improved stacking ensemble model,2022,1
+P12,10.1177/17479541251380027,W4313500949,10.32350/ihr.0102.02,Comparison of the Effectiveness of Home-Based Workouts and Gym Training according to Caloric Intake,2021,1
+P12,10.1177/17479541251380027,W4362610212,10.1049/cth2.12463,Sentiment analysis and research based on two‐channel parallel hybrid neural network model with attention mechanism,2023,1
+P12,10.1177/17479541251380027,W4383226692,10.1016/j.puhe.2023.06.040,Analysing features of home-based workout during COVID-19 pandemic: a systematic review,2023,1
+P12,10.1177/17479541251380027,W4388068872,10.37231/myjas.2023.8.2.353,Exploring YouTube Comments to Understand Public Sentiment on COVID-19 Vaccines through Deep Learning-based Sentiment Analysis,2023,1
+P12,10.1177/17479541251380027,W4389777578,10.1109/iisa59645.2023.10345900,YouTube Sentiment Analysis on Healthcare Product Campaigns: Combining Lexicons and Machine Learning Models,2023,1
+P12,10.1177/17479541251380027,W4390231613,10.32604/jnm.2023.045792,Topic Modelling and Sentiment Analysis on YouTube Sustainable Fashion Comments,2023,1
+P12,10.1177/17479541251380027,W4403617157,10.3389/fpubh.2024.1414837,Tendencies and characteristics of public fitness behavior in the digital era: an Internet ethnography study based on the K Community in China,2024,1
+P12,10.1177/17479541251380027,W4409433144,10.1109/access.2026.3693919,"On the Impact of Language Nuances on Sentiment Analysis With Large Language Models: Paraphrasing, Sarcasm, and Emojis",2026,1
+P13,10.1016/j.heliyon.2024.e35812,W1567923459,,(metadata tidak tersedia: W1567923459),,1
+P13,10.1016/j.heliyon.2024.e35812,W1964698778,10.1093/applin/16.3.307,Vocabulary Size and Use: Lexical Richness in L2 Written Production,1995,1
+P13,10.1016/j.heliyon.2024.e35812,W1970191301,10.1145/2009916.2010028,Improved video categorization from text metadata and user comments,2011,2
+P13,10.1016/j.heliyon.2024.e35812,W2163803148,10.1109/hicss.2014.231,Word Cloud Explorer: Text Analytics Based on Word Clouds,2014,1
+P13,10.1016/j.heliyon.2024.e35812,W2550990221,10.1109/ccst.2016.7815692,Metadata extraction and classification of YouTube videos using sentiment analysis,2016,1
+P13,10.1016/j.heliyon.2024.e35812,W2884159461,10.1109/tnnls.2020.2979670,A Survey of the Usages of Deep Learning for Natural Language Processing,2020,1
+P13,10.1016/j.heliyon.2024.e35812,W2945597220,10.1007/978-3-030-20912-4_51,Sentiment Analysis of YouTube Video Comments Using Deep Neural Networks,2019,2
+P13,10.1016/j.heliyon.2024.e35812,W3004334530,10.1109/icccis48478.2019.8974514,YouTube Video Classification based on Title and Description Text,2019,2
+P13,10.1016/j.heliyon.2024.e35812,W3017305345,10.3390/app10082788,GBSVM: Sentiment Classification from Unstructured Reviews Using Ensemble Classifier,2020,1
+P13,10.1016/j.heliyon.2024.e35812,W3042780833,10.1109/itoec49072.2020.9141747,Text classification based recurrent neural network,2020,1
+P13,10.1016/j.heliyon.2024.e35812,W3043719549,10.1109/itoec49072.2020.9141692,n-BiLSTM: BiLSTM with n-gram Features for Text Classification,2020,1
+P13,10.1016/j.heliyon.2024.e35812,W3102050496,10.1016/j.procs.2020.10.084,Analysis and Classification of User Comments on YouTube Videos,2020,2
+P13,10.1016/j.heliyon.2024.e35812,W3132408618,10.1109/cse50738.2020.00012,Hybrid Neural Network Text Classification Combining TCN and GRU,2020,1
+P13,10.1016/j.heliyon.2024.e35812,W3157494938,10.1007/s12652-021-03149-1,Employees reviews classification and evaluation (ERCE) model using supervised machine learning approaches,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W3158933916,10.1109/icsp51882.2021.9408716,Improved deep learning model text classification,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W3164947024,10.1109/access.2021.3083638,Impact of SMOTE on Imbalanced Text Features for Toxic Comments Classification Using RVVC Model,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W3167335427,10.1109/access.2021.3088838,Determining the Efficiency of Drugs Under Special Conditions From Users’ Reviews on Healthcare Web Forums,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W3195105121,10.7717/peerj-cs.645,Detecting sarcasm in multi-domain datasets using convolutional neural networks and long short term memory network model,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W3196382921,10.1109/ieit53597.2021.00029,Text Classification Study Based on Graph Convolutional Neural Networks,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W3200762062,10.1109/icnlp52887.2021.00011,A Corpus Preprocessing Method for Syllable-Level Tibetan Text Classification,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W3205067936,10.7717/peerj-cs.745,Deepfake tweets classification using stacked Bi-LSTM and words embedding,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W4206237654,10.5220/0010515800003000,Three-year Trends in YouTube Video Content and Encoding,2021,1
+P13,10.1016/j.heliyon.2024.e35812,W4210379867,10.1109/access.2022.3147519,A Deep Learning-Based Approach for Inappropriate Content Detection and Classification of YouTube Videos,2022,1
+P13,10.1016/j.heliyon.2024.e35812,W4231779508,10.1002/asi.21291,Text‐based video content classification for online video‐sharing sites,2010,2
+P13,10.1016/j.heliyon.2024.e35812,W4367555203,10.1016/j.heliyon.2023.e15670,"Comparison of pre-trained language models in terms of carbon emissions, time and accuracy in multi-label text classification using AutoML",2023,1
+P13,10.1016/j.heliyon.2024.e35812,W4382753576,10.1016/j.heliyon.2023.e17806,Food safety news events classification via a hierarchical transformer model,2023,1
+P13,10.1016/j.heliyon.2024.e35812,W4386865772,10.1016/j.heliyon.2023.e20281,Sentiment analysis in multilingual context: Comparative analysis of machine learning and hybrid deep learning models,2023,1
+P13,10.1016/j.heliyon.2024.e35812,W4391309323,10.1016/j.heliyon.2024.e25464,Author identification of literary works based on text analysis and deep learning,2024,1
+P14,10.61628/jsce.v7i3.2759,W2566079294,10.1145/3446776,Understanding deep learning (still) requires rethinking generalization,2021,1
+P14,10.61628/jsce.v7i3.2759,W2619383789,10.1109/tpami.2018.2798607,Multimodal Machine Learning: A Survey and Taxonomy,2018,1
+P14,10.61628/jsce.v7i3.2759,W2889171966,10.1016/j.procs.2018.08.169,A Dataset and Preliminaries Study for Abusive Language Detection in Indonesian Social Media,2018,1
+P14,10.61628/jsce.v7i3.2759,W2973089652,10.18653/v1/w19-3506,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,2019,1
+P14,10.61628/jsce.v7i3.2759,W2979791645,10.1109/wacv45572.2020.9093414,Exploring Hate Speech Detection in Multimodal Publications,2020,1
+P14,10.61628/jsce.v7i3.2759,W3023989664,10.48550/arxiv.2005.04790,The Hateful Memes Challenge: Detecting Hate Speech in Multimodal Memes,2020,1
+P14,10.61628/jsce.v7i3.2759,W3032412857,10.13025/21394,Multimodal Meme Dataset (MultiOFF) for Identifying Offensive Content in Image and Text,2020,1
+P14,10.61628/jsce.v7i3.2759,W3153990350,10.1007/s12525-021-00475-2,Machine learning and deep learning,2021,1
+P14,10.61628/jsce.v7i3.2759,W3176937211,10.1016/j.ipm.2021.102664,AOMD: An analogy-aware approach to offensive meme detection on social media,2021,1
+P14,10.61628/jsce.v7i3.2759,W4205481031,10.1109/bigdata52589.2021.9671955,Multi-modal Hate Speech Detection using Machine Learning,2021,1
+P14,10.61628/jsce.v7i3.2759,W4253406917,10.18178/wcse.2021.06.029,Long Short-Term Memory for Hate Speech and Abusive Language Detection on Indonesian Youtube Comment Section,2021,1
+P14,10.61628/jsce.v7i3.2759,W4317566631,10.1007/s00530-023-01051-8,A literature survey on multimodal and multilingual automatic hate speech identification,2023,1
+P14,10.61628/jsce.v7i3.2759,W4380302040,10.1609/icwsm.v17i1.22209,HateMM: A Multi-Modal Dataset for Hate Video Classification,2023,1
+P14,10.61628/jsce.v7i3.2759,W4385336434,10.1016/j.heliyon.2023.e18647,Hate speech and abusive language detection in Indonesian social media: Progress and challenges,2023,1
+P14,10.61628/jsce.v7i3.2759,W4385573612,10.18653/v1/2022.case-1,Proceedings of the 5th Workshop on Challenges and Applications of Automated Extraction of Socio-political Events from Text (CASE),2022,1
+P14,10.61628/jsce.v7i3.2759,W4385805046,10.1109/cvprw59228.2023.00193,CrisisHateMM: Multimodal Analysis of Directed and Undirected Hate Speech in Text-Embedded Images from Russia-Ukraine Conflict,2023,1
+P14,10.61628/jsce.v7i3.2759,W4409475578,10.1038/s41598-025-94069-z,A comprehensive framework for multi-modal hate speech detection in social media using deep learning,2025,1
+P14,10.61628/jsce.v7i3.2759,W7021070245,,(metadata tidak tersedia: W7021070245),,1
+P14,10.61628/jsce.v7i3.2759,W7126426544,10.18653/v1/2024.case-1,Proceedings of the 7th Workshop on Challenges and Applications of Automated Extraction of Socio-political Events from Text (CASE 2024),2024,1
+P15,10.2196/56080,W135978924,,The Health Literacy of America's Adults: Results from the 2003 National Assessment of Adult Literacy. NCES 2006-483.,2006,1
+P15,10.2196/56080,W1278429824,10.1038/gim.2015.118,"Development and preliminary evaluation of an online educational video about whole-genome sequencing for research participants, patients, and the general public",2015,1
+P15,10.2196/56080,W1507711477,10.21236/ada006655,"Derivation of New Readability Formulas (Automated Readability Index, Fog Count and Flesch Reading Ease Formula) for Navy Enlisted Personnel",1975,1
+P15,10.2196/56080,W1978765295,10.2202/1557-4679.1275,Sample Size Requirements for Interval Estimation of the Kappa Statistic for Interobserver Agreement Studies with a Binary Outcome and Multiple Raters,2010,1
+P15,10.2196/56080,W1999434011,10.1371/journal.pone.0082469,Is Content Really King? An Objective Analysis of the Public's Response to Medical Videos on YouTube,2013,1
+P15,10.2196/56080,W2004443852,10.1093/applin/ams059,‘Use the active voice whenever possible’: The Impact of Style Guidelines in Medical Journals,2012,1
+P15,10.2196/56080,W2019252977,10.1117/12.206348,Scene change detection and content-based sampling of video sequences,1995,1
+P15,10.2196/56080,W2033256038,10.1109/asru.2013.6707758,Large scale deep neural network acoustic modeling with semi-supervised training data for YouTube video transcription,2013,1
+P15,10.2196/56080,W2048679005,10.1145/279943.279962,Combining labeled and unlabeled data with co-training,1998,1
+P15,10.2196/56080,W2051657003,10.1006/cviu.1998.0711,Efficient Scene Change Detection and Camera Motion Annotation for Video Classification,1998,1
+P15,10.2196/56080,W2101761001,10.1186/1471-2458-12-80,Health literacy and public health: A systematic review and integration of definitions and models,2012,1
+P15,10.2196/56080,W2101950949,10.1016/j.pec.2014.05.027,Development of the Patient Education Materials Assessment Tool (PEMAT): A new measure of understandability and actionability for print and audiovisual patient information,2014,1
+P15,10.2196/56080,W2104660959,10.1109/tkde.2010.158,When Does Cotraining Work in Real Data?,2010,1
+P15,10.2196/56080,W2109412002,10.1109/cvpr.2003.1211489,Scene detection in Hollywood movies and TV shows,2003,1
+P15,10.2196/56080,W2120671873,10.1370/afm.821,Understanding Concordance in Patient-Physician Relationships: Personal and Ethnic Dimensions of Shared Identity,2008,1
+P15,10.2196/56080,W2121822578,10.1186/2251-6581-12-14,Role of self-care in management of diabetes mellitus,2013,1
+P15,10.2196/56080,W2126563661,10.1177/1460458213512220,Healthcare information on YouTube: A systematic review,2014,2
+P15,10.2196/56080,W2126912606,10.1111/hex.12395,Medical terminology in online patient–patient communication: evidence of high health literacy?,2015,1
+P15,10.2196/56080,W2135498674,10.2196/jmir.1933,"A New Dimension of Health Care: Systematic Review of the Uses, Benefits, and Limitations of Social Media for Health Communication",2013,1
+P15,10.2196/56080,W2136148671,10.2466/pr0.1966.19.1.3,The Intraclass Correlation Coefficient as a Measure of Reliability,1966,1
+P15,10.2196/56080,W2154259852,10.1145/2600428.2609599,Addressing cold start in recommender systems: a semi-supervised co-training algorithm,2014,1
+P15,10.2196/56080,W2165560933,10.2522/ptj.20080020,Epidemiology of Diabetes and Diabetes-Related Complications,2008,1
+P15,10.2196/56080,W2169205257,10.1177/1460458213476969,Empowering patients through social media: The benefits and challenges,2014,1
+P15,10.2196/56080,W2346644600,10.5888/pcd13.150478,A Mismatch Between Patient Education Materials About Sickle Cell Disease and the Literacy Level of Their Intended Audience,2016,1
+P15,10.2196/56080,W2489861309,10.1186/s12886-016-0315-0,Readability of patient education materials in ophthalmology: a single-institution study and systematic review,2016,1
+P15,10.2196/56080,W2612904591,10.1093/jamia/ocx045,Mining e-cigarette adverse events in social media using Bi-LSTM recurrent neural network with word embedding representation,2017,1
+P15,10.2196/56080,W2620925856,10.1001/jama.2017.7156,Overall Survival Results of a Trial Assessing Patient-Reported Outcomes for Symptom Monitoring During Routine Cancer Treatment,2017,1
+P15,10.2196/56080,W2752248253,10.1016/j.pec.2017.09.003,Interrater reliability of the Patient Education Materials Assessment Tool (PEMAT),2017,1
+P15,10.2196/56080,W2769003566,10.25300/misq/2020/15107,Go To YouTube and Call Me in the Morning: Use of Social Media for Chronic Conditions,2020,1
+P15,10.2196/56080,W2907836773,10.1111/phn.12577,Assessing of the audiovisual patient educational materials on diabetes care with PEMAT,2019,1
+P15,10.2196/56080,W2953490745,10.1093/nop/npz031,Evaluation of patient education materials for stereotactic radiosurgery from high-performing neurosurgery hospitals and professional societies,2019,1
+P15,10.2196/56080,W2969720013,10.2196/13440,"A Protocol-Driven, Bedside Digital Conversational Agent to Support Nurse Teams and Mitigate Risks of Hospitalization in Older Adults: Case Control Pre-Post Study",2019,1
+P15,10.2196/56080,W2972749265,10.1177/0033354919874074,Online Health Information Seeking Among US Adults: Measuring Progress Toward a Healthy People 2020 Objective,2019,3
+P15,10.2196/56080,W2976474907,10.1177/0017896919876668,Evaluating literacy levels of patient education materials for a sickle cell transition group education programme,2019,1
+P15,10.2196/56080,W2983452894,10.1177/2047487319878371,Diabetes as a cardiovascular risk factor: An overview of global trends of macro and micro vascular complications,2019,1
+P15,10.2196/56080,W2992972360,10.1016/j.jpurol.2019.11.011,Consulting “Dr. YouTube”: an objective evaluation of hypospadias videos on a popular video-sharing website,2019,1
+P15,10.2196/56080,W2995717790,10.2196/15861,Promoting Reproducible Research for Characterizing Nonmedical Use of Medications Through Data Annotation: Description of a Twitter Corpus and Guidelines,2020,1
+P15,10.2196/56080,W2996560972,10.1016/j.arthro.2019.07.033,Quality of Online Video Resources Concerning Patient Education for the Meniscus: A YouTube‐Based Quality‐Control Study,2020,3
+P15,10.2196/56080,W3022957976,10.1017/dmp.2020.151,Public Health Communication in Time of Crisis: Readability of On-Line COVID-19 Information,2020,1
+P15,10.2196/56080,W3048594214,10.2196/14088,Role of Health Literacy in Health-Related Information-Seeking Behavior Online: Cross-sectional Study,2021,1
+P15,10.2196/56080,W3049456494,10.1001/jamanetworkopen.2020.18033,Comparison of Readability of Official Public Health Information About COVID-19 on Websites of International Agencies and the Governments of 15 Countries,2020,1
+P15,10.2196/56080,W3156760058,10.1080/10810730.2021.1903627,Using Social Media for Health: National Data from HINTS 2019,2021,1
+P15,10.2196/56080,W3207142974,10.2196/25497,Harnessing Machine Learning to Personalize Web-Based Health Care Content,2021,1
+P15,10.2196/56080,W4213009331,10.1017/cbo9780511809071,Introduction to Information Retrieval,2008,1
+P15,10.2196/56080,W4311102276,10.1016/j.hlpt.2022.100702,Addressing algorithmic bias and the perpetuation of health inequities: An AI bias aware framework,2022,1
+P15,10.2196/56080,W4311576974,10.2196/40589,Applications of Artificial Intelligence to Obesity Research: Scoping Review of Methodologies,2022,1
+P15,10.2196/56080,W4366256915,10.1016/j.dss.2023.113982,Human-machine collaboration for feature selection and integration to improve congestive Heart failure risk prediction,2023,1
+P15,10.2196/56080,W4377224085,10.31478/202305b,"Identifying Credible Sources of Health Information in Social Media: Phase 2—Considerations for Non-Accredited Nonprofit Organizations, For-Profit Entities, and Individual Sources",2023,1
+P15,10.2196/56080,W4379093826,10.2196/47225,Public Surveillance of Social Media for Suicide Using Advanced Deep Learning Models in Japan: Time Series Study From 2012 to 2022,2023,1
+P15,10.2196/56080,W4391677555,10.1080/10580530.2024.2312380,On Expert-Machine Partnership to Predict Mortality of Congestive Heart Failure Patients,2024,1
+P15,10.2196/56080,W7231859947,,(metadata tidak tersedia: W7231859947),,1
+P16,10.1007/978-3-031-70595-3_46,W2061675541,10.1016/j.culher.2013.04.004,Learning cultural heritage by serious games,2013,1
+P16,10.1007/978-3-031-70595-3_46,W2185947643,10.1016/j.entcom.2015.11.003,Entertaining the similarities and distinctions between serious games and virtual heritage projects,2015,1
+P16,10.1007/978-3-031-70595-3_46,W2572991306,10.1016/j.compedu.2017.01.007,"Analyzing the educational design, use and effect of spatial games for cultural heritage: A literature review",2017,1
+P16,10.1007/978-3-031-70595-3_46,W2601888862,10.5220/0006347004290435,Using Serious Games for Intangible Cultural Heritage (ICH) Education: A Journey into the Canto a Tenore Singing Style,2017,1
+P16,10.1007/978-3-031-70595-3_46,W2607861361,10.1007/978-3-319-49607-8_15,Multimodal Serious Games Technologies for Cultural Heritage,2017,1
+P16,10.1007/978-3-031-70595-3_46,W2915190073,10.1145/3292057,Do Game Designers’ Decisions Related to Visual Activities Affect Knowledge Acquisition in Cultural Heritage Games? An Evaluation From a Human Cognitive Processing Perspective,2019,1
+P16,10.1007/978-3-031-70595-3_46,W3004538625,10.1016/j.jhtm.2020.01.010,Serious games as interpretive tools in complex natural tourist attractions,2020,1
+P16,10.1007/978-3-031-70595-3_46,W3180231747,10.30687/mag/2724-3923/2021/03/005,The Use of Serious Games as an Educational and Dissemination Tool for Archaeological Heritage Potential and Challenges for the Future,2021,1
+P16,10.1007/978-3-031-70595-3_46,W4294647197,10.1016/j.daach.2022.e00238,Virtual reality for the enhancement of cultural tangible and intangible heritage: The case study of the Castle of Corsano,2022,1
+P16,10.1007/978-3-031-70595-3_46,W4310894728,10.1016/j.compedu.2022.104704,"Academically meaningful play: Designing digital games for the classroom to support meaningful gameplay, meaningful learning, and meaningful access",2022,1
+P16,10.1007/978-3-031-70595-3_46,W4313420543,10.1016/j.compedu.2022.104698,Exploring students’ learning support use in digital game-based math learning: A mixed-methods approach using machine learning and multi-cases study,2022,1
+P16,10.1007/978-3-031-70595-3_46,W4313473353,10.3390/educsci13010047,Serious Games in Cultural Heritage: A Review of Practices and Considerations in the Design of Location-Based Games,2022,1
+P16,10.1007/978-3-031-70595-3_46,W4318476804,10.3390/su15032350,Maximizing Engagement with Cultural Heritage through Video Games,2023,1
+P16,10.1007/978-3-031-70595-3_46,W4385774318,10.1016/j.tate.2023.104278,What do secondary teachers think about digital games for learning: Stupid fixation or the future of education?,2023,2
+P16,10.1007/978-3-031-70595-3_46,W4386356383,10.55630/dipp.2023.13.21,Educational Video Games as Tools for Raising Awareness of the Protection and Preservation of Cultural Heritage,2023,2
+P16,10.1007/978-3-031-70595-3_46,W4388440260,10.1016/j.cexr.2023.100042,The impact of mixed reality serious games on mortise and tenon learning in college students,2023,1
+P16,10.1007/978-3-031-70595-3_46,W4388827539,10.1016/j.cexr.2023.100044,Towards participatory activities with augmented reality for cultural heritage: A literature review,2023,1
+P16,10.1007/978-3-031-70595-3_46,W4391197566,10.1016/j.culher.2024.01.004,Augmented reality and serious game to engage the alpha generation in urban cultural heritage,2024,1
+P16,10.1007/978-3-031-70595-3_46,W4391895815,10.1007/978-3-031-53549-9_12,Usage of the Summary Model DELIS-CH for Starting the Design Process of an Educational Video Game for Cultural Heritage,2024,2
+P16,10.1007/978-3-031-70595-3_46,W4392752504,10.1016/j.heliyon.2024.e28108,Serious educational games for children: A comprehensive framework,2024,2
+P16,10.1007/978-3-031-70595-3_46,W4401072135,10.1016/j.ifacol.2024.07.178,A Conception of an Instrument Supporting the Design of Educational Video Games for Cultural Heritage,2024,1
+P17,10.1007/978-3-031-64779-6_5,W2004613914,10.1109/4236.895018,Framework for the semantic Web: an RDF tutorial,2000,1
+P17,10.1007/978-3-031-64779-6_5,W2115105883,10.1109/t4e.2011.23,Automated Tagging to Enable Fine-Grained Browsing of Lecture Videos,2011,1
+P17,10.1007/978-3-031-64779-6_5,W2146950091,10.1109/18.61115,Divergence measures based on the Shannon entropy,1991,1
+P17,10.1007/978-3-031-64779-6_5,W2784041417,10.48550/arxiv.1801.03493,Focus: Querying Large Video Datasets with Low Latency and Low Cost,2018,1
+P17,10.1007/978-3-031-64779-6_5,W2922339788,10.1007/s10857-019-09429-0,Video tagging as a window into teacher noticing,2019,1
+P17,10.1007/978-3-031-64779-6_5,W3006903496,10.35671/telematika.v13i1.941,Synonym Measurement Through Semantic Similarity Using the SOC-PMI Method,2020,1
+P17,10.1007/978-3-031-64779-6_5,W3164838195,10.1007/978-981-16-0749-3_73,OntoVidRec: A Staged Knowledge Aggregation Scheme for Annotations-Based Video Retrieval Using Ontology Matching,2021,1
+P17,10.1007/978-3-031-64779-6_5,W3206348839,,A Video-tagging Tool to Support the Flipped Classroom,2021,1
+P17,10.1007/978-3-031-64779-6_5,W4234109059,10.5260/chara.18.1.31,SHERPA/RoMEO,2016,1
+P17,10.1007/978-3-031-64779-6_5,W4283461979,10.1007/s10462-022-10173-w,Fire Hawk Optimizer: a novel metaheuristic algorithm,2022,1
+P17,10.1007/978-3-031-64779-6_5,W4320016020,10.1016/j.procs.2022.12.402,A Hybrid Classifier-based Ontology driven image Tag Recommendation framework for social image tagging,2023,1
+P18,10.1016/j.ifacol.2024.07.178,W1965700411,10.1080/10572317.2012.10762922,Use of digital media and demand for digitized contents in higher education sector of Pakistan,2012,1
+P18,10.1016/j.ifacol.2024.07.178,W2398631725,10.1016/j.bushor.2016.03.008,"Higher education and the digital revolution: About MOOCs, SPOCs, social media, and the Cookie Monster",2016,1
+P18,10.1016/j.ifacol.2024.07.178,W2885778662,10.1007/s11423-018-9620-z,"The effects of an online professional development course on teachers’ perceptions, attitudes, self-efficacy, and behavioral intentions regarding digital game-based learning",2018,1
+P18,10.1016/j.ifacol.2024.07.178,W3012465816,10.1016/b978-0-12-817319-0.00002-5,Current trends in digital media: How and why teens use technology,2020,1
+P18,10.1016/j.ifacol.2024.07.178,W3109497352,10.1016/j.chb.2020.106642,"New technology, new role of parents: How parents' beliefs and behavior affect students’ digital media self-efficacy",2020,1
+P18,10.1016/j.ifacol.2024.07.178,W3111839507,10.1016/j.compedu.2020.104099,Can digital technologies improve students' efficiency? Exploring the role of Virtual Learning Environment and Social Media use in Higher Education,2020,1
+P18,10.1016/j.ifacol.2024.07.178,W3189105949,10.1016/j.compedu.2021.104296,Two decades of game concepts in digital learning environments – A bibliometric study and research agenda,2021,1
+P18,10.1016/j.ifacol.2024.07.178,W4200455303,10.1016/j.compedu.2021.104408,"Encouraging gameful experience in digital game-based learning: A double-mediation model of perceived instructional support, group engagement, and flow",2021,1
+P18,10.1016/j.ifacol.2024.07.178,W4212954419,10.1016/j.ijme.2022.100626,Assessing the pre-conditions for the pedagogical use of digital tools in the Nigerian higher education sector,2022,1
+P18,10.1016/j.ifacol.2024.07.178,W4226497259,10.1016/j.compedu.2022.104518,Designing digital game-based learning for professional upskilling: A systematic literature review,2022,1
+P18,10.1016/j.ifacol.2024.07.178,W4280512796,10.1080/23753234.2022.2032781,How technology influences information gathering and information spreading,2022,1
+P18,10.1016/j.ifacol.2024.07.178,W4380853476,10.1016/j.edurev.2023.100546,A systematic literature review of teacher scaffolding in game-based learning in primary education,2023,1
+P18,10.1016/j.ifacol.2024.07.178,W4385774318,10.1016/j.tate.2023.104278,What do secondary teachers think about digital games for learning: Stupid fixation or the future of education?,2023,2
+P18,10.1016/j.ifacol.2024.07.178,W4386087472,10.1016/j.compedu.2023.104900,"Predicting the development of digital media PCK/TPACK: The role of PCK, motivation to use digital media, interest in and previous experience with digital media",2023,1
+P18,10.1016/j.ifacol.2024.07.178,W4386356383,10.55630/dipp.2023.13.21,Educational Video Games as Tools for Raising Awareness of the Protection and Preservation of Cultural Heritage,2023,2
+P18,10.1016/j.ifacol.2024.07.178,W4387079053,10.1016/j.compedu.2023.104932,"A network analysis on digital media use, reading enjoyment, and orthography precision in a highly educated sample",2023,1
+P18,10.1016/j.ifacol.2024.07.178,W4387849790,10.1016/j.teler.2023.100104,Games in everyday life: Profiles of adolescent digital gaming motives and well-being outcomes,2023,1
+P18,10.1016/j.ifacol.2024.07.178,W4389502867,10.1016/j.heliyon.2023.e23490,"Effects of digital game-based learning on students’ digital etiquette literacy, learning motivations, and engagement",2023,1
+P18,10.1016/j.ifacol.2024.07.178,W4391825128,10.1016/j.iref.2024.02.010,Digital transformation and economic growth Efficiency improvement in the Digital media era: Digitalization of industry or Digital industrialization?,2024,1
+P18,10.1016/j.ifacol.2024.07.178,W4391895815,10.1007/978-3-031-53549-9_12,Usage of the Summary Model DELIS-CH for Starting the Design Process of an Educational Video Game for Cultural Heritage,2024,2
+P18,10.1016/j.ifacol.2024.07.178,W4392752504,10.1016/j.heliyon.2024.e28108,Serious educational games for children: A comprehensive framework,2024,2
+P19,10.1109/saner53432.2022.00021,W1522301498,10.48550/arxiv.1412.6980,Adam: A Method for Stochastic Optimization,2014,2
+P19,10.1109/saner53432.2022.00021,W1965891547,10.1109/wcre.2013.6671293,Automated library recommendation,2013,1
+P19,10.1109/saner53432.2022.00021,W2040577374,10.1145/2597008.2597148,"Version history, similar report, and structure: putting them together for improved bug localization",2014,1
+P19,10.1109/saner53432.2022.00021,W2073426284,10.1109/saner.2015.7081850,Reverse engineering time-series interaction data from screen-captured videos,2015,1
+P19,10.1109/saner53432.2022.00021,W2141271901,10.1145/2593882.2593887,The (R) Evolution of social media in software engineering,2014,1
+P19,10.1109/saner53432.2022.00021,W2376637698,10.1145/2884781.2884824,Too long; didn't watch! extracting relevant fragments from software development video tutorials,2016,1
+P19,10.1109/saner53432.2022.00021,W2400994325,10.1109/saner.2016.76,History Driven Program Repair,2016,1
+P19,10.1109/saner53432.2022.00021,W2532717157,10.1145/2986012.2986021,Extracting code from programming tutorial videos,2016,1
+P19,10.1109/saner53432.2022.00021,W2808909528,10.1145/3231644.3231652,Codemotion: expanding the design space of learner interactions with computer programming tutorial videos,2018,1
+P19,10.1109/saner53432.2022.00021,W2883811619,10.1145/3196398.3196402,A deep learning approach to identifying source code in images and video,2018,1
+P19,10.1109/saner53432.2022.00021,W2900676091,10.1145/3279720.3279725,Role of Live-coding in Learning Introductory Programming,2018,1
+P19,10.1109/saner53432.2022.00021,W2964121744,,Adam: A Method for Stochastic Optimization,2015,1
+P19,10.1109/saner53432.2022.00021,W3000536756,10.1007/s10664-019-09759-w,Code Localization in Programming Screencasts,2020,1
+P19,10.1109/saner53432.2022.00021,W3027993363,10.1145/3377811.3380328,Translating video recordings of mobile app usages into replayable scenarios,2020,1
+P19,10.1109/saner53432.2022.00021,W3033209696,10.1145/3392093,psc2code: Denoising Code Extraction from Programming Screencasts,2020,1
+P19,10.1109/saner53432.2022.00021,W3086532961,10.1145/3387904.3389265,UI Screens Identification and Extraction from Mobile Programming Screencasts,2020,1
+P19,10.1109/saner53432.2022.00021,W3094502228,10.48550/arxiv.2010.11929,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,2020,1
+P19,10.1109/saner53432.2022.00021,W3123758462,10.1109/icse43902.2021.00091,It Takes Two to Tango: Combining Visual and Textual Information for Detecting Duplicate Video-Based Bug Reports,2021,1
+P19,10.1109/saner53432.2022.00021,W4244606080,10.1109/icpc.2015.19,"Code, Camera, Action: How Software Developers Document and Share Program Knowledge Using YouTube",2015,1
+P20,10.1109/icccbda55098.2022.9778285,W2009096031,10.1145/2757513.2757516,Video Highlight Shot Extraction with Time-Sync Comment,2015,1
+P20,10.1109/icccbda55098.2022.9778285,W2060505035,10.1145/2623330.2623625,Crowdsourced time-sync video tagging using temporal and personalized topic modeling,2014,1
+P20,10.1109/icccbda55098.2022.9778285,W2100454127,10.1109/tsmcc.2008.919173,Automatic Video Classification: A Survey of the Literature,2008,1
+P20,10.1109/icccbda55098.2022.9778285,W2153579005,10.48550/arxiv.1310.4546,Distributed Representations of Words and Phrases and their Compositionality,2013,1
+P20,10.1109/icccbda55098.2022.9778285,W2265846598,10.1609/aaai.v29i1.9513,Recurrent Convolutional Neural Networks for Text Classification,2015,1
+P20,10.1109/icccbda55098.2022.9778285,W2470673105,10.18653/v1/n16-1174,Hierarchical Attention Networks for Document Classification,2016,1
+P20,10.1109/icccbda55098.2022.9778285,W2562476021,10.1609/aaai.v30i1.10383,Reading the Videos: Temporal Labeling for Crowdsourced Time-Sync Videos Based on Semantic Embedding,2016,1
+P20,10.1109/icccbda55098.2022.9778285,W2616696930,10.1007/s11042-017-4807-6,Movie summarization using bullet screen comments,2017,1
+P20,10.1109/icccbda55098.2022.9778285,W2626778328,10.48550/arxiv.1706.03762,Attention Is All You Need,2017,4
+P20,10.1109/icccbda55098.2022.9778285,W2735561960,10.1109/ccbd.2016.021,Event Detection on Online Videos Using Crowdsourced Time-Sync Comment,2016,1
+P20,10.1109/icccbda55098.2022.9778285,W2740721704,10.18653/v1/p17-1052,Deep Pyramid Convolutional Neural Networks for Text Categorization,2017,1
+P20,10.1109/icccbda55098.2022.9778285,W2756946152,10.1609/aaai.v32i1.11991,Deconvolutional Latent-Variable Model for Text Sequence Matching,2018,1
+P20,10.1109/icccbda55098.2022.9778285,W2789221157,10.1609/aaai.v32i1.12319,Multimodal Keyless Attention Fusion for Video Classification,2018,1
+P20,10.1109/icccbda55098.2022.9778285,W2789655955,10.15837/ijccc.2018.1.3142,Text Classification Research with Attention-based Recurrent Neural Networks,2018,1
+P20,10.1109/icccbda55098.2022.9778285,W2802895140,10.1007/s11280-018-0548-3,Multimodal deep representation learning for video classification,2018,1
+P20,10.1109/icccbda55098.2022.9778285,W2808133401,10.24963/ijcai.2018/621,Densely Connected CNN with Multi-scale Feature Attention for Text Classification,2018,1
+P20,10.1109/icccbda55098.2022.9778285,W2914767245,10.1016/j.neucom.2019.01.078,Bidirectional LSTM with attention mechanism and convolutional layer for text classification,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W2937423263,10.3390/info10040150,Text Classification Algorithms: A Survey,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W2939507640,10.48550/arxiv.1904.08398,DocBERT: BERT for Document Classification,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W2962944176,10.1609/aaai.v33i01.33016810,LiveBot: Generating Live Video Comments Based on Visual and Textual Contexts,2019,2
+P20,10.1109/icccbda55098.2022.9778285,W2963341956,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2019,4
+P20,10.1109/icccbda55098.2022.9778285,W2980708516,10.1007/978-3-030-32381-3_16,How to Fine-Tune BERT for Text Classification?,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W2981613521,10.1109/asru46091.2019.9003958,Hierarchical Transformers for Long Document Classification,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W2983965928,10.1145/3357384.3357885,Hierarchical Multi-label Text Classification: An Attention-based Recurrent Network Approach,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W2986191653,10.18653/v1/d19-5018,Cost-Sensitive BERT for Generalisable Sentence Classification on Imbalanced Data,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W2994170462,10.1109/access.2019.2957279,A Barrage Sentiment Analysis Scheme Based on Expression and Tone,2019,1
+P20,10.1109/icccbda55098.2022.9778285,W3022522459,10.1016/j.patrec.2020.05.004,Time-sync comments denoising via graph convolutional and contextual encoding,2020,1
+P20,10.1109/icccbda55098.2022.9778285,W3024710233,10.4108/eai.13-7-2018.163996,Automatic Video Classification: A Review,2020,1
+P20,10.1109/icccbda55098.2022.9778285,W3035454789,10.18653/v1/2020.acl-main.191,GAN-BERT: Generative Adversarial Learning for Robust Text Classification with a Bunch of Labeled Examples,2020,1
+P20,10.1109/icccbda55098.2022.9778285,W3039107066,10.1109/aemcse50948.2020.00123,Bullet Screen Short Text Sentiment Analysis Algorithm,2020,1
+P20,10.1109/icccbda55098.2022.9778285,W3156558703,10.1145/3404835.3462871,Hierarchical Multi-modal Contextual Attention Network for Fake News Detection,2021,1
+P21,10.1016/j.ufug.2025.129234,W1971496828,10.1007/s13313-011-0066-6,Emergency response to the incursion of an exotic myrtaceous rust in Australia,2011,1
+P21,10.1016/j.ufug.2025.129234,W2010150388,10.1016/j.ufug.2012.06.007,Past results and future directions in urban community gardens research,2012,1
+P21,10.1016/j.ufug.2025.129234,W2054054553,10.1016/j.landurbplan.2014.01.017,"Urban green space, public health, and environmental justice: The challenge of making cities ‘just green enough’",2014,1
+P21,10.1016/j.ufug.2025.129234,W2065896029,10.1016/j.landurbplan.2006.11.009,Mapping private gardens in urban areas using object-oriented techniques and very high-resolution satellite imagery,2007,1
+P21,10.1016/j.ufug.2025.129234,W2162909892,10.1016/j.landurbplan.2012.08.001,Mapping public and private spaces of urban agriculture in Chicago through the analysis of high-resolution aerial images in Google Earth,2012,1
+P21,10.1016/j.ufug.2025.129234,W2516124419,10.1016/j.landusepol.2016.08.001,Mapping spatial patterns of urban agriculture in Rome (Italy) using Google Earth and web-mapping services,2016,1
+P21,10.1016/j.ufug.2025.129234,W2604555840,10.1111/1745-5871.12231,Engaging with risk (or not): shared responsibility for biosecurity surveillance and the role of community gardens,2017,1
+P21,10.1016/j.ufug.2025.129234,W2620685990,10.1016/j.cropro.2017.05.023,Australian plant biosecurity surveillance systems,2017,1
+P21,10.1016/j.ufug.2025.129234,W2794754943,10.3390/rs10040537,A Combined Approach to Classifying Land Surface Cover of Urban Domestic Gardens Using Citizen Science Data and High Resolution Image Analysis,2018,1
+P21,10.1016/j.ufug.2025.129234,W2807919213,10.2478/jos-2018-0015,Exploring a Big Data Approach to Building a List Frame for Urban Agriculture: A Pilot Study in the City of Baltimore,2018,1
+P21,10.1016/j.ufug.2025.129234,W2905499311,10.1016/j.landurbplan.2018.12.002,"A GIS and object based image analysis approach to mapping the greenspace composition of domestic gardens in Leicester, UK",2018,1
+P21,10.1016/j.ufug.2025.129234,W2944729917,10.3390/su11092659,"Self-Organisation in Urban Community Gardens: Autogestion, Motivations, and the Role of Communication",2019,1
+P21,10.1016/j.ufug.2025.129234,W2951919179,10.1186/s12889-019-7108-3,"“You feel like you’re part of something bigger”: exploring motivations for community garden participation in Melbourne, Australia",2019,1
+P21,10.1016/j.ufug.2025.129234,W3170148215,10.1016/j.cropro.2021.105713,Using mock surveillance to quantify pest detectability prior to establishment of exotic leafminers,2021,1
+P21,10.1016/j.ufug.2025.129234,W4221028022,10.1007/s10531-022-02391-z,The potential role of public gardens as sentinels of plant invasion,2022,1
+P21,10.1016/j.ufug.2025.129234,W4311419403,10.1016/j.ufug.2022.127814,Current and future directions in research on community gardens,2022,1
+P21,10.1016/j.ufug.2025.129234,W4313471679,10.3390/land12010143,A Bibliometric Analysis of Current Knowledge Structure and Research Progress Related to Urban Community Garden Systems,2023,1
+P21,10.1016/j.ufug.2025.129234,W4327810158,10.48550/arxiv.2303.08774,GPT-4 Technical Report,2023,2
+P21,10.1016/j.ufug.2025.129234,W4361285870,10.3390/land12040767,Cross-Cultural Comparison of Urban Green Space through Crowdsourced Big Data: A Natural Language Processing and Image Recognition Approach,2023,1
+P21,10.1016/j.ufug.2025.129234,W4378528610,10.1016/j.landusepol.2023.106746,Beyond urban parks: Mapping informal green spaces in an urban–peri-urban gradient,2023,1
+P21,10.1016/j.ufug.2025.129234,W4386859927,10.1177/1329878x231202274,A new rural digital divide? Taking stock of geographical digital inclusion in Australia,2023,1
+P21,10.1016/j.ufug.2025.129234,W4389127879,10.1080/13549839.2023.2287042,Local governments as gatekeepers to community gardens: what does “support” mean?,2023,1
+P21,10.1016/j.ufug.2025.129234,W4390637699,10.1016/j.ufug.2024.128206,"Increasing demand for urban community gardening before, during and after the COVID-19 pandemic",2024,1
+P21,10.1016/j.ufug.2025.129234,W4399555531,10.1016/j.ufug.2024.128414,Exploring the secret gardens of the city: An assessment of human-nature interactions on informal green space using citizen science data,2024,1
+P21,10.1016/j.ufug.2025.129234,W4400308501,10.1016/j.scs.2024.105619,"Assessing and interpreting perceived park accessibility, usability and attractiveness through texts and images from social media",2024,1
+P21,10.1016/j.ufug.2025.129234,W4401447526,10.1016/j.landurbplan.2024.105175,Widely valued but differently experienced; understanding relationships with greenspace in the CBD,2024,1
+P21,10.1016/j.ufug.2025.129234,W4401480735,10.1016/j.ufug.2024.128481,Growing gardens into neighborhoods through transdisciplinary research,2024,1
+P21,10.1016/j.ufug.2025.129234,W4403157534,10.1016/j.ufug.2024.128529,A biosecurity perspective on urban trees in public and private spaces and trees available from nurseries,2024,1
+P21,10.1016/j.ufug.2025.129234,W4403527849,10.1016/j.ufug.2024.128549,Mapping wild nature areas to identify priority areas for urban rewilding in cities: A process-oriented approach,2024,1
+P21,10.1016/j.ufug.2025.129234,W4404061571,10.1007/s11252-024-01623-0,The contribution of informal green space to urban biodiversity: a city-scale assessment using crowdsourced survey data,2024,1
+P21,10.1016/j.ufug.2025.129234,W4404767723,10.1080/01431161.2024.2424511,Deep learning in urban green space extraction in remote sensing: a comprehensive systematic review,2024,1
+P21,10.1016/j.ufug.2025.129234,W4408201984,10.1016/j.scs.2025.106275,AI-driven insights into urban agriculture: Using youtube data to promote social resilience and self-sufficiency,2025,1
+P21,10.1016/j.ufug.2025.129234,W4412924718,10.1007/s43621-025-01628-5,A systematic review of community gardens and their role in urban food security and resilience,2025,1
+P21,10.1016/j.ufug.2025.129234,W4413043848,10.1016/j.rsase.2025.101685,Biodiversity monitoring in urban community gardens using proximal sensing and drone remote sensing,2025,1
+P21,10.1016/j.ufug.2025.129234,W6960253452,,(metadata tidak tersedia: W6960253452),,1
+P22,10.1109/ic3sis69949.2026.11608314,W3195079126,10.48550/arxiv.2108.10970,Real-time Indian Sign Language (ISL) Recognition,2021,1
+P22,10.1109/ic3sis69949.2026.11608314,W4400691427,10.1007/s11277-024-11356-0,Continuous Sign Language Recognition System Using Deep Learning with MediaPipe Holistic,2024,1
+P22,10.1109/ic3sis69949.2026.11608314,W4401798175,10.1016/j.nlp.2024.100101,Towards effective teaching assistants: From intent-based chatbots to LLM-powered teaching assistants,2024,1
+P22,10.1109/ic3sis69949.2026.11608314,W4403182022,10.1109/te.2024.3467912,An LLM-Driven Chatbot in Higher Education for Databases and Information Systems,2024,1
+P22,10.1109/ic3sis69949.2026.11608314,W4408223235,10.1109/access.2025.3549309,LLM-CDM: A Large Language Model Enhanced Cognitive Diagnosis for Intelligent Education,2025,1
+P22,10.1109/ic3sis69949.2026.11608314,W4408859114,10.1109/access.2025.3554618,Toward Real-Time Recognition of Continuous Indian Sign Language: A Multi-Modal Approach Using RGB and Pose,2025,1
+P23,10.3390/bdcc7030129,W1522734439,10.1109/iccv.2015.510,Learning Spatiotemporal Features with 3D Convolutional Networks,2015,1
+P23,10.3390/bdcc7030129,W1594514711,,The potential effects of electronic stability control interventions on rural road crashes in Australia: simulation of real world crashes,2009,1
+P23,10.3390/bdcc7030129,W2192586580,10.1016/j.trc.2015.09.011,Real-time motion planning methods for autonomous on-road driving: State-of-the-art and future research directions,2015,1
+P23,10.3390/bdcc7030129,W2592008540,10.1007/978-3-319-54190-7_9,Anticipating Accidents in Dashcam Videos,2017,1
+P23,10.3390/bdcc7030129,W2603203130,10.1109/icip.2017.8296962,Simple online and realtime tracking with a deep association metric,2017,1
+P23,10.3390/bdcc7030129,W2619082050,10.1109/cvpr.2017.502,"Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset",2017,1
+P23,10.3390/bdcc7030129,W2790969331,10.1088/1757-899x/309/1/012020,Analysis of vehicle braking behaviour and distance stopping,2018,1
+P23,10.3390/bdcc7030129,W2883429621,10.1007/978-3-030-01267-0_19,Rethinking Spatiotemporal Feature Learning: Speed-Accuracy Trade-offs in Video Classification,2018,1
+P23,10.3390/bdcc7030129,W2919015029,10.1109/iros40897.2019.8967556,Unsupervised Traffic Accident Detection in First-Person Videos,2019,1
+P23,10.3390/bdcc7030129,W2963737762,10.1109/cvpr.2017.146,Agent-Centric Risk Assessment: Accident Anticipation and Risky Region Localization,2017,1
+P23,10.3390/bdcc7030129,W2964217160,10.1109/cvpr.2018.00371,Anticipating Traffic Accidents with Adaptive Loss and Large-Scale Incident DB,2018,1
+P23,10.3390/bdcc7030129,W2986131415,10.1109/iccv.2019.00248,TASED-Net: Temporally-Aggregating Spatial Encoder-Decoder Network for Video Saliency Detection,2019,1
+P23,10.3390/bdcc7030129,W2990711573,10.1109/itsc.2019.8917218,DADA-2000: Can Driving Accident be Predicted by Driver Attentionƒ Analyzed by A Benchmark,2019,1
+P23,10.3390/bdcc7030129,W3007708545,10.1145/3373647,Intelligent Intersection: Two-stream Convolutional Networks for Real-time Near-accident Detection in Traffic Video,2020,1
+P23,10.3390/bdcc7030129,W3046330049,10.1145/3394171.3413827,Uncertainty-based Traffic Accident Anticipation with Spatio-Temporal Relational Learning,2020,1
+P23,10.3390/bdcc7030129,W3080189037,10.1007/s00779-020-01442-y,Urban traffic accident risk prediction for knowledge-based mobile multimedia service,2020,1
+P23,10.3390/bdcc7030129,W3095618904,10.1109/hydcon48903.2020.9242698,An IoT-Based Intimation and Path Tracing of a Vehicle Involved in Road Traffic Crashes,2020,1
+P23,10.3390/bdcc7030129,W3136793533,10.1109/iccv48922.2021.00493,Weakly-supervised Video Anomaly Detection with Robust Temporal Feature Magnitude Learning,2021,1
+P23,10.3390/bdcc7030129,W3157288834,10.1007/s00521-021-05982-z,Synthetic Data generation using DCGAN for improved traffic sign recognition,2021,1
+P23,10.3390/bdcc7030129,W3184612208,10.1109/iccv48922.2021.00752,DRIVE: Deep Reinforced Accident Anticipation with Visual Explanation,2021,1
+P23,10.3390/bdcc7030129,W3209479976,10.1109/ice/itmc52061.2021.9570269,Why We should be Careful when Using Self-driving Vehicle Features!,2021,1
+P23,10.3390/bdcc7030129,W3217272371,10.1109/tvt.2021.3130152,A Novel Learning Model of Driver Fatigue Features Representation for Steering Wheel Angle,2021,1
+P23,10.3390/bdcc7030129,W4212876679,10.1109/tits.2022.3147826,Spatio-Temporal Feature Encoding for Traffic Accident Detection in VANET Environment,2022,1
+P23,10.3390/bdcc7030129,W4221028855,10.3390/s22062077,Smart Roads for Autonomous Accident Detection and Warnings,2022,1
+P23,10.3390/bdcc7030129,W4224215610,10.1007/s11042-022-12962-5,Deep convolutional neural network for enhancing traffic sign recognition developed on Yolo V4,2022,1
+P23,10.3390/bdcc7030129,W4281385443,10.3390/app12105259,Vehicle Acceleration Prediction Based on Machine Learning Models and Driving Behavior Analysis,2022,1
+P23,10.3390/bdcc7030129,W4293419783,10.3390/electronics11172676,"Machine Learning-Enabled Internet of Things (IoT): Data, Applications, and Industry Perspective",2022,1
+P23,10.3390/bdcc7030129,W4293868971,10.1109/tensymp54529.2022.9864419,Distributed Adaptive Recommendation & Time-stamp based Estimation of Driver-Behaviour,2022,1
+P23,10.3390/bdcc7030129,W4304185203,10.3390/en15207457,A Review of Applications of Artificial Intelligence in Heavy Duty Trucks,2022,1
+P23,10.3390/bdcc7030129,W4312723609,10.1007/978-3-031-19778-9_42,Self-supervised Sparse Representation for Video Anomaly Detection,2022,1
+P23,10.3390/bdcc7030129,W4319978633,10.1109/dicta56598.2022.10034630,Augmenting Ego-Vehicle for Traffic Near-Miss and Accident Classification Dataset using Manipulating Conditional Style Translation,2022,1
+P23,10.3390/bdcc7030129,W4361007289,10.3390/app13074189,Characteristics of Dangerous Scenarios between Vehicles Turning Right and Pedestrians under Left-Hand Traffic,2023,1
+P23,10.3390/bdcc7030129,W4379386166,10.3390/s23115324,IoT-Based Emergency Vehicle Services in Intelligent Transportation System,2023,1
+P24,10.1145/3627508.3638303,W327991062,10.1016/j.eswa.2009.02.037,A review of machine learning approaches to Spam filtering,2009,1
+P24,10.1145/3627508.3638303,W2295416969,10.1109/icmla.2015.37,TubeSpam: Comment Spam Filtering on YouTube,2015,1
+P24,10.1145/3627508.3638303,W2343954916,,Building a Large Annotated Corpus of English: The,1993,1
+P24,10.1145/3627508.3638303,W2797448668,10.1109/sitis.2017.32,Spam Detection in Social Media Employing Machine Learning Tool for Text Mining,2017,1
+P24,10.1145/3627508.3638303,W2885950427,10.1109/spw.2018.00018,"The Good, the Bad and the Bait: Detecting and Characterizing Clickbait on YouTube",2018,1
+P24,10.1145/3627508.3638303,W2889124728,,Towards Crowdsourcing Clickbait Labels for YouTube Videos.,2018,1
+P24,10.1145/3627508.3638303,W2900026217,10.1007/978-3-030-01054-6_21,A Safer YouTube Kids: An Extra Layer of Content Filtering Using Automated Multimodal Analysis,2018,2
+P24,10.1145/3627508.3638303,W2985066342,10.48550/arxiv.1911.04013,Customized video filtering on YouTube,2019,1
+P24,10.1145/3627508.3638303,W2989223447,10.1145/3359309,"""You Know What to Do"": Proactive Detection of YouTube Videos Targeted by Coordinated Hate Attacks",2019,1
+P24,10.1145/3627508.3638303,W3008692932,10.1145/3366030.3366078,A Study on Characterizing the Ecosystem of Monetizing Video Spams on YouTube Platform,2019,1
+P24,10.1145/3627508.3638303,W3120575766,10.1007/s10489-020-02057-9,A unified approach for detection of Clickbait videos on YouTube using cognitive evidences,2021,1
+P24,10.1145/3627508.3638303,W3156354356,10.14722/madweb.2021.23001,A First Look at Scams on YouTube,2021,1
+P24,10.1145/3627508.3638303,W3176216007,10.1145/3447535.3462479,The influence of search engine optimization on Google's results: A multi-dimensional approach for detecting SEO,2021,1
+P24,10.1145/3627508.3638303,W3195107722,10.1016/j.eswa.2021.115742,"A review on social spam detection: Challenges, open issues, and future directions",2021,1
+P24,10.1145/3627508.3638303,W4221120916,10.1145/3498366.3505811,Does Search Engine Optimization come along with high-quality content? A comparison between optimized and non-optimized health-related web pages,2022,1
+P24,10.1145/3627508.3638303,W4287067905,10.48550/arxiv.2107.12791,Clickbait Detection in YouTube Videos,2021,1
+P24,10.1145/3627508.3638303,W4293168971,10.1007/s13278-022-00945-1,Analyzing the uncharted territory of monetizing scam Videos on YouTube,2022,1
+P24,10.1145/3627508.3638303,W4306317484,10.1145/3511808.3557442,Samba: Identifying Inappropriate Videos for Young Children on YouTube,2022,1
+P24,10.1145/3627508.3638303,W4353064258,10.3390/app13064044,Children’s Safety on YouTube: A Systematic Review,2023,1
+P24,10.1145/3627508.3638303,W4377970778,10.1109/iccci56745.2023.10128559,Youtube Comment Spam Detection,2023,1
+P24,10.1145/3627508.3638303,W4387240559,10.5281/zenodo.8063921,The Impact of Online Affiliate Marketing on Web Search,2022,1
+P24,10.1145/3627508.3638303,W4393104017,10.1007/978-3-031-56063-7_4,Is Google Getting Worse? A Longitudinal Investigation of SEO Spam in Search Engines,2024,1
+P25,10.1145/3501247.3531556,W2028772504,10.1109/tsmcb.2011.2173799,Practical Detection of Spammers and Content Promoters in Online Video Sharing Systems,2011,1
+P25,10.1145/3501247.3531556,W2088064201,10.12688/f1000research.3-38.v2,Ethical research standards in a world of big data,2014,1
+P25,10.1145/3501247.3531556,W2122522916,10.1371/journal.pone.0144296,Sentiment of Emojis,2015,1
+P25,10.1145/3501247.3531556,W2292723020,10.2139/ssrn.2445102,The Menlo Report: Ethical Principles Guiding Information and Communication Technology Research,2014,1
+P25,10.1145/3501247.3531556,W2900026217,10.1007/978-3-030-01054-6_21,A Safer YouTube Kids: An Extra Layer of Content Filtering Using Automated Multimodal Analysis,2018,2
+P25,10.1145/3501247.3531556,W2962959442,10.1109/iwbf.2019.8739202,Combating the Elsagate Phenomenon: Deep Learning Architectures for Disturbing Cartoons,2019,1
+P25,10.1145/3501247.3531556,W2963592843,10.1109/pst.2016.7906950,"KidsTube: Detection, characterization and analysis of child unsafe content & promoters on YouTube",2016,1
+P25,10.1145/3501247.3531556,W2998922462,10.1145/3341161.3342913,Bringing the kid back into YouTube kids: detecting inappropriate content on video streaming platforms,2019,1
+P25,10.1145/3501247.3531556,W3037745950,10.1609/icwsm.v14i1.7320,Disturbed YouTube for Kids: Characterizing and Detecting Inappropriate Videos Targeting Young Children,2020,1
+P25,10.1145/3501247.3531556,W3046869553,10.1007/978-981-15-5309-7_26,Development of Kid-Friendly YouTube Access Model Using Deep Learning,2020,1
+P25,10.1145/3501247.3531556,W3047696007,10.1109/zinc50678.2020.9161808,Discovery of Elsagate: Detection of Sparse Inappropriate Content from Kids Videos,2020,1
+P25,10.1145/3501247.3531556,W3093859340,10.1145/3340531.3418511,Detecting and Measuring the Exposure of Children and Adolescents to Inappropriate Comments in YouTube,2020,1
+P25,10.1145/3501247.3531556,W3094202593,10.1145/3419394.3423621,How the Internet reacted to Covid-19: A perspective from Facebook's Edge Network,2020,1
+P25,10.1145/3501247.3531556,W3139293376,10.1145/3442442.3452314,"Hate, Obscenity, and Insults: Measuring the Exposure of Children to Inappropriate Comments in YouTube",2021,1
+P25,10.1145/3501247.3531556,W3161835334,10.48550/arxiv.2105.09819,"Characterizing Abhorrent, Misinformative, and Mistargeted Content on YouTube",2021,1
+P26,10.1109/iccv51701.2025.01926,W1536680647,10.1109/iccv.2015.169,Fast R-CNN,2015,1
+P26,10.1109/iccv51701.2025.01926,W1956340063,10.1109/cvpr.2015.7299087,CIDEr: Consensus-based image description evaluation,2015,1
+P26,10.1109/iccv51701.2025.01926,W2222512263,10.1002/nav.3800020109,The Hungarian method for the assignment problem,1955,1
+P26,10.1109/iccv51701.2025.01926,W2342437993,10.1007/978-3-319-46454-1_17,Online Action Detection,2016,1
+P26,10.1109/iccv51701.2025.01926,W2407521645,10.48550/arxiv.1605.06409,R-FCN: Object Detection via Region-based Fully Convolutional Networks,2016,1
+P26,10.1109/iccv51701.2025.01926,W2610163825,10.1109/iccv.2017.83,Dense-Captioning Events in Videos,2017,1
+P26,10.1109/iccv51701.2025.01926,W2936695845,10.48550/arxiv.1904.09675,BERTScore: Evaluating Text Generation with BERT,2020,1
+P26,10.1109/iccv51701.2025.01926,W2983918066,10.1109/iccv.2019.00399,BMN: Boundary-Matching Network for Temporal Action Proposal Generation,2019,1
+P26,10.1109/iccv51701.2025.01926,W2989506443,10.1109/iccv.2019.00563,Temporal Recurrent Networks for Online Action Detection,2019,1
+P26,10.1109/iccv51701.2025.01926,W3027879771,10.48550/arxiv.2005.11401,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,2020,1
+P26,10.1109/iccv51701.2025.01926,W3034971973,10.1109/cvpr42600.2020.01079,EfficientDet: Scalable and Efficient Object Detection,2020,1
+P26,10.1109/iccv51701.2025.01926,W3035130921,10.1109/cvpr42600.2020.00089,Learning to Discriminate Information for Online Action Detection,2020,1
+P26,10.1109/iccv51701.2025.01926,W3037916678,10.5523/bris.2g1n6qdydwa9u22shpxqzp0t8m,EPIC-KITCHENS-100,2020,1
+P26,10.1109/iccv51701.2025.01926,W3098425262,,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,2020,1
+P26,10.1109/iccv51701.2025.01926,W3135367836,10.48550/arxiv.2103.00020,Learning Transferable Visual Models From Natural Language Supervision,2021,1
+P26,10.1109/iccv51701.2025.01926,W3179019763,10.48550/arxiv.2107.03377,Long Short-Term Transformer for Online Action Detection,2021,1
+P26,10.1109/iccv51701.2025.01926,W3203593144,10.1109/iccv48922.2021.01347,CAG-QIL: Context-Aware Actionness Grouping via Q Imitation Learning for Online Temporal Action Localization,2021,1
+P26,10.1109/iccv51701.2025.01926,W3204551468,10.1109/iccv48922.2021.00747,OadTR: Online Action Detection with Transformers,2021,1
+P26,10.1109/iccv51701.2025.01926,W3207758636,10.1007/s11263-021-01531-2,"Rescaling Egocentric Vision: Collection, Pipeline and Challenges for EPIC-KITCHENS-100",2021,1
+P26,10.1109/iccv51701.2025.01926,W4221154653,10.1109/cvpr52688.2022.01589,MERLOT RESERVE: Neural Script Knowledge through Vision and Language and Sound,2022,1
+P26,10.1109/iccv51701.2025.01926,W4283316264,10.1016/j.patcog.2022.108871,2PESNet: Towards online processing of temporal action localization,2022,1
+P26,10.1109/iccv51701.2025.01926,W4308758986,10.48550/arxiv.2211.04905,SimOn: A Simple Framework for Online Temporal Action Localization,2022,1
+P26,10.1109/iccv51701.2025.01926,W4312355936,10.1007/978-3-031-19830-4_28,Real-Time Online Video Detection with Temporal Smoothing Transformers,2022,1
+P26,10.1109/iccv51701.2025.01926,W4312415839,10.1007/978-3-031-19830-4_37,A Sliding Window Scheme for Online Temporal Action Localization,2022,1
+P26,10.1109/iccv51701.2025.01926,W4312422429,10.1007/978-3-031-19778-9_38,My View is the Best View: Procedure Learning from Egocentric Videos,2022,1
+P26,10.1109/iccv51701.2025.01926,W4312508181,10.1007/978-3-031-19772-7_29,ActionFormer: Localizing Moments of Actions with Transformers,2022,1
+P26,10.1109/iccv51701.2025.01926,W4312528573,10.1109/cvpr52688.2022.00316,Colar: Effective and Efficient Online Action Detection by Consulting Exemplars,2022,1
+P26,10.1109/iccv51701.2025.01926,W4312690503,10.1109/cvpr52688.2022.01930,GateHUB: Gated History Unit with Background Suppression for Online Action Detection,2022,1
+P26,10.1109/iccv51701.2025.01926,W4313071313,10.1109/cvpr52688.2022.02042,Assembly101: A Large-Scale Multi-View Video Dataset for Understanding Procedural Activities,2022,1
+P26,10.1109/iccv51701.2025.01926,W4327810158,10.48550/arxiv.2303.08774,GPT-4 Technical Report,2023,2
+P26,10.1109/iccv51701.2025.01926,W4366850747,10.48550/arxiv.2304.10592,MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models,2024,1
+P26,10.1109/iccv51701.2025.01926,W4386065554,10.1109/cvpr52729.2023.00633,Fine-tuned CLIP Models are Efficient Video Learners,2023,1
+P26,10.1109/iccv51701.2025.01926,W4386066385,10.1109/cvpr52729.2023.01032,Vid2Seq: Large-Scale Pretraining of a Visual Language Model for Dense Video Captioning,2023,1
+P26,10.1109/iccv51701.2025.01926,W4390873483,10.1109/iccv51070.2023.01271,Memory-and-Anticipation Transformer for Online Action Understanding,2023,1
+P26,10.1109/iccv51701.2025.01926,W4390874667,10.1109/iccv51070.2023.00949,MiniROAD: Minimal RNN Framework for Online Action Detection,2023,1
+P26,10.1109/iccv51701.2025.01926,W4392086255,10.48550/arxiv.2402.13425,Investigating the Histogram Loss in Regression,2024,1
+P26,10.1109/iccv51701.2025.01926,W4392576633,10.48550/arxiv.2403.03950,Stop Regressing: Training Value Functions via Classification for Scalable Deep RL,2024,1
+P26,10.1109/iccv51701.2025.01926,W4396818380,10.48550/arxiv.2404.16994,PLLaVA : Parameter-free LLaVA Extension from Images to Videos for Video Dense Captioning,2024,1
+P26,10.1109/iccv51701.2025.01926,W4400142104,10.48550/arxiv.2406.18070,EgoVideo: Exploring Egocentric Foundation Model and Downstream Adaptation,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402671548,10.18653/v1/2024.acl-long.679,Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and Language Models,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402702885,10.1109/cvpr52733.2024.01722,Progress-Aware Online Action Segmentation for Egocentric Procedural Task Videos,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402702917,10.1109/cvpr52733.2024.01725,MovieChat: From Dense Token to Sparse Memory for Long Video Understanding,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402716120,10.1109/cvpr52733.2024.01723,Video ReCap: Recursive Captioning of Hour-Long Videos,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402726946,10.1109/cvpr52733.2024.01727,Streaming Dense Video Captioning,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402727272,10.1109/cvpr52733.2024.01357,TimeChat: A Time-sensitive Multimodal Large Language Model for Long Video Understanding,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402727512,10.1109/cvpr52733.2024.01742,VideoLLM-online: Online Video Large Language Model for Streaming Video,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402727748,10.1109/cvpr52733.2024.01834,Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402754220,10.1109/cvpr52733.2024.01300,Chat-UniVi: Unified Visual Representation Empowers Large Language Models with Image and Video Understanding,2024,1
+P26,10.1109/iccv51701.2025.01926,W4402955558,10.1007/978-3-031-72998-0_1,ST-LLM: Large Language Models Are Effective Temporal Learners,2024,1
+P26,10.1109/iccv51701.2025.01926,W4403760834,10.1007/978-3-031-72664-4_12,HAT: History-Augmented Anchor Transformer for Online Temporal Action Localization,2024,1
+P26,10.1109/iccv51701.2025.01926,W4403998578,10.1007/978-3-031-72684-2_22,ActionSwitch: Class-Agnostic Detection of Simultaneous Actions in Streaming Videos,2024,1
+P26,10.1109/iccv51701.2025.01926,W4405078822,10.1007/978-3-031-72655-2_5,Online Temporal Action Localization with Memory-Augmented Transformer,2024,1
+P26,10.1109/iccv51701.2025.01926,W4405595839,10.1007/s11432-024-4231-5,How far are we to GPT-4V? Closing the gap to commercial multimodal models with open-source suites,2024,1
+P26,10.1109/iccv51701.2025.01926,W4415795803,10.52202/079017-3488,VideoLLM-MoD: Efficient Video-Language Streaming with Mixture-of-Depths Vision Computation,2024,1
+P26,10.1109/iccv51701.2025.01926,W4415797610,10.52202/079017-1518,Does Video-Text Pretraining Help Open-Vocabulary Online Action Detection?,2024,1
+P26,10.1109/iccv51701.2025.01926,W4415798340,10.52202/079017-1009,E.T. Bench: Towards Open-Ended Event-Level Video-Language Understanding,2024,1
+P26,10.1109/iccv51701.2025.01926,W7133208133,10.52202/075280-1688,Ego4D Goal-Step: Toward Hierarchical Understanding of Procedural Activities,2023,1
+P27,10.1007/978-3-032-16758-3_12,W1602862533,,(metadata tidak tersedia: W1602862533),,1
+P27,10.1007/978-3-032-16758-3_12,W1629713911,10.1016/j.ins.2016.02.025,TrendLearner: Early prediction of popularity trends of user generated content,2016,1
+P27,10.1007/978-3-032-16758-3_12,W1696609921,10.1016/j.procs.2015.08.089,Video Search Engine Optimization Using Keyword and Feature Analysis,2015,1
+P27,10.1007/978-3-032-16758-3_12,W2059854631,10.1007/s11145-005-3356-y,"Differential Reading, Naming, and Transcribing Speeds of Japanese Romaji and Hiragana",2005,1
+P27,10.1007/978-3-032-16758-3_12,W2128272608,10.1109/34.730558,A model of saliency-based visual attention for rapid scene analysis,1998,1
+P27,10.1007/978-3-032-16758-3_12,W2150319230,10.1111/1468-5884.t01-1-00035,The cognitive processing of Japanese loanwords in katakana,2003,1
+P27,10.1007/978-3-032-16758-3_12,W2747591875,10.1145/2339530.2339717,The untold story of the clones: content-agnostic factors that impact YouTube video popularity,2012,1
+P27,10.1007/978-3-032-16758-3_12,W2784178595,10.1177/1354856517736979,"YouTube channels, uploads and views: A statistical analysis of the past 10 years",2018,1
+P27,10.1007/978-3-032-16758-3_12,W3039125019,10.1108/intr-10-2019-0406,YouTube marketing: how marketers' video optimization practices influence video views,2020,1
+P27,10.1007/978-3-032-16758-3_12,W3089026496,10.3389/fcomm.2020.567606,Communicating Science With YouTube Videos: How Nine Factors Relate to and Affect Video Views,2020,1
+P27,10.1007/978-3-032-16758-3_12,W3102050496,10.1016/j.procs.2020.10.084,Analysis and Classification of User Comments on YouTube Videos,2020,2
+P27,10.1007/978-3-032-16758-3_12,W3154087388,10.3389/fcomm.2021.612667,French Science Communication on YouTube: A Survey of Individual and Institutional Communicators and Their Channel Characteristics,2021,1
+P27,10.1007/978-3-032-16758-3_12,W3213371232,10.3390/su132212534,Predictors of Viewing YouTube Videos on Incheon Chinatown Tourism in South Korea: Engagement and Network Structure Factors,2021,1
+P27,10.1007/978-3-032-16758-3_12,W4225962384,10.1109/tpc.2022.3156225,Understanding the Effects of Visual Cueing on Social Media Engagement With YouTube Educational Videos,2022,1
+P27,10.1007/978-3-032-16758-3_12,W4283319680,10.3390/electronics11131960,What Likeability Attributes Attract People to Watch Online Video Advertisements?,2022,1
+P27,10.1007/978-3-032-16758-3_12,W4285144400,10.1109/access.2022.3174368,Choosing YouTube Videos for Self-Directed Learning,2022,1
+P27,10.1007/978-3-032-16758-3_12,W4383340202,10.1109/tcss.2023.3289410,Visual Attributes of Thumbnails in Predicting YouTube Brand Channel Views in the Marketing Digitalization Era,2023,1
+P27,10.1007/978-3-032-16758-3_12,W4392005705,10.1016/j.lindif.2024.102423,Cognitive load theory and individual differences,2024,1
+P27,10.1007/978-3-032-16758-3_12,W4405446114,10.4108/eetsis.7779,Effect of Title Length and Word Count on Views: Evidence from Microsoft Excel videos on YouTube,2024,1
+P28,10.1109/tbc.2022.3231100,W1485009520,10.48550/arxiv.1506.04214,Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting,2015,1
+P28,10.1109/tbc.2022.3231100,W1522301498,10.48550/arxiv.1412.6980,Adam: A Method for Stochastic Optimization,2014,2
+P28,10.1109/tbc.2022.3231100,W1589108214,10.2478/gfkmir-2014-0022,Emotion and Virality: What Makes Online Content Go Viral?,2013,1
+P28,10.1109/tbc.2022.3231100,W1756034034,10.1109/tmm.2017.2695439,Predicting Popularity of Online Videos Using Support Vector Regression,2017,1
+P28,10.1109/tbc.2022.3231100,W1934250397,10.1109/cvpr.2015.7298791,Understanding image virality,2015,1
+P28,10.1109/tbc.2022.3231100,W2037970810,10.1145/2433396.2433443,Using early view patterns to predict the popularity of youtube videos,2013,1
+P28,10.1109/tbc.2022.3231100,W2073983998,10.1145/2806416.2806556,Characterizing and Predicting Viral-and-Popular Video Content,2015,1
+P28,10.1109/tbc.2022.3231100,W2087398646,10.1145/2578726.2578754,Viral Video Style: A Closer Look at Viral Videos on YouTube,2014,1
+P28,10.1109/tbc.2022.3231100,W2108598243,10.1109/cvpr.2009.5206848,ImageNet: A large-scale hierarchical image database,2009,1
+P28,10.1109/tbc.2022.3231100,W2170826378,10.1007/s10844-011-0191-2,Catching a viral video,2011,1
+P28,10.1109/tbc.2022.3231100,W2191779130,10.25080/majora-7b98e3ed-003,librosa: Audio and Music Signal Analysis in Python,2015,1
+P28,10.1109/tbc.2022.3231100,W2341445292,10.1109/tbc.2016.2540522,A Novel Time Series Approach for Predicting the Long-Term Popularity of Online Videos,2016,1
+P28,10.1109/tbc.2022.3231100,W2524482439,10.1145/2964284.2964314,Micro Tells Macro: Predicting the Popularity of Micro-Videos via a Transductive Model,2016,1
+P28,10.1109/tbc.2022.3231100,W2566980712,10.1109/tmm.2016.2579600,Modeling Dynamics of Online Video Popularity,2016,1
+P28,10.1109/tbc.2022.3231100,W2625363295,10.1007/978-3-319-60438-1_14,Shallow Reading with Deep Learning: Predicting Popularity of Online Content Using only Its Title,2017,1
+P28,10.1109/tbc.2022.3231100,W2756862658,10.1145/3123266.3123333,Modeling Image Virality with Pairwise Spatial Transformer Networks,2017,1
+P28,10.1109/tbc.2022.3231100,W2789120929,10.1145/3178876.3186026,User-guided Hierarchical Attention Network for Multi-modal Social Image Popularity Prediction,2018,1
+P28,10.1109/tbc.2022.3231100,W2811105094,10.1109/mipr.2018.00042,A Multimodal Approach to Predict Social Media Popularity,2018,1
+P28,10.1109/tbc.2022.3231100,W2903561442,10.1109/access.2018.2884831,Understanding Multimodal Popularity Prediction of Social Media Videos With Self-Attention,2018,1
+P28,10.1109/tbc.2022.3231100,W2931419027,10.1109/access.2019.2907929,Exploring Popularity Predictability of Online Videos With Fourier Transform,2019,1
+P28,10.1109/tbc.2022.3231100,W2963163009,10.1109/cvpr.2018.00474,MobileNetV2: Inverted Residuals and Linear Bottlenecks,2018,2
+P28,10.1109/tbc.2022.3231100,W2963341956,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2019,4
+P28,10.1109/tbc.2022.3231100,W2994850404,10.1109/tbc.2019.2954060,Online Prediction of Video Popularity in OVSs: A Video Age-Sensitive Model With Beyond Views Features,2019,1
+P28,10.1109/tbc.2022.3231100,W3108434243,10.1109/tcds.2020.3036690,Multimodal Deep Learning Framework for Image Popularity Prediction on Social Media,2020,1
+P28,10.1109/tbc.2022.3231100,W3205972537,10.1109/tmm.2021.3120537,Micro-Video Popularity Prediction Via Multimodal Variational Information Bottleneck,2021,1

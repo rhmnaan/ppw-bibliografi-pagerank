@@ -1,0 +1,33 @@
+﻿ref_id,doi,judul,penulis_pertama,tahun,jumlah_paper_pengutip,dikutip_oleh,pagerank,sitasi_global
+W2626778328,10.48550/arxiv.1706.03762,Attention Is All You Need,Vaswani,2017,4,P05; P08; P10; P20,0.001146,130189
+W2963341956,10.18653/v1/n19-1423,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,Devlin,2019,4,P02; P12; P20; P28,0.001156,97856
+W2972749265,10.1177/0033354919874074,Online Health Information Seeking Among US Adults: Measuring Progress Toward a Healthy People 2020 Objective,Rutten,2019,3,P04; P06; P15,0.001114,493
+W2996560972,10.1016/j.arthro.2019.07.033,Quality of Online Video Resources Concerning Patient Education for the Meniscus: A YouTube‐Based Quality‐Control Study,Kunze,2020,3,P04; P06; P15,0.001114,168
+W1522301498,10.48550/arxiv.1412.6980,Adam: A Method for Stochastic Optimization,Kingma,2014,2,P19; P28,0.001135,97722
+W1614298861,10.48550/arxiv.1301.3781,Efficient Estimation of Word Representations in Vector Space,Mikolov,2013,2,P02; P03,0.001095,45152
+W1970191301,10.1145/2009916.2010028,Improved video categorization from text metadata and user comments,Filippova,2011,2,P02; P13,0.001098,85
+W1983658022,10.1016/j.arthro.2014.06.009,YouTube As an Information Source for Femoroacetabular Impingement: A Systematic Review of Video Content,MacLeod,2014,2,P04; P06,0.001096,175
+W1990637701,10.3899/jrheum.111114,YouTube for Information on Rheumatoid Arthritis — A Wakeup Call?,Singh,2012,2,P04; P06,0.001096,1054
+W2008097251,10.1007/s00586-010-1377-y,Prevalence of Internet use amongst an elective spinal surgery outpatient population,Baker,2010,2,P04; P06,0.001096,53
+W2126563661,10.1177/1460458213512220,Healthcare information on YouTube: A systematic review,Madathil,2014,2,P06; P15,0.001083,1506
+W2250539671,10.3115/v1/d14-1162,Glove: Global Vectors for Word Representation,Pennington,2014,2,P02; P03,0.001095,43222
+W2312228046,10.1097/brs.0000000000001137,Online Curves: A Quality Analysis of Scoliosis Videos on YouTube,Staunton,2015,2,P04; P06,0.001096,115
+W2327037637,10.1016/j.jcm.2016.02.012,A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research,Koo,2016,2,P04; P06,0.001096,36143
+W2396291300,10.1001/jama.1997.03540390074039,"Assessing, Controlling, and Assuring the Quality of Medical Information on the Internet: Caveant Lector et Viewor—Let the Reader and Viewer Beware",Silberg,1997,2,P04; P06,0.001096,2741
+W2596254459,10.1007/s00167-017-4514-x,YouTube provides poor information regarding anterior cruciate ligament injury and reconstruction,Cassidy,2017,2,P04; P06,0.001096,183
+W2765242813,10.1109/icaicta.2017.8090986,Emotion classification on youtube comments using word embedding,Savigny,2017,2,P03; P10,0.001096,101
+W2802097148,10.1097/brs.0000000000002691,Evaluating the Accuracy and Quality of the Information in Kyphosis Videos Shared on YouTube,Erdem,2018,2,P04; P06,0.001096,512
+W2896457183,10.48550/arxiv.1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,Devlin,2018,2,P03; P10,0.001096,67904
+W2900026217,10.1007/978-3-030-01054-6_21,A Safer YouTube Kids: An Extra Layer of Content Filtering Using Automated Multimodal Analysis,Alghowinem,2018,2,P24; P25,0.001152,39
+W2945597220,10.1007/978-3-030-20912-4_51,Sentiment Analysis of YouTube Video Comments Using Deep Neural Networks,Cunha,2019,2,P12; P13,0.001109,76
+W2962944176,10.1609/aaai.v33i01.33016810,LiveBot: Generating Live Video Comments Based on Visual and Textual Contexts,Ma,2019,2,P10; P20,0.001096,81
+W2963163009,10.1109/cvpr.2018.00474,MobileNetV2: Inverted Residuals and Linear Bottlenecks,Sandler,2018,2,P05; P28,0.001107,38212
+W2985875790,10.1017/s1351324919000457,Keyword extraction: Issues and methods,Firoozeh,2019,2,P08; P10,0.001098,304
+W3004334530,10.1109/icccis48478.2019.8974514,YouTube Video Classification based on Title and Description Text,Kalra,2019,2,P03; P13,0.001113,30
+W3102050496,10.1016/j.procs.2020.10.084,Analysis and Classification of User Comments on YouTube Videos,Kavitha,2020,2,P13; P27,0.001131,62
+W4231779508,10.1002/asi.21291,Text‐based video content classification for online video‐sharing sites,Huang,2010,2,P02; P13,0.001098,76
+W4327810158,10.48550/arxiv.2303.08774,GPT-4 Technical Report,OpenAI,2023,2,P21; P26,0.001093,58167
+W4385774318,10.1016/j.tate.2023.104278,What do secondary teachers think about digital games for learning: Stupid fixation or the future of education?,Gutierrez,2023,2,P16; P18,0.001137,73
+W4386356383,10.55630/dipp.2023.13.21,Educational Video Games as Tools for Raising Awareness of the Protection and Preservation of Cultural Heritage,Dankov,2023,2,P16; P18,0.001137,14
+W4391895815,10.1007/978-3-031-53549-9_12,Usage of the Summary Model DELIS-CH for Starting the Design Process of an Educational Video Game for Cultural Heritage,Dankov,2024,2,P16; P18,0.001137,2
+W4392752504,10.1016/j.heliyon.2024.e28108,Serious educational games for children: A comprehensive framework,Asadzadeh,2024,2,P16; P18,0.001137,55

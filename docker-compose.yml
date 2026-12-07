@@ -1,0 +1,32 @@
+services:
+  bibliometrik:
+    build:
+      context: ./ppw-bibliometrik
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Jakarta
+      UVICORN_ROOT_PATH: /bibliometrik
+
+  pagerank:
+    build:
+      context: ./ppw-pagerank
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Jakarta
+      UVICORN_ROOT_PATH: /pagerank
+
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "9006:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./portal:/usr/share/nginx/html:ro
+    depends_on:
+      - bibliometrik
+      - pagerank
+    environment:
+      TZ: Asia/Jakarta

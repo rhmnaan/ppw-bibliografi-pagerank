@@ -1,0 +1,27 @@
+﻿paper_A,judul_A,paper_B,judul_B,ref_bersama,jaccard
+P04,Quality and reliability evaluation of online videos on carpal tunnel syndrome: a YouTube video-based study,P06,Quality of online video resources concerning patient education for neck pain: A YouTube-based quality-control study,10,0.119
+P16,A Model of Essential User Functionality of a Designer's Instrument of Cultural Heritage Video Games for Education,P18,A Conception of an Instrument Supporting the Design of Educational Video Games for Cultural Heritage,4,0.1053
+P06,Quality of online video resources concerning patient education for neck pain: A YouTube-based quality-control study,P15,Promoting Health Literacy With Human-in-the-Loop Video Understandability Classification of YouTube Videos: Development and Evaluation Study,3,0.0265
+P02,Misinformation detection on YouTube using video captions,P03,PoLYTC: a novel BERT-based classifier to detect political leaning of YouTube videos based on their titles,2,0.022
+P02,Misinformation detection on YouTube using video captions,P13,An improved deep convolutional neural network-based YouTube video classification using textual features,2,0.0227
+P03,PoLYTC: a novel BERT-based classifier to detect political leaning of YouTube videos based on their titles,P10,BNoteToDanmu: Category-Guided Note-to-Danmu Conversion Method for Learning on Video Sharing Platforms,2,0.0227
+P04,Quality and reliability evaluation of online videos on carpal tunnel syndrome: a YouTube video-based study,P15,Promoting Health Literacy With Human-in-the-Loop Video Understandability Classification of YouTube Videos: Development and Evaluation Study,2,0.0256
+P08,An AI-powered solution for detecting and categorising sponsored ad segments in YouTube videos,P10,BNoteToDanmu: Category-Guided Note-to-Danmu Conversion Method for Learning on Video Sharing Platforms,2,0.0233
+P10,BNoteToDanmu: Category-Guided Note-to-Danmu Conversion Method for Learning on Video Sharing Platforms,P20,Video Content Classification Using Time-Sync Comments and Titles,2,0.0227
+P02,Misinformation detection on YouTube using video captions,P12,Deep learning and sentiment analysis framework for classifying YouTube home-fitness videos,1,0.0104
+P02,Misinformation detection on YouTube using video captions,P20,Video Content Classification Using Time-Sync Comments and Titles,1,0.0109
+P02,Misinformation detection on YouTube using video captions,P28,ViViD: View Prediction of Online Video Through Deep Neural Network-Based Analysis of Subjective Video Attributes,1,0.0116
+P03,PoLYTC: a novel BERT-based classifier to detect political leaning of YouTube videos based on their titles,P13,An improved deep convolutional neural network-based YouTube video classification using textual features,1,0.0172
+P05,"Deep Neural Networks-based Classification Methodologies of Speech, Audio and Music, and its Integration for Audio Metadata Tagging",P08,An AI-powered solution for detecting and categorising sponsored ad segments in YouTube videos,1,0.0135
+P05,"Deep Neural Networks-based Classification Methodologies of Speech, Audio and Music, and its Integration for Audio Metadata Tagging",P10,BNoteToDanmu: Category-Guided Note-to-Danmu Conversion Method for Learning on Video Sharing Platforms,1,0.0096
+P05,"Deep Neural Networks-based Classification Methodologies of Speech, Audio and Music, and its Integration for Audio Metadata Tagging",P20,Video Content Classification Using Time-Sync Comments and Titles,1,0.0132
+P05,"Deep Neural Networks-based Classification Methodologies of Speech, Audio and Music, and its Integration for Audio Metadata Tagging",P28,ViViD: View Prediction of Online Video Through Deep Neural Network-Based Analysis of Subjective Video Attributes,1,0.0143
+P08,An AI-powered solution for detecting and categorising sponsored ad segments in YouTube videos,P20,Video Content Classification Using Time-Sync Comments and Titles,1,0.0169
+P12,Deep learning and sentiment analysis framework for classifying YouTube home-fitness videos,P13,An improved deep convolutional neural network-based YouTube video classification using textual features,1,0.0161
+P12,Deep learning and sentiment analysis framework for classifying YouTube home-fitness videos,P20,Video Content Classification Using Time-Sync Comments and Titles,1,0.0154
+P12,Deep learning and sentiment analysis framework for classifying YouTube home-fitness videos,P28,ViViD: View Prediction of Online Video Through Deep Neural Network-Based Analysis of Subjective Video Attributes,1,0.0169
+P13,An improved deep convolutional neural network-based YouTube video classification using textual features,P27,Analysis the Effect of Title Expression Forms on Content Selection for Japanese UGC Educational Videos,1,0.0217
+P19,Efficient Search of Live-Coding Screencasts from Online Videos,P28,ViViD: View Prediction of Online Video Through Deep Neural Network-Based Analysis of Subjective Video Attributes,1,0.0233
+P20,Video Content Classification Using Time-Sync Comments and Titles,P28,ViViD: View Prediction of Online Video Through Deep Neural Network-Based Analysis of Subjective Video Attributes,1,0.0182
+P21,Leveraging online video discourse for semi-automated mapping of community gardens,P26,Open-Ended Hierarchical Streaming Video Understanding with Vision Language Models,1,0.011
+P24,Product Spam on YouTube: A Case Study,P25,YouTubers Not madeForKids: Detecting Channels Sharing Inappropriate Videos Targeting Children,1,0.0278

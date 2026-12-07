@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portal Tugas PPW</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --panel: #111a2e;
+    --panel-hover: #16223c;
+    --border: #22304d;
+    --text: #e6edf6;
+    --muted: #8ea0bd;
+    --accent: #4f8cff;
+    --accent2: #22c55e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: radial-gradient(1200px 600px at 50% -10%, #16223c 0%, var(--bg) 60%);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  header { text-align: center; margin-bottom: 40px; }
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: rgba(79,140,255,.12);
+    border: 1px solid rgba(79,140,255,.3);
+    padding: 6px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  h1 { font-size: clamp(28px, 5vw, 42px); font-weight: 700; letter-spacing: -.02em; }
+  header p { color: var(--muted); margin-top: 12px; font-size: 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 22px;
+    width: 100%;
+    max-width: 900px;
+  }
+  .card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 28px;
+    transition: transform .18s ease, border-color .18s ease, background .18s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    background: var(--panel-hover);
+  }
+  .icon {
+    width: 52px; height: 52px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+    border-radius: 14px;
+    background: rgba(79,140,255,.15);
+    margin-bottom: 18px;
+  }
+  .card.c2 .icon { background: rgba(34,197,94,.15); }
+  .card h2 { font-size: 20px; margin-bottom: 10px; }
+  .card p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+  .port {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 12px;
+    font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+    color: var(--accent);
+    background: rgba(79,140,255,.12);
+    border: 1px solid rgba(79,140,255,.3);
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+  .card.c2 .port {
+    color: var(--accent2);
+    background: rgba(34,197,94,.12);
+    border-color: rgba(34,197,94,.3);
+  }
+  footer {
+    margin-top: 44px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  code {
+    font-family: ui-monospace, Consolas, monospace;
+    background: rgba(255,255,255,.06);
+    padding: 2px 6px;
+    border-radius: 6px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <span class="badge">Pencarian &amp; Penambangan Web</span>
+    <h1>Portal Tugas PPW</h1>
+    <p>Pilih aplikasi yang ingin dibuka</p>
+  </header>
+
+  <main class="grid">
+    <a id="link-biblio" class="card c1" href="/bibliometrik/" target="_blank" rel="noopener">
+      <div class="icon">&#128218;</div>
+      <h2>Analisis Bibliometrik Berbasis Graf</h2>
+      <p>Crawling paper dari OpenAlex &amp; Scopus (kedalaman 1), graf sitasi, ko-sitasi, kopling bibliografis, dan PageRank.</p>
+      <span class="port">/bibliometrik/</span>
+    </a>
+
+    <a id="link-pagerank" class="card c2" href="/pagerank/" target="_blank" rel="noopener">
+      <div class="icon">&#128279;</div>
+      <h2>Crawler + PageRank</h2>
+      <p>Crawler website per level, graf link antar halaman, dan perhitungan PageRank untuk 10 halaman terpenting.</p>
+      <span class="port">/pagerank/</span>
+    </a>
+  </main>
+
+  <footer>
+    Dibuat untuk tugas mata kuliah <code>PPW</code> &middot; Semester 7
+  </footer>
+</body>
+</html>

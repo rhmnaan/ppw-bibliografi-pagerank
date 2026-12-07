@@ -1,0 +1,29 @@
+﻿kode,judul,doi,tahun,penulis_pertama,venue,sumber,jumlah_referensi,sitasi_global
+P01,Categorization Format for YouTube Medical Educational Videos: An Experience with Embryology,10.53339/aimdr.2023.9.3.28,2023,Khan,Annals of International medical and Dental Research,openalex,16,1
+P02,Misinformation detection on YouTube using video captions,10.1016/j.osnem.2026.100345,2026,Jagtap,Online Social Networks and Media,openalex,62,30
+P03,PoLYTC: a novel BERT-based classifier to detect political leaning of YouTube videos based on their titles,10.1186/s40537-024-00946-1,2024,AlDahoul,Journal Of Big Data,openalex,31,20
+P04,Quality and reliability evaluation of online videos on carpal tunnel syndrome: a YouTube video-based study,10.1136/bmjopen-2021-059239,2022,Kwak,BMJ Open,openalex,29,59
+P05,"Deep Neural Networks-based Classification Methodologies of Speech, Audio and Music, and its Integration for Audio Metadata Tagging",10.13052/jwe1540-9589.2211,2023,Park,Journal of Web Engineering,openalex,46,15
+P06,Quality of online video resources concerning patient education for neck pain: A YouTube-based quality-control study,10.3389/fpubh.2022.972348,2022,Zhang,Frontiers in Public Health,openalex,65,47
+P07,YouTube Itak: a description of Ainu-related videos,10.1057/s41599-023-02336-z,2023,Meza,Humanities and Social Sciences Communications,openalex,67,6
+P08,An AI-powered solution for detecting and categorising sponsored ad segments in YouTube videos,10.1016/j.simpa.2025.100759,2025,Chan,Software Impacts,openalex,29,5
+P09,"Categorising inclusive education and disability narratives, actors and expertise on Instagram, YouTube and Twitter",10.1007/s44322-024-00016-7,2024,Barroso-Moreno,Journal of New Approaches in Educational Research,openalex,53,8
+P10,BNoteToDanmu: Category-Guided Note-to-Danmu Conversion Method for Learning on Video Sharing Platforms,10.1145/3723349,2025,Yu,ACM Transactions on the Web,openalex,59,2
+P11,Using keywords in the automatic classification of language of gender violence,10.15366/chimera2023.10.002,2023,Mosqueda,CHIMERA Revista de Corpus de Lenguas Romances y Estudios Lingüísticos,openalex,32,0
+P12,Deep learning and sentiment analysis framework for classifying YouTube home-fitness videos,10.1177/17479541251380027,2025,Chen,International Journal of Sports Science & Coaching,openalex,35,1
+P13,An improved deep convolutional neural network-based YouTube video classification using textual features,10.1016/j.heliyon.2024.e35812,2024,Raza,Heliyon,openalex,28,24
+P14,DNN vs CNN for YouTube Shorts Abusive Word Classification,10.61628/jsce.v7i3.2759,2026,Pratama,Journal of System and Computer Engineering (JSCE),openalex,19,0
+P15,Promoting Health Literacy With Human-in-the-Loop Video Understandability Classification of YouTube Videos: Development and Evaluation Study,10.2196/56080,2025,Liu,Journal of Medical Internet Research,openalex,51,14
+P16,A Model of Essential User Functionality of a Designer's Instrument of Cultural Heritage Video Games for Education,10.1007/978-3-031-70595-3_46,2024,Dankov,Lecture notes in networks and systems,scopus,21,0
+P17,TESA: Tagging of Educational Videos Using Semantics Oriented Artificial Intelligence,10.1007/978-3-031-64779-6_5,2024,Krishnan,Lecture notes in networks and systems,scopus,11,0
+P18,A Conception of an Instrument Supporting the Design of Educational Video Games for Cultural Heritage,10.1016/j.ifacol.2024.07.178,2024,Dankov,IFAC-PapersOnLine,scopus,21,6
+P19,Efficient Search of Live-Coding Screencasts from Online Videos,10.1109/saner53432.2022.00021,2022,Yang,"IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",scopus,19,7
+P20,Video Content Classification Using Time-Sync Comments and Titles,10.1109/icccbda55098.2022.9778285,2022,Hu,International Conference on Cloud Computing and Big Data Analytics (ICCCBDA),scopus,31,5
+P21,Leveraging online video discourse for semi-automated mapping of community gardens,10.1016/j.ufug.2025.129234,2025,Trinh,Urban forestry & urban greening,scopus,35,1
+P22,SignVision: An AI-Powered Educational Video Generation for Deaf and Dumb Learners,10.1109/ic3sis69949.2026.11608314,2026,Josy,"International Conference on Computing, Communication, Security and Intelligent Systems (IC3SIS)",scopus,6,0
+P23,An End-to-End Online Traffic-Risk Incident Prediction in First-Person Dash Camera Videos,10.3390/bdcc7030129,2023,Pradana,Big Data and Cognitive Computing,scopus,33,10
+P24,Product Spam on YouTube: A Case Study,10.1145/3627508.3638303,2024,Bevendorff,Conference on Human Information Interaction and Retrieval,scopus,22,5
+P25,YouTubers Not madeForKids: Detecting Channels Sharing Inappropriate Videos Targeting Children,10.1145/3501247.3531556,2022,Gkolemi,ACM Web Science Conference (WebSci),scopus,15,33
+P26,Open-Ended Hierarchical Streaming Video Understanding with Vision Language Models,10.1109/iccv51701.2025.01926,2025,Kang,IEEE/CVF International Conference on Computer Vision (ICCV),scopus,57,18
+P27,Analysis the Effect of Title Expression Forms on Content Selection for Japanese UGC Educational Videos,10.1007/978-3-032-16758-3_12,2026,Kawata,Communications in computer and information science,scopus,19,0
+P28,ViViD: View Prediction of Online Video Through Deep Neural Network-Based Analysis of Subjective Video Attributes,10.1109/tbc.2022.3231100,2023,Sarkar,IEEE Transactions on Broadcasting,scopus,25,11

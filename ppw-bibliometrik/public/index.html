@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citation Network Explorer - PPW</title>
+<style>
+  * { box-sizing: border-box; }
+  :root {
+    --bg: #07121f; --card: #0d1f33; --card2: #08182a; --line: #16324f; --line2: #1f4268;
+    --txt: #d7e6f5; --muted: #7f98b2; --cyan: #19a7ce; --cyan2: #7cf2ff;
+    --pink: #ff5ca8; --yellow: #ffd54a; --sky: #4fd1ff; --green: #7cf29a; --violet: #b794f6; --orange: #ffb454;
+  }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--txt); line-height: 1.55; }
+  body:before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(900px 500px at 85% -10%, rgba(25,167,206,.16), transparent 60%),
+                radial-gradient(700px 420px at -10% 20%, rgba(255,92,168,.08), transparent 60%); }
+  a { color: var(--cyan2); }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+  .muted { color: var(--muted); font-size: 13px; }
+  code, .mono { font-family: "Cascadia Code", Consolas, monospace; }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 34px 0 10px; }
+  .eyebrow { display: inline-flex; gap: 8px; align-items: center; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--cyan2);
+    background: rgba(25,167,206,.1); border: 1px solid rgba(25,167,206,.35); padding: 4px 12px; border-radius: 999px; }
+  .hero h1 { font-size: clamp(26px, 3.6vw, 40px); line-height: 1.15; margin: 14px 0 8px; color: #fff; letter-spacing: -.01em; }
+  .hero h1 span { background: linear-gradient(90deg, var(--cyan2), var(--pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero p { max-width: 860px; color: #a9bfd6; margin: 0; font-size: 15px; }
+  .skripsi { margin-top: 14px; display: inline-flex; gap: 10px; align-items: center; background: var(--card2); border: 1px solid var(--line);
+    border-radius: 10px; padding: 8px 14px; font-size: 13px; }
+  .skripsi b { color: #fff; font-weight: 600; }
+
+  nav { position: sticky; top: 0; z-index: 40; background: rgba(7,18,31,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); margin-top: 22px; }
+  nav .wrap { display: flex; gap: 2px; overflow-x: auto; }
+  nav a { white-space: nowrap; text-decoration: none; color: var(--muted); padding: 12px 12px; font-size: 13px; border-bottom: 2px solid transparent; }
+  nav a:hover, nav a.on { color: #fff; border-color: var(--cyan); }
+
+  section { padding: 34px 0 6px; scroll-margin-top: 50px; }
+  .sh { display: flex; align-items: baseline; gap: 12px; margin-bottom: 4px; }
+  .sh .no { font-size: 12px; color: var(--cyan); font-weight: 700; letter-spacing: .1em; }
+  h2 { font-size: 21px; margin: 0; color: #fff; }
+  h3 { font-size: 15px; margin: 0 0 6px; color: #fff; }
+  .lead { color: var(--muted); margin: 4px 0 16px; max-width: 900px; font-size: 14px; }
+
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .grid { display: grid; gap: 14px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .g4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+  .note { border-left: 3px solid var(--cyan); background: rgba(25,167,206,.08); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 13.5px; margin: 0 0 14px; color: #c3d6ea; }
+  .note b:first-child { color: var(--cyan2); }
+  .warn { border-left-color: var(--orange); background: rgba(255,180,84,.08); }
+  .warn b:first-child { color: var(--orange); }
+
+  /* ---------- kata kunci ---------- */
+  .kw { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; }
+  @media (max-width: 900px) { .kw { grid-template-columns: 1fr; } }
+  .blocks { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin: 12px 0 6px; }
+  .block { background: var(--card2); border: 1px solid var(--line2); border-radius: 12px; padding: 10px 12px; min-width: 150px; flex: 1; }
+  .block .bt { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 6px; }
+  .block .terms { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+  .term { font-size: 12.5px; padding: 2px 9px; border-radius: 999px; border: 1px solid; }
+  .op { font-size: 10px; color: var(--muted); font-weight: 700; }
+  .and { align-self: center; font-size: 11px; font-weight: 800; color: #fff; background: var(--line2); border-radius: 6px; padding: 3px 7px; }
+  .rawq { margin-top: 10px; font-size: 12px; background: #050e19; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: #9fdcff; word-break: break-word; }
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 13px; margin-top: 10px; }
+  .kv span:nth-child(odd) { color: var(--muted); }
+  .where { margin-top: 12px; font-size: 12.5px; color: #a9bfd6; }
+  .where code { background: var(--card2); border: 1px solid var(--line); padding: 1px 6px; border-radius: 5px; color: var(--yellow); }
+
+  form .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  input, select, textarea { width: 100%; padding: 9px 10px; border: 1px solid var(--line2); border-radius: 8px; font: inherit; font-size: 14px; background: var(--card2); color: #e6f1fb; }
+  textarea { resize: vertical; min-height: 64px; font-family: "Cascadia Code", Consolas, monospace; font-size: 12.5px; }
+  input:focus, textarea:focus, select:focus { outline: none; border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(25,167,206,.18); }
+  button { padding: 10px 18px; border: 0; border-radius: 8px; background: var(--cyan); color: #04121f; font-weight: 600; font-size: 14px; cursor: pointer; font-family: inherit; }
+  button:hover { filter: brightness(1.08); }
+  button:disabled { opacity: .5; cursor: wait; }
+  button.ghost { background: #16324f; color: #cfe6fa; font-weight: 500; }
+  button.ghost:hover { background: #1d4166; }
+  button.ghost.on { background: var(--cyan); color: #04121f; font-weight: 600; }
+  .btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+  #status.err { color: #ff7b7b; }
+
+  /* ---------- alur ---------- */
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  @media (max-width: 900px) { .flow { grid-template-columns: 1fr 1fr; } }
+  .fs { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .fs:not(:last-child):after { content: "→"; position: absolute; right: -12px; top: 18px; color: var(--cyan); font-weight: 700; z-index: 2; }
+  @media (max-width: 900px) { .fs:after { display: none; } }
+  .fs .tag { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
+  .fs b { display: block; color: #fff; margin: 4px 0; font-size: 14px; }
+  .fs p { margin: 0; font-size: 12.5px; color: var(--muted); }
+  .fs p strong { color: #fff; }
+
+  /* ---------- konsep ---------- */
+  .concept svg { width: 100%; height: 96px; display: block; margin: 4px 0 10px; background: var(--card2); border-radius: 10px; border: 1px solid var(--line); }
+  .concept p { font-size: 13px; margin: 0 0 6px; color: #b9cde2; }
+  .concept .goal { font-size: 12.5px; color: var(--muted); border-top: 1px dashed var(--line2); padding-top: 8px; margin-top: 8px; }
+  .concept .goal b { color: var(--green); }
+  .badge { display: inline-block; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line2); color: var(--muted); margin-left: 6px; vertical-align: 2px; }
+
+  /* ---------- statistik ---------- */
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; position: relative; overflow: hidden; }
+  .stat:before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--c, var(--cyan)); box-shadow: 0 0 12px var(--c, var(--cyan)); }
+  .stat .num { font-size: 30px; font-weight: 700; color: #fff; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .stat .lbl { font-size: 13px; font-weight: 600; color: var(--c, var(--cyan2)); margin: 4px 0 6px; }
+  .stat p { margin: 0; font-size: 12.5px; color: var(--muted); }
+
+  /* ---------- graph ---------- */
+  #graphCard { padding: 0; overflow: hidden; }
+  #graphCard:fullscreen { display: flex; flex-direction: column; border-radius: 0; background: var(--bg); }
+  #graphCard:fullscreen #graphBox { flex: 1; height: auto; }
+  .gbar { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px; align-items: center; border-bottom: 1px solid var(--line); }
+  .gbar button, .gbar select { padding: 7px 11px; font-size: 12px; width: auto; }
+  .seg { display: inline-flex; background: var(--card2); border: 1px solid var(--line); border-radius: 9px; padding: 3px; gap: 2px; }
+  .seg button { background: transparent; color: var(--muted); font-weight: 500; }
+  .seg button.on { background: var(--cyan); color: #04121f; font-weight: 600; }
+  .search { position: relative; flex: 1 1 200px; min-width: 170px; }
+  .search input { padding: 7px 10px; font-size: 13px; }
+  #sugg { display: none; position: absolute; top: 100%; left: 0; right: 0; z-index: 30; background: var(--card2); border: 1px solid var(--line2); border-radius: 8px; margin-top: 4px; max-height: 260px; overflow: auto; }
+  #sugg div { padding: 7px 10px; font-size: 12px; cursor: pointer; }
+  #sugg div:hover { background: #0f2c47; }
+  .gexp { padding: 10px 14px; font-size: 13px; color: #b9cde2; border-bottom: 1px solid var(--line); background: #0a1a2c; }
+  .gexp b { color: #fff; }
+  #graphBox { position: relative; height: clamp(460px, 72vh, 780px); overflow: hidden;
+    background: radial-gradient(ellipse at 50% 45%, #10304d 0%, #0a1c2f 55%, #06101c 100%); }
+  #graph { position: absolute; inset: 0; }
+  .counter { position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: 5; white-space: nowrap; display: flex; gap: 24px; padding: 7px 22px;
+    font-size: 11px; letter-spacing: .14em; text-transform: uppercase; background: rgba(8,24,42,.75); border-bottom: 2px solid var(--cyan); border-radius: 0 0 8px 8px; }
+  .counter b { color: #fff; font-size: 14px; margin-right: 6px; }
+  .legend { position: absolute; left: 10px; bottom: 10px; z-index: 5; background: rgba(8,24,42,.85); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; font-size: 12px; max-width: 280px; }
+  .legend .tt { font-size: 10px; color: var(--muted); margin-bottom: 3px; text-transform: uppercase; letter-spacing: .08em; }
+  .lg { display: flex; align-items: center; gap: 7px; margin: 3px 0; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+  .line { width: 18px; height: 3px; border-radius: 2px; display: inline-block; flex: none; }
+  .hint { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); z-index: 4; font-size: 11px; color: #5f7d9a; white-space: nowrap; pointer-events: none; }
+  #tip { position: absolute; z-index: 9; pointer-events: none; display: none; max-width: 340px; background: rgba(5,15,27,.95); border: 1px solid var(--cyan);
+    border-radius: 8px; padding: 8px 10px; font-size: 12px; line-height: 1.5; }
+  #tip b { color: #fff; }
+  #panel { display: none; position: absolute; z-index: 8; top: 44px; right: 10px; bottom: 10px; width: 330px; background: rgba(6,17,30,.96); border: 1px solid var(--line2);
+    border-radius: 10px; overflow: auto; padding: 14px; font-size: 13px; }
+  #panel.show { display: block; }
+  .ph { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+  .ph b { color: #fff; font-size: 14px; line-height: 1.4; }
+  #pClose { padding: 2px 9px; background: #16324f; color: #fff; font-size: 14px; }
+  .pst { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 10px 0; }
+  .pst div { background: var(--card2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+  .pst b { display: block; color: #fff; font-size: 15px; }
+  .pst span { font-size: 11px; color: var(--muted); }
+  #panel h4 { margin: 14px 0 6px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+  .it { padding: 6px; border-radius: 6px; cursor: pointer; font-size: 12px; border-bottom: 1px solid #10283f; }
+  .it:hover { background: #0f2c47; }
+  .it i { font-style: normal; color: var(--muted); }
+  @media (max-width: 700px) {
+    #panel { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; max-height: 50%; }
+    .hint, .legend { display: none; }
+  }
+
+  /* ---------- tabel ---------- */
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+  .tabs button { background: var(--card); border: 1px solid var(--line); color: var(--muted); font-weight: 500; }
+  .tabs button.on { background: var(--cyan); color: #04121f; border-color: var(--cyan); font-weight: 600; }
+  .tabs button .c { font-size: 11px; opacity: .8; margin-left: 4px; }
+  .pane { display: none; }
+  .pane.on { display: block; }
+  .scroll { overflow: auto; max-height: 620px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; background: #0b1c2f; position: sticky; top: 0; z-index: 1; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.click { cursor: pointer; }
+  tr.click:hover { background: #0a2238; }
+  .rank { font-weight: 700; color: var(--cyan); }
+  .pc { font-weight: 700; color: var(--pink); white-space: nowrap; }
+  .sub { color: var(--muted); font-size: 12px; }
+  .doi { font-size: 12px; word-break: break-all; color: var(--cyan2); text-decoration: none; }
+  .doi:hover { text-decoration: underline; }
+  .pill { display: inline-block; border-radius: 999px; padding: 0 8px; font-size: 11.5px; margin: 1px 2px 1px 0; border: 1px solid; white-space: nowrap; }
+  .pill.p { color: var(--pink); border-color: rgba(255,92,168,.45); background: rgba(255,92,168,.08); }
+  .pill.r { color: var(--yellow); border-color: rgba(255,213,74,.45); background: rgba(255,213,74,.08); }
+  .pill.s { color: var(--sky); border-color: rgba(79,209,255,.45); background: rgba(79,209,255,.08); }
+  .bar { height: 5px; background: #0a2238; border-radius: 4px; margin-top: 5px; max-width: 220px; }
+  .bar i { display: block; height: 100%; background: var(--cyan); border-radius: 4px; box-shadow: 0 0 8px var(--cyan); }
+
+  details { border-bottom: 1px solid var(--line); }
+  details:last-child { border-bottom: 0; }
+  details summary { cursor: pointer; padding: 12px 14px; list-style: none; display: flex; gap: 12px; align-items: baseline; }
+  details summary::-webkit-details-marker { display: none; }
+  details summary:hover { background: #0a2238; }
+  details summary:before { content: "▸"; color: var(--cyan); }
+  details[open] summary:before { content: "▾"; }
+  details summary .t { flex: 1; color: #e6f1fb; }
+  details .inner { padding: 0 14px 14px 36px; font-size: 13px; }
+  details ol { margin: 8px 0 0; padding-left: 22px; }
+  details li { margin: 4px 0; color: #b9cde2; padding: 2px 6px; border-radius: 6px; }
+  details li.shared { background: rgba(255,213,74,.08); border: 1px solid rgba(255,213,74,.25); }
+
+  .srcs { display: flex; gap: 8px; flex-wrap: wrap; }
+  .src { display: inline-flex; align-items: center; gap: 7px; margin: 0; padding: 7px 12px; border: 1px solid var(--line2); border-radius: 8px;
+    background: var(--card2); color: #e6f1fb; font-size: 13px; cursor: pointer; }
+  .src input { width: auto; margin: 0; accent-color: var(--cyan); }
+  .pill.oa { color: var(--sky); border-color: rgba(79,209,255,.45); background: rgba(79,209,255,.08); }
+  .pill.sc { color: var(--orange); border-color: rgba(255,180,84,.45); background: rgba(255,180,84,.08); }
+  .st { font-size: 11px; padding: 1px 8px; border-radius: 999px; margin-left: 6px; border: 1px solid; text-transform: none; letter-spacing: 0; }
+  .st.ok { color: var(--green); border-color: rgba(124,242,154,.4); }
+  .st.no { color: #ff7b7b; border-color: rgba(255,123,123,.4); }
+  .st.off { color: var(--muted); border-color: var(--line2); }
+  .cocbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 12px; }
+  .cocbar select { width: auto; padding: 7px 10px; }
+  .wsum { display: flex; flex-wrap: wrap; gap: 6px; }
+  .wchip { font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line2); background: var(--card2); color: var(--muted); cursor: pointer; }
+  .wchip b { color: #fff; margin-left: 4px; }
+  .wchip.on { border-color: var(--yellow); color: var(--yellow); background: rgba(255,213,74,.08); }
+  .wchip.zero b { color: var(--muted); }
+  footer { padding: 36px 0 50px; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<div class="wrap hero">
+  <span class="eyebrow">● UAS Pencarian &amp; Penambangan Web</span>
+  <h1>Citation Network Explorer:<br><span>Analisis Bibliometrik Berbasis Graf</span></h1>
+  <p>Crawling paper dari <b>OpenAlex</b> dan <b>Scopus</b> beserta daftar referensinya dengan kedalaman 1, lalu dibentuk graf untuk melihat
+     <b>sitasi langsung</b>, <b>ko-sitasi</b>, <b>kopling bibliografis</b>, dan <b>link analysis (PageRank)</b>.</p>
+</div>
+
+<nav><div class="wrap">
+  <a href="#kata-kunci">Kata Kunci</a><a href="#tentang">Konsep</a><a href="#alur">Alur</a><a href="#ringkasan">Ringkasan</a>
+  <a href="#graf">Graf</a><a href="#tabel">Tabel Hasil</a>
+</div></nav>
+
+<main class="wrap">
+
+<!-- =============================================================== KATA KUNCI -->
+<section id="kata-kunci">
+  <div class="sh"><span class="no">01</span><h2>Kata kunci &amp; crawling</h2></div>
+  <p class="lead">Kueri disusun dari blok konsep topik skripsi. Istilah di dalam satu blok digabung dengan <b>OR</b>
+    (salah satu cukup), sedangkan antar-blok digabung dengan <b>AND</b> (semua harus ada). Kueri dicari di judul dan abstrak.</p>
+  <div class="kw">
+    <div class="card">
+      <h3 id="kwTitle">Kueri yang dipakai</h3>
+      <div class="muted" id="kwDesc"></div>
+      <div class="blocks" id="blocks"></div>
+      <label style="margin-top:10px">Kueri OpenAlex (judul + abstrak) <span id="stOA"></span></label>
+      <div class="rawq mono" id="rawq"></div>
+      <div id="origWrap"><label style="margin-top:10px">Kueri Scopus, dari kueri.py (TITLE-ABS-KEY) <span id="stSC"></span></label>
+        <div class="rawq mono" id="origq" style="color:#c9b8ff"></div></div>
+      <div class="kv" id="kv"></div>
+      <div class="where">Kata kunci disimpan di <b>backend</b>, yaitu file <code>api/_kueri.py</code> (diambil dari kueri.py paket SLR).
+        Website hanya memilih preset; untuk menambah atau mengubah kueri, edit file itu. Scopus memakai kueri aslinya (dengan wildcard
+        <code>*</code>), sedangkan untuk OpenAlex wildcard ditulis lengkap karena OpenAlex tidak mendukung <code>*</code> tetapi memakai stemming.</div>
+    </div>
+    <div class="card">
+      <h3>Jalankan crawling baru</h3>
+      <form id="f">
+        <label>Preset kueri (dari backend)</label>
+        <select id="preset"></select>
+        <div class="muted" id="presetDesc" style="margin:6px 0 0"></div>
+        <label style="margin-top:10px">Sumber pencarian paper (kedalaman 0)</label>
+        <div class="srcs">
+          <label class="src"><input type="checkbox" id="sOA" checked> <span class="dot" style="background:var(--sky)"></span> OpenAlex</label>
+          <label class="src"><input type="checkbox" id="sSC" checked> <span class="dot" style="background:var(--orange)"></span> Scopus</label>
+        </div>
+        <div class="row" style="margin-top:10px;grid-template-columns:1fr 1fr">
+          <div><label>Jumlah paper per sumber</label><input id="n" type="number" min="3" max="25" value="15"></div>
+          <div><label>Rentang tahun</label><input id="yr" disabled></div>
+        </div>
+        <div class="btns">
+          <button id="go">Mulai Crawling</button>
+          <button class="ghost" type="button" id="reset">Data tersimpan</button>
+          <button class="ghost" type="button" id="dl">Unduh JSON</button>
+        </div>
+        <div class="muted" id="status" style="margin-top:8px"></div>
+      </form>
+      <div class="note" style="margin:12px 0 0"><b>Cara kerja dua sumber:</b> OpenAlex dan Scopus masing-masing mencari paper dengan kuerinya sendiri,
+        lalu hasilnya digabung dan duplikatnya dibuang berdasarkan DOI. Scopus API gratis tidak memberikan daftar referensi, jadi referensi
+        (kedalaman 1) untuk paper Scopus diambil dari OpenAlex lewat DOI-nya.</div>
+      <div class="note warn" style="margin:10px 0 0"><b>Catatan:</b> kedalaman crawling tetap 1 dan maksimal 25 paper per sumber supaya ringan.
+        Scopus butuh <code>SCOPUS_API_KEY</code>; jika key tidak ada atau ditolak (misalnya di luar jaringan yang diizinkan), Scopus dilewati
+        dan crawling tetap jalan dengan OpenAlex. Tanpa <code>OPENALEX_API_KEY</code>, kuota OpenAlex sekitar 100 request per hari per IP.</div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== KONSEP -->
+<section id="tentang">
+  <div class="sh"><span class="no">02</span><h2>Apa ini dan untuk apa?</h2></div>
+  <p class="lead">Setiap paper punya <b>bibliografi</b> (daftar pustaka), jadi satu paper bisa punya puluhan referensi. <b>Analisis bibliometrik</b>
+    tidak membaca isi paper, tetapi menghitung pola keterhubungan lewat daftar pustaka itu. Hasilnya berbentuk graf dan membantu
+    <i>Systematic Literature Review</i> (SLR) menemukan karya kunci, kelompok tema, dan studi yang terlewat.</p>
+  <div class="grid g4">
+    <div class="card concept">
+      <h3>Sitasi langsung</h3>
+      <svg viewBox="0 0 220 96"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4fd1ff"/></marker></defs>
+        <g stroke="#4fd1ff" stroke-width="1.5" marker-end="url(#ar)"><line x1="40" y1="22" x2="102" y2="66"/><line x1="110" y1="22" x2="110" y2="62"/><line x1="180" y1="22" x2="118" y2="66"/></g>
+        <circle cx="40" cy="20" r="10" fill="#ff5ca8"/><circle cx="110" cy="20" r="10" fill="#ff5ca8"/><circle cx="180" cy="20" r="10" fill="#ff5ca8"/>
+        <circle cx="110" cy="76" r="13" fill="#ffd54a"/><text x="110" y="80" font-size="10" text-anchor="middle" fill="#04121f" font-weight="700">R</text></svg>
+      <p><b>Paper → referensi.</b> Jumlah panah yang masuk ke sebuah referensi = berapa paper di korpus yang mengutipnya.</p>
+      <div class="goal"><b>Tujuan:</b> menemukan karya paling berpengaruh.</div>
+    </div>
+    <div class="card concept">
+      <h3>Ko-sitasi <span class="badge">Small, 1973</span></h3>
+      <svg viewBox="0 0 220 96"><g stroke="#4fd1ff" stroke-width="1.5" marker-end="url(#ar)"><line x1="110" y1="26" x2="62" y2="66"/><line x1="110" y1="26" x2="158" y2="66"/></g>
+        <line x1="66" y1="78" x2="154" y2="78" stroke="#ffd54a" stroke-width="3" stroke-dasharray="5 4"/>
+        <circle cx="110" cy="20" r="10" fill="#ff5ca8"/><circle cx="56" cy="76" r="12" fill="#ffd54a"/><circle cx="164" cy="76" r="12" fill="#ffd54a"/>
+        <text x="56" y="80" font-size="10" text-anchor="middle" fill="#04121f" font-weight="700">A</text><text x="164" y="80" font-size="10" text-anchor="middle" fill="#04121f" font-weight="700">B</text></svg>
+      <p>Dua <b>referensi</b> terhubung jika <b>dikutip bersama</b> oleh paper yang sama. Bobot = jumlah paper yang mengutip keduanya.</p>
+      <div class="goal"><b>Tujuan:</b> melihat fondasi intelektual, yaitu karya yang dianggap satu kelompok oleh peneliti (melihat ke belakang).</div>
+    </div>
+    <div class="card concept">
+      <h3>Kopling bibliografis <span class="badge">Kessler, 1963</span></h3>
+      <svg viewBox="0 0 220 96"><g stroke="#4fd1ff" stroke-width="1.5" marker-end="url(#ar)"><line x1="58" y1="26" x2="104" y2="66"/><line x1="162" y1="26" x2="116" y2="66"/></g>
+        <line x1="70" y1="20" x2="150" y2="20" stroke="#ff5ca8" stroke-width="3" stroke-dasharray="5 4"/>
+        <circle cx="56" cy="20" r="11" fill="#ff5ca8"/><circle cx="164" cy="20" r="11" fill="#ff5ca8"/><circle cx="110" cy="76" r="12" fill="#ffd54a"/>
+        <text x="56" y="24" font-size="9" text-anchor="middle" fill="#fff" font-weight="700">P1</text><text x="164" y="24" font-size="9" text-anchor="middle" fill="#fff" font-weight="700">P2</text></svg>
+      <p>Dua <b>paper</b> terhubung jika <b>berbagi referensi yang sama</b>. Bobot = jumlah referensi bersama.</p>
+      <div class="goal"><b>Tujuan:</b> mengelompokkan paper yang kemungkinan membahas tema yang sama (riset masa kini).</div>
+    </div>
+    <div class="card concept">
+      <h3>Link analysis</h3>
+      <svg viewBox="0 0 220 96"><g stroke="#4fd1ff" stroke-width="1.5" marker-end="url(#ar)"><line x1="34" y1="26" x2="96" y2="46"/><line x1="40" y1="74" x2="96" y2="56"/><line x1="186" y1="26" x2="124" y2="46"/><line x1="186" y1="74" x2="124" y2="56"/></g>
+        <circle cx="30" cy="22" r="8" fill="#ff5ca8"/><circle cx="34" cy="76" r="8" fill="#ff5ca8"/><circle cx="190" cy="22" r="8" fill="#ff5ca8"/><circle cx="190" cy="76" r="8" fill="#ff5ca8"/>
+        <circle cx="110" cy="50" r="16" fill="#ffd54a" style="filter:drop-shadow(0 0 6px #ffd54a)"/><text x="110" y="54" font-size="10" text-anchor="middle" fill="#04121f" font-weight="700">PR</text></svg>
+      <p>Sitasi diperlakukan seperti <b>hyperlink</b>. <b>PageRank</b> (algoritma Google) menilai referensi yang paling "penting" di jaringan sitasi.</p>
+      <div class="goal"><b>Tujuan:</b> peringkat karya kunci yang memperhitungkan siapa pemberi sitasinya, bukan hanya jumlahnya.</div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== ALUR -->
+<section id="alur">
+  <div class="sh"><span class="no">03</span><h2>Alur proses</h2></div>
+  <p class="lead">Crawling dilakukan dulu dengan <b>kedalaman 1</b>: dari paper hasil kueri, program mengikuti "link" ke daftar referensinya, lalu berhenti.
+    Referensi dari referensi tidak ditelusuri supaya komputasinya ringan.</p>
+  <div class="flow">
+    <div class="fs"><span class="tag" style="color:var(--cyan2)">Kueri</span><b>Kata kunci</b><p id="f1">Blok konsep disusun dengan AND/OR.</p></div>
+    <div class="fs"><span class="tag" style="color:var(--pink)">Kedalaman 0</span><b>Crawling paper</b><p id="f2"></p></div>
+    <div class="fs"><span class="tag" style="color:var(--yellow)">Kedalaman 1</span><b>Crawling referensi</b><p id="f3"></p></div>
+    <div class="fs"><span class="tag" style="color:var(--green)">Analisis</span><b>Bangun graf</b><p id="f4"></p></div>
+    <div class="fs"><span class="tag" style="color:var(--violet)">Hasil</span><b>Visualisasi</b><p>Statistik, graf interaktif, dan tabel di halaman ini. Disimpan juga sebagai CSV.</p></div>
+  </div>
+</section>
+
+<!-- =============================================================== RINGKASAN -->
+<section id="ringkasan">
+  <div class="sh"><span class="no">04</span><h2>Ringkasan hasil</h2></div>
+  <p class="lead">Setiap angka disertai artinya.</p>
+  <div class="grid g4" id="stats"></div>
+</section>
+
+<!-- =============================================================== GRAF -->
+<section id="graf">
+  <div class="sh"><span class="no">05</span><h2>Graf interaktif</h2></div>
+  <p class="lead">Pilih jenis graf. Arahkan kursor ke node untuk menyorot tetangganya, klik untuk melihat detail, scroll untuk zoom, dan seret untuk memindahkan node.</p>
+  <div class="card" id="graphCard">
+    <div class="gbar">
+      <div class="seg" id="mode">
+        <button data-g="cite" class="on">Sitasi langsung</button>
+        <button data-g="coc">Ko-sitasi</button>
+        <button data-g="cpl">Kopling</button>
+      </div>
+      <div class="search"><input id="sq" placeholder="Cari judul / penulis / kode paper..." autocomplete="off"><div id="sugg"></div></div>
+      <select id="cocWg" class="cocW" title="Minimal bobot ko-sitasi"></select>
+      <select id="refFilter" title="Referensi yang ditampilkan">
+        <option value="2">Referensi: dikutip ≥ 2 paper</option>
+        <option value="1">Referensi: semua (padat)</option>
+      </select>
+      <select id="labelMode"><option value="auto">Label: otomatis</option><option value="all">Label: semua</option><option value="off">Label: mati</option></select>
+      <button class="ghost" id="btnFit">Fit</button>
+      <button class="ghost" id="btnRe">Susun ulang</button>
+      <button class="ghost" id="btnFs">Layar penuh</button>
+    </div>
+    <div class="gexp" id="gexp"></div>
+    <div id="graphBox">
+      <div id="graph"></div>
+      <div class="counter"><div><b id="cN">0</b>nodes</div><div><b id="cL">0</b>connections</div></div>
+      <div class="legend" id="legend"></div>
+      <div class="hint">scroll = zoom · seret = pindah node · klik = detail · Esc = tutup</div>
+      <div id="tip"></div>
+      <div id="panel"><div class="ph"><b id="pTitle"></b><button id="pClose">&times;</button></div><div id="pBody"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== TABEL -->
+<section id="tabel">
+  <div class="sh"><span class="no">06</span><h2>Tabel hasil</h2></div>
+  <p class="lead">Klik baris tabel untuk menyorot node-nya di graf.</p>
+  <div class="tabs" id="tabs">
+    <button data-t="paper" class="on">Paper &amp; referensinya<span class="c" id="tc1"></span></button>
+    <button data-t="top">Referensi dikutip<span class="c" id="tc2"></span></button>
+    <button data-t="coc">Pasangan ko-sitasi<span class="c" id="tc3"></span></button>
+    <button data-t="cpl">Kopling bibliografis<span class="c" id="tc4"></span></button>
+    <button data-t="pr">PageRank<span class="c">top 15</span></button>
+  </div>
+
+  <div class="pane on" id="t-paper">
+    <div class="note"><b>Maksudnya:</b> ini paper hasil crawling kedalaman 0. Setiap paper dikenali dari <b>DOI</b>-nya sendiri.
+      "Referensi" = panjang daftar pustakanya (kedalaman 1), "sitasi global" = berapa kali paper itu dikutip di seluruh OpenAlex.
+      Klik sebuah paper untuk membuka bibliografinya. Referensi yang <span class="pill r">kuning</span> juga dikutip paper lain di korpus,
+      dan referensi seperti inilah yang membentuk ko-sitasi dan kopling.</div>
+    <div class="scroll" id="paperList"></div>
+  </div>
+  <div class="pane" id="t-top">
+    <div class="note"><b>Maksudnya:</b> dari semua referensi unik, hanya sebagian kecil yang dikutip oleh 2 paper atau lebih. Referensi ini adalah
+      "bacaan bersama" para penulis di topik ini, dan semakin banyak pengutipnya, semakin besar kemungkinan karya itu menjadi <b>fondasi</b> topik
+      (misalnya dataset, metode representasi teks, atau studi klasifikasi video sebelumnya).</div>
+    <div class="scroll"><table id="tblTop"></table></div>
+  </div>
+  <div class="pane" id="t-coc">
+    <div class="note"><b>Maksudnya:</b> dua referensi pada satu baris <b>dikutip bersama</b> oleh paper di kolom terakhir. Keduanya tidak perlu saling
+      mengutip; cukup muncul di daftar pustaka yang sama. Jika banyak penulis berulang kali mengutip A dan B bersama, komunitas ilmiah menganggap A dan B
+      berkaitan. <b>Bobot</b> = jumlah paper yang mengutip keduanya. Atur ambang minimal bobot di bawah: ambang kecil = banyak pasangan lemah,
+      ambang besar = hanya pasangan yang benar-benar sering dikutip bersama.</div>
+    <div class="cocbar">
+      <label style="margin:0">Minimal bobot ko-sitasi</label>
+      <select id="cocWt" class="cocW"></select>
+      <div class="wsum" id="wsum"></div>
+    </div>
+    <div id="cocInfo"></div>
+    <div class="scroll"><table id="tblCoc"></table></div>
+  </div>
+  <div class="pane" id="t-cpl">
+    <div class="note"><b>Maksudnya:</b> dua paper pada satu baris memiliki referensi yang sama. Semakin banyak referensi bersama, semakin mirip topik atau
+      metodenya. <b>Jaccard</b> = referensi bersama ÷ gabungan referensi keduanya (0–1), supaya paper dengan daftar pustaka panjang tidak otomatis unggul.
+      Kekuatan kopling bersifat tetap karena daftar pustaka tidak berubah.</div>
+    <div class="scroll"><table id="tblCpl"></table></div>
+  </div>
+  <div class="pane" id="t-pr">
+    <div class="note"><b>Maksudnya:</b> graf sitasi diperlakukan seperti graf hyperlink (paper = halaman pemberi link, referensi = halaman penerima link).
+      PageRank memberi skor tinggi pada node yang menerima banyak link, terutama dari node yang link keluarnya sedikit. Paper dengan daftar pustaka
+      pendek "memberi suara" lebih besar ke setiap referensinya. Rumus: <code>PR(v) = (1−d)/N + d · Σ PR(u)/out(u)</code>, dengan d = 0,85.</div>
+    <div class="scroll"><table id="tblPr"></table></div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  Data: <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> (terbuka, CC0) · Graf: force-graph + d3 ·
+  Fungsi ekstraksi diadaptasi dari <i>sitasi_graph.py</i> paket SLR. <span id="foot"></span>
+</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/force-graph@1.43.5/dist/force-graph.min.js"></script>
+<script>
+const API_BASE = window.API_BASE || (location.pathname.startsWith("/bibliometrik") ? "/bibliometrik" : "");
+const TAU = Math.PI * 2;
+const C = { paper: "#ff5ca8", ref2: "#ffd54a", ref1: "#8aa0b5", coc: "#ffd54a", cpl: "#4fd1ff", direct: "#ff5ca8", out: "#7cf2ff", in: "#ffb454" };
+const BLOCK_C = ["#ff5ca8", "#4fd1ff", "#7cf29a", "#ffd54a", "#b794f6"];
+const BLOCK_N = ["Objek", "Tugas", "Fitur", "Konteks", "Lainnya"];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = n => (n === "" || n == null) ? "–" : Number(n).toLocaleString("id-ID");
+const doiA = d => d ? `<a class="doi" href="https://doi.org/${esc(d)}" target="_blank" rel="noopener">${esc(d)}</a>` : `<span class="sub">tanpa DOI</span>`;
+const short = (s, m) => (s = String(s || "")).length > m ? s.slice(0, m - 1) + "…" : s;
+
+let SAVED = null, D = null, Graph = null;
+let mode = "cite", refMin = 2, labelMode = "auto";
+let data = { nodes: [], links: [] }, nodeById = new Map(), nb = new Map();
+let selected = null, hover = null, fitted = false;
+const refLabel = r => `${r.author || "?"} ${r.year || ""}`.trim();
+const paperOf = c => D.papers.find(p => p.code === c);
+
+/* ============================================================ ko-sitasi dengan ambang yang bisa diatur
+   Dihitung ulang di browser dari daftar referensi tiap paper (tanpa crawling ulang):
+   setiap paper menambah bobot +1 pada semua pasangan referensi di daftar pustakanya. */
+const TABLE_MAX = 500, GRAPH_EDGE_MAX = 3000;
+let cocW = 2, COC = [], COC_COUNT = {}, MAXW = 0, PAIRS = new Map();
+
+function prepCocite() {
+  PAIRS = new Map();
+  for (const p of D.papers) {
+    const r = [...new Set(p.refs)].sort();
+    for (let i = 0; i < r.length; i++) for (let j = i + 1; j < r.length; j++) {
+      const key = r[i] + "|" + r[j], v = PAIRS.get(key);
+      if (v) v.push(p.code); else PAIRS.set(key, [p.code]);
+    }
+  }
+  const hist = {}; MAXW = 0;
+  for (const v of PAIRS.values()) { hist[v.length] = (hist[v.length] || 0) + 1; if (v.length > MAXW) MAXW = v.length; }
+  COC_COUNT = {}; let acc = 0;
+  for (let w = MAXW; w >= 1; w--) { acc += hist[w] || 0; COC_COUNT[w] = acc; }
+  cocW = Math.min(D.meta.min_cocite || 2, Math.max(MAXW, 1));
+  const opts = Array.from({ length: Math.max(MAXW + 1, 3) }, (_, i) => i + 1)
+    .map(w => `<option value="${w}">Ko-sitasi ≥ ${w} (${fmt(COC_COUNT[w] || 0)} pasangan)</option>`).join("");
+  document.querySelectorAll(".cocW").forEach(s => { s.innerHTML = opts; });
+  computeCocite();
+}
+
+function computeCocite() {
+  const out = [];
+  for (const [key, v] of PAIRS) if (v.length >= cocW) { const [x, y] = key.split("|"); out.push([x, y, v.length, v]); }
+  out.sort((x, y) => y[2] - x[2] || x[0].localeCompare(y[0]));
+  COC = out;
+  document.querySelectorAll(".cocW").forEach(s => { s.value = cocW; });
+}
+
+function setCocW(w) {
+  cocW = +w; computeCocite(); renderCocTable(); renderStats();
+  if (mode === "coc") loadGraph();
+}
+
+/* ============================================================ kata kunci */
+function splitTop(s, op) {
+  const out = []; let depth = 0, cur = "", i = 0, re = new RegExp(`^\\s+${op}\\s+`, "i");
+  while (i < s.length) {
+    const ch = s[i];
+    if (ch === "(") depth++;
+    if (ch === ")") depth--;
+    if (depth === 0) { const m = s.slice(i).match(re); if (m) { out.push(cur.trim()); cur = ""; i += m[0].length; continue; } }
+    cur += ch; i++;
+  }
+  out.push(cur.trim());
+  return out.filter(Boolean);
+}
+// buang kurung luar hanya jika kurung pembuka pertama ditutup oleh karakter terakhir
+const outerWraps = s => { let d = 0; for (let i = 0; i < s.length; i++) { if (s[i] === "(") d++; else if (s[i] === ")") { d--; if (d === 0 && i < s.length - 1) return false; } } return true; };
+const unwrap = s => { s = s.trim(); while (s.startsWith("(") && s.endsWith(")") && outerWraps(s)) s = s.slice(1, -1).trim(); return s; };
+
+function renderKeywords() {
+  const q = D.meta.query, blocks = splitTop(unwrap(q), "AND"), names = D.meta.blocks || BLOCK_N;
+  const pr = (D.presets || []).find(p => p.id === D.meta.preset);
+  $("kwTitle").textContent = D.meta.preset_name ? `Kueri yang dipakai: ${D.meta.preset_name}` : "Kueri yang dipakai";
+  $("kwDesc").textContent = pr ? pr.keterangan : "";
+  $("origq").textContent = D.meta.query_origin || "";
+  $("origWrap").style.display = D.meta.query_origin ? "" : "none";
+  $("blocks").innerHTML = blocks.map((b, i) => {
+    const col = BLOCK_C[i % BLOCK_C.length], terms = splitTop(unwrap(b), "OR");
+    return (i ? `<span class="and">AND</span>` : "") + `<div class="block"><div class="bt" style="color:${col}">Blok ${i + 1} · ${esc(names[i] || "Lainnya")}</div>
+      <div class="terms">${terms.map((t, j) => (j ? `<span class="op">OR</span>` : "") + `<span class="term" style="color:${col};border-color:${col}55;background:${col}12">${esc(t.replace(/^"|"$/g, ""))}</span>`).join("")}</div></div>`;
+  }).join("");
+  $("rawq").textContent = q;
+  const m = D.meta, s = D.stats, si = m.source_info || {};
+  const badge = x => !x ? `<span class="st off">tidak dipakai</span>`
+    : x.status === "ok" ? `<span class="st ok">✓ ${fmt(x.found_total)} cocok</span>`
+    : `<span class="st ${x.status === "error" ? "no" : "off"}" title="${esc(x.message || "")}">${x.status === "error" ? "✕ gagal" : "dilewati"}</span>`;
+  $("stOA").innerHTML = badge(si.openalex); $("stSC").innerHTML = badge(si.scopus);
+  const line = (name, x, extra) => !x ? `<span class="sub">tidak dipilih</span>`
+    : x.status === "ok" ? `<b style="color:#fff">${fmt(x.found_total)}</b> cocok → diambil ${x.taken}${extra || ""}`
+    : `<span style="color:#ff7b7b">${esc(x.message || x.status)}</span>`;
+  const sc = si.scopus, scExtra = sc && sc.status === "ok" ? ` → ${sc.used} punya daftar referensi di OpenAlex` : "";
+  $("kv").innerHTML = `<span>Sumber</span><span>${esc(m.source || "OpenAlex")}</span>
+    <span>OpenAlex</span><span>${line("OpenAlex", si.openalex)}</span>
+    <span>Scopus</span><span>${line("Scopus", sc, scExtra)}</span>
+    <span>Gabungan</span><span><b style="color:#fff">${s.papers}</b> paper unik (OpenAlex ${s.from_openalex ?? s.papers}, Scopus ${s.from_scopus ?? 0}, ada di keduanya ${s.overlap ?? 0})</span>
+    <span>Filter</span><span>tahun ${m.years[0]}–${m.years[1]} · artikel/prosiding · bahasa Inggris</span>
+    <span>Tanggal crawling</span><span>${esc(m.date)}</span>`;
+}
+
+/* ============================================================ render utama */
+function render() {
+  const m = D.meta, s = D.stats;
+  prepCocite();
+  renderKeywords();
+  const si = m.source_info || {}, parts = [];
+  if (si.openalex?.status === "ok") parts.push(`OpenAlex <strong>${si.openalex.taken}</strong> dari ${fmt(si.openalex.found_total)}`);
+  if (si.scopus?.status === "ok") parts.push(`Scopus <strong>${si.scopus.used}</strong> dari ${fmt(si.scopus.found_total)}`);
+  $("f2").innerHTML = `${parts.join(" + ") || "OpenAlex"} → digabung jadi <strong>${s.papers}</strong> paper unik (duplikat dibuang lewat DOI).`;
+  $("f3").innerHTML = `<strong>${fmt(s.total_citations)}</strong> sitasi keluar menuju <strong>${fmt(s.unique_refs)}</strong> referensi unik (${s.requests} request API).`;
+  renderStats();
+  renderTables();
+  $("foot").textContent = `· Crawling ${m.date}, ${s.requests} request API.`;
+  loadGraph();
+}
+
+function renderStats() {
+  const m = D.meta, s = D.stats;
+  $("f4").innerHTML = `<strong>${fmt(COC.length)}</strong> pasangan ko-sitasi (bobot ≥ ${cocW}), <strong>${s.coupling_pairs}</strong> pasangan kopling, dan PageRank dihitung.`;
+  const st = [
+    [s.papers, "Paper (kedalaman 0)", `Paper unik hasil gabungan OpenAlex (${s.from_openalex ?? s.papers}) dan Scopus (${s.from_scopus ?? 0}); ${s.overlap ?? 0} ditemukan di keduanya. Dibatasi agar komputasi ringan.`, "var(--pink)"],
+    [s.total_citations, "Total sitasi keluar", `Jumlah pasangan paper → referensi, yaitu jumlah panah di graf sitasi langsung. Rata-rata ${String(s.avg_refs).replace(".", ",")} referensi per paper.`, "var(--cyan2)"],
+    [s.unique_refs, "Referensi unik (kedalaman 1)", "Jumlah karya berbeda di seluruh daftar pustaka. Referensi yang dikutip beberapa paper dihitung sekali (dikenali lewat DOI / ID OpenAlex).", "var(--yellow)"],
+    [s.refs_cited_2plus, "Referensi dikutip ≥ 2 paper", "Referensi yang muncul di lebih dari satu daftar pustaka. Hanya referensi seperti ini yang bisa membentuk ko-sitasi.", "var(--orange)"],
+    [COC.length, `Pasangan ko-sitasi (bobot ≥ ${cocW})`, `Pasangan referensi yang dikutip bersama oleh minimal ${cocW} paper. Ambangnya bisa diubah (≥ 1 = ${fmt(COC_COUNT[1] || 0)} pasangan, bobot tertinggi di data ini = ${MAXW}).`, "var(--yellow)"],
+    [s.coupling_pairs, "Pasangan kopling", "Pasangan paper di korpus yang punya minimal satu referensi yang sama.", "var(--sky)"],
+    [s.direct_links, "Saling mengutip dalam korpus", "Kasus satu paper korpus mengutip paper korpus lain, dicocokkan lewat ID/DOI paper itu sendiri.", "var(--green)"],
+    [s.found_total, "Total hasil kueri (semua sumber)", `Paper yang cocok dengan kueri sebelum dibatasi: ${Object.entries(m.source_info || {}).filter(([, x]) => x.status === "ok").map(([k, x]) => `${k === "scopus" ? "Scopus" : "OpenAlex"} ${fmt(x.found_total)}`).join(", ") || "-"}. Menunjukkan luasnya topik.`, "var(--violet)"],
+  ];
+  $("stats").innerHTML = st.map(([n, l, p, c]) => `<div class="stat" style="--c:${c}"><div class="num">${fmt(n)}</div><div class="lbl">${l}</div><p>${p}</p></div>`).join("");
+}
+
+function renderCocTable() {
+  $("tc3").textContent = fmt(COC.length);
+  $("wsum").innerHTML = Array.from({ length: Math.max(MAXW + 1, 3) }, (_, i) => i + 1).map(w =>
+    `<span class="wchip${w === cocW ? " on" : ""}${COC_COUNT[w] ? "" : " zero"}" data-w="${w}">≥ ${w}<b>${fmt(COC_COUNT[w] || 0)}</b></span>`).join("");
+  let info = "";
+  if (!COC.length) {
+    info = `<div class="note warn"><b>Tidak ada pasangan ko-sitasi dengan bobot ≥ ${cocW}.</b> Artinya tidak ada dua referensi yang dikutip bersama oleh
+      ${cocW} paper atau lebih. Bobot tertinggi di data ini adalah <b>${MAXW}</b>${MAXW ? ` (${fmt(COC_COUNT[MAXW])} pasangan)` : ""}. Turunkan ambang,
+      atau crawling dengan jumlah paper lebih banyak supaya peluang referensi dikutip bersama lebih besar.</div>`;
+  } else if (cocW === 1) {
+    info = `<div class="note warn"><b>Ambang ≥ 1 menghasilkan ${fmt(COC.length)} pasangan.</b> Hampir semuanya hanya karena dua referensi kebetulan ada di
+      daftar pustaka paper yang sama, jadi hubungannya lemah. Tabel menampilkan ${fmt(Math.min(TABLE_MAX, COC.length))} pasangan teratas, graf menampilkan
+      maksimal ${fmt(GRAPH_EDGE_MAX)} garis.</div>`;
+  } else if (COC.length > TABLE_MAX) {
+    info = `<div class="note"><b>Info:</b> ditampilkan ${fmt(TABLE_MAX)} dari ${fmt(COC.length)} pasangan dengan bobot tertinggi.</div>`;
+  }
+  $("cocInfo").innerHTML = info;
+  $("tblCoc").innerHTML = `<thead><tr><th>Referensi A</th><th>Referensi B</th><th class="n">Bobot</th><th>Dikutip bersama oleh</th></tr></thead><tbody>` +
+    (COC.slice(0, TABLE_MAX).map(([x, y, k, both]) => `<tr class="click" data-id="${x}"><td>${esc(D.refs[x].title)}<div class="sub">${esc(refLabel(D.refs[x]))}</div></td>
+      <td>${esc(D.refs[y].title)}<div class="sub">${esc(refLabel(D.refs[y]))}</div></td><td class="n"><b style="color:var(--yellow)">${k}</b></td>
+      <td>${both.map(c => `<span class="pill p" title="${esc(paperOf(c).title)}">${c}</span>`).join("")}</td></tr>`).join("")
+      || `<tr><td colspan="4" class="sub">Tidak ada pasangan untuk ambang ini.</td></tr>`) + "</tbody>";
+}
+
+/* ============================================================ tabel */
+function renderTables() {
+  $("tc1").textContent = D.papers.length; $("tc2").textContent = D.top_refs.length;
+  $("tc4").textContent = D.coupling.length;
+  renderCocTable();
+
+  $("paperList").innerHTML = D.papers.map(p => {
+    const refs = p.refs.map(r => D.refs[r]).sort((a, b) => b.citers.length - a.citers.length);
+    const items = refs.map(r => {
+      const o = r.citers.filter(c => c !== p.code);
+      return `<li class="${o.length ? "shared" : ""}">${esc(r.title)} <span class="sub">— ${esc(refLabel(r))}</span> ${doiA(r.doi)}
+        ${o.length ? `<span class="pill r">juga dikutip ${o.join(", ")}</span>` : ""}</li>`;
+    }).join("");
+    const shared = refs.filter(r => r.citers.length > 1).length;
+    return `<details><summary><span class="pc">${p.code}</span>
+      <span class="t">${esc(p.title)}<br><span class="sub">${esc(p.author)} · ${p.year}${p.venue ? " · " + esc(p.venue) : ""}</span></span>
+      <span>${(p.sources || ["openalex"]).map(s => s === "scopus" ? `<span class="pill sc">Scopus</span>` : `<span class="pill oa">OpenAlex</span>`).join("")}<span class="pill s">${p.n_refs} referensi</span>${shared ? `<span class="pill r">${shared} dibagi</span>` : ""}<span class="pill p">${fmt(p.global_cites)} sitasi global</span></span></summary>
+      <div class="inner">DOI paper: ${doiA(p.doi)} · ID OpenAlex <span class="mono sub">${esc(p.id)}</span>
+        · <a href="#graf" data-focus="${p.code}">lihat di graf ↗</a><ol>${items}</ol></div></details>`;
+  }).join("");
+
+  const maxC = Math.max(1, ...D.top_refs.map(r => D.refs[r].citers.length));
+  $("tblTop").innerHTML = `<thead><tr><th>#</th><th>Referensi</th><th>Tahun</th><th>DOI</th><th>Dikutip oleh</th><th class="n">Jumlah</th><th class="n">Sitasi global</th></tr></thead><tbody>` +
+    (D.top_refs.map((rid, i) => { const r = D.refs[rid];
+      return `<tr class="click" data-id="${rid}"><td class="rank">#${i + 1}</td><td>${esc(r.title)}<div class="sub">${esc(r.author)}${r.venue ? " · " + esc(r.venue) : ""}</div>
+        <div class="bar"><i style="width:${r.citers.length / maxC * 100}%"></i></div></td><td>${r.year}</td><td>${doiA(r.doi)}</td>
+        <td>${r.citers.map(c => `<span class="pill p">${c}</span>`).join("")}</td><td class="n"><b>${r.citers.length}</b></td><td class="n">${fmt(r.global_cites)}</td></tr>`; }).join("")
+      || `<tr><td colspan="7" class="sub">Tidak ada referensi yang dikutip lebih dari satu paper.</td></tr>`) + "</tbody>";
+
+  $("tblCpl").innerHTML = `<thead><tr><th>Paper A</th><th>Paper B</th><th class="n">Ref. bersama</th><th class="n">Jaccard</th><th>Referensi yang dibagi</th></tr></thead><tbody>` +
+    (D.coupling.map(([a, b, k, j, sh]) => `<tr class="click" data-id="${a}"><td><span class="pc">${a}</span> ${esc(paperOf(a).title)}</td>
+      <td><span class="pc">${b}</span> ${esc(paperOf(b).title)}</td><td class="n"><b style="color:var(--sky)">${k}</b></td><td class="n">${String(j).replace(".", ",")}</td>
+      <td class="sub">${sh.map(r => esc(refLabel(D.refs[r]))).join("; ")}</td></tr>`).join("")
+      || `<tr><td colspan="5" class="sub">Tidak ada paper yang berbagi referensi.</td></tr>`) + "</tbody>";
+
+  const maxPr = Math.max(1e-12, ...D.top_pagerank.map(r => D.refs[r].pr));
+  $("tblPr").innerHTML = `<thead><tr><th>Rank</th><th>Referensi</th><th>Tahun</th><th class="n">Dikutip (in-degree)</th><th class="n">PageRank</th><th>DOI</th></tr></thead><tbody>` +
+    D.top_pagerank.map((rid, i) => { const r = D.refs[rid];
+      return `<tr class="click" data-id="${rid}"><td class="rank">#${i + 1}</td><td>${esc(r.title)}<div class="sub">${esc(r.author)}</div><div class="bar"><i style="width:${r.pr / maxPr * 100}%"></i></div></td>
+        <td>${r.year}</td><td class="n">${r.citers.length} <span class="sub">(${r.citers.join(", ")})</span></td><td class="n"><b>${r.pr.toFixed(5)}</b></td><td>${doiA(r.doi)}</td></tr>`; }).join("") + "</tbody>";
+}
+
+/* ============================================================ graf */
+const EXPLAIN = {
+  cite: `<b>Sitasi langsung:</b> node <b style="color:${C.paper}">pink</b> = paper (kedalaman 0), node <b style="color:${C.ref2}">kuning</b> = referensi (kedalaman 1).
+         Panah = "paper mengutip referensi". Ukuran referensi sebanding dengan jumlah paper pengutipnya, jadi referensi yang banyak dikutip menjadi titik temu di tengah.`,
+  coc: `<b>Ko-sitasi:</b> node = referensi yang dikutip ≥ 2 paper. Garis = dua referensi pernah dikutip bersama; makin tebal, makin sering.
+        Referensi yang terhubung rapat membentuk satu kelompok fondasi. Node tanpa garis berarti tidak pernah dikutip bersama referensi lain ≥ 2 kali.`,
+  cpl: `<b>Kopling bibliografis:</b> node = paper. Garis = kedua paper berbagi referensi; makin tebal, makin banyak referensi bersama.
+        Paper yang terhubung kuat kemungkinan membahas tema yang sama, sedangkan paper yang terisolasi memakai literatur yang berbeda.`,
+};
+
+function buildData() {
+  const nodes = [], links = [], add = n => nodes.push(n);
+  if (mode === "cite") {
+    D.papers.forEach(p => add({ id: p.code, kind: "paper", label: p.code, title: p.title, r: 8, color: C.paper }));
+    const show = new Set();
+    D.papers.forEach(p => p.refs.forEach(r => { if (D.refs[r].citers.length >= refMin) show.add(r); }));
+    show.forEach(r => { const R = D.refs[r], k = R.citers.length;
+      add({ id: r, kind: "ref", label: refLabel(R), title: R.title, r: k >= 2 ? 3 + k * 2.2 : 2.2, color: k >= 2 ? C.ref2 : C.ref1, strong: k >= 2 }); });
+    D.papers.forEach(p => p.refs.forEach(r => { if (show.has(r)) links.push({ source: p.code, target: r, w: 1, arrow: true, color: "70,200,255" }); }));
+  } else if (mode === "coc") {
+    // node: referensi yang dikutip >= ambang (kalau ambang 1, hanya yang ikut di garis teratas supaya tidak berat)
+    const E = COC.slice(0, GRAPH_EDGE_MAX), ids = new Set();
+    if (cocW >= 2) Object.keys(D.refs).forEach(r => { if (D.refs[r].citers.length >= cocW) ids.add(r); });
+    E.forEach(([x, y]) => { ids.add(x); ids.add(y); });
+    ids.forEach(r => { const R = D.refs[r], k = R.citers.length;
+      add({ id: r, kind: "ref", label: refLabel(R), title: R.title, r: k >= 2 ? 4 + k * 2.6 : 2.5, color: k >= 2 ? C.ref2 : C.ref1, strong: k >= 2 }); });
+    E.forEach(([x, y, k]) => links.push({ source: x, target: y, w: k, color: "255,213,74" }));
+  } else {
+    const deg = {}; D.coupling.forEach(([a, b, k]) => { deg[a] = (deg[a] || 0) + k; deg[b] = (deg[b] || 0) + k; });
+    D.papers.forEach(p => add({ id: p.code, kind: "paper", label: p.code, title: p.title, r: 5 + Math.sqrt(deg[p.code] || 0) * 2, color: C.paper }));
+    D.coupling.forEach(([a, b, k]) => links.push({ source: a, target: b, w: k, color: "79,209,255" }));
+    D.direct.forEach(([a, b]) => links.push({ source: a, target: b, w: 1, arrow: true, dashed: true, color: "124,242,154" }));
+  }
+  return { nodes, links };
+}
+
+function initGraph() {
+  if (Graph) return;
+  const box = $("graphBox"), mount = $("graph");
+  Graph = ForceGraph()(mount)
+    .backgroundColor("rgba(0,0,0,0)").nodeId("id")
+    .width(box.clientWidth).height(box.clientHeight)
+    .warmupTicks(40).cooldownTicks(300).d3AlphaDecay(0.022).d3VelocityDecay(0.3)
+    .nodeRelSize(1).nodeVal(n => n.r * n.r).nodeLabel(() => "")
+    .linkColor(l => {
+      const f = selected || hover, a = l.w > 1 ? 0.55 : 0.22;
+      if (!f) return `rgba(${l.color},${mode === "cite" ? 0.18 : a})`;
+      return (l.source === f || l.target === f) ? `rgba(${l.color},.95)` : `rgba(${l.color},.04)`;
+    })
+    .linkWidth(l => { const f = selected || hover, on = f && (l.source === f || l.target === f); return (mode === "cite" ? 0.6 : 0.8 + l.w * 1.4) * (on ? 2 : 1); })
+    .linkLineDash(l => l.dashed ? [4, 3] : null)
+    .linkDirectionalArrowLength(l => l.arrow ? ((selected || hover) && (l.source === (selected || hover) || l.target === (selected || hover)) ? 5 : (mode === "cpl" ? 4 : 0)) : 0)
+    .linkDirectionalArrowRelPos(1)
+    .linkDirectionalArrowColor(l => `rgba(${l.color},.95)`)
+    .linkDirectionalParticles(l => selected && (l.source === selected || l.target === selected) ? 2 : 0)
+    .linkDirectionalParticleWidth(2.2)
+    .linkDirectionalParticleColor(l => l.source === selected ? C.out : C.in)
+    .linkCanvasObjectMode(() => "after")
+    .linkCanvasObject((l, ctx, scale) => {
+      if (mode === "cite" || l.dashed) return;
+      const f = selected || hover;
+      if (!(f && (l.source === f || l.target === f)) && scale < 2.2) return;
+      const x = (l.source.x + l.target.x) / 2, y = (l.source.y + l.target.y) / 2, fs = 10 / scale;
+      ctx.font = `700 ${fs}px system-ui`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillStyle = "rgba(4,14,26,.9)"; ctx.beginPath(); ctx.arc(x, y, fs * 0.9, 0, TAU); ctx.fill();
+      ctx.fillStyle = `rgb(${l.color})`; ctx.fillText(String(l.w), x, y + fs * 0.05);
+    })
+    .nodeCanvasObject(drawNode)
+    .nodePointerAreaPaint((n, col, ctx) => { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(n.x, n.y, n.r + 2, 0, TAU); ctx.fill(); })
+    .onNodeHover(n => { hover = n || null; mount.style.cursor = n ? "pointer" : ""; showTip(n); })
+    .onNodeClick(n => select(selected === n ? null : n, false))
+    .onNodeDragEnd(n => { n.fx = n.x; n.fy = n.y; })
+    .onBackgroundClick(() => select(null, false))
+    .onEngineStop(() => { if (!fitted) { Graph.zoomToFit(600, 60); fitted = true; } });
+
+  box.addEventListener("mousemove", e => {
+    const r = box.getBoundingClientRect(), t = $("tip");
+    t.style.left = Math.max(4, Math.min(e.clientX - r.left + 14, r.width - t.offsetWidth - 8)) + "px";
+    t.style.top = Math.max(4, Math.min(e.clientY - r.top + 14, r.height - t.offsetHeight - 8)) + "px";
+  });
+  new ResizeObserver(() => Graph.width(box.clientWidth).height(box.clientHeight)).observe(box);
+}
+
+function isNb(n) { const f = selected || hover; return !!f && (n === f || nb.get(f.id)?.has(n.id)); }
+
+function drawNode(n, ctx, scale) {
+  const f = selected || hover; let alpha = 1;
+  if (f && !isNb(n)) alpha = selected ? 0.12 : 0.3;
+  if (alpha > 0.5) { ctx.globalAlpha = 0.15; ctx.fillStyle = n.color; ctx.beginPath(); ctx.arc(n.x, n.y, n.r * 2, 0, TAU); ctx.fill(); }
+  ctx.globalAlpha = alpha;
+  const glow = n === selected || n === hover || n.kind === "paper" || (n.strong && n.r > 8);
+  if (glow) { ctx.shadowColor = n.color; ctx.shadowBlur = n === selected || n === hover ? 20 : 10; }
+  ctx.fillStyle = n.color; ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, TAU); ctx.fill(); ctx.shadowBlur = 0;
+  if (n.r > 3.5) { ctx.fillStyle = "rgba(255,255,255,.3)"; ctx.beginPath(); ctx.arc(n.x - n.r * .3, n.y - n.r * .3, n.r * .34, 0, TAU); ctx.fill(); }
+  if (n === selected || n === hover) { ctx.lineWidth = 1.4 / scale; ctx.strokeStyle = "#fff"; ctx.beginPath(); ctx.arc(n.x, n.y, n.r + 2 / scale, 0, TAU); ctx.stroke(); }
+  if (n.kind === "paper") {
+    const fs = Math.max(n.r * 0.85, 7 / scale);
+    ctx.font = `700 ${fs}px system-ui`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#fff";
+    ctx.fillText(n.label, n.x, n.y + fs * 0.05);
+  }
+  if (labelMode !== "off") {
+    let txt = null, strong = false;
+    if (n === selected || n === hover) { txt = short(n.title, 60); strong = true; }
+    else if (alpha === 1 && n.kind === "ref") {
+      if (labelMode === "all" || (f && isNb(n)) || (n.strong && scale > 1.1) || scale > 3.5) txt = short(n.label, 26);
+    } else if (alpha === 1 && n.kind === "paper" && f && isNb(n) && scale > 1.6) txt = short(n.title, 40);
+    if (txt) drawLabel(ctx, txt, n.x, n.y + n.r + 3 / scale, scale, strong);
+  }
+  ctx.globalAlpha = 1;
+}
+
+function drawLabel(ctx, text, x, y, scale, strong) {
+  const fs = (strong ? 12 : 10) / scale, pad = 3 / scale;
+  ctx.font = `${strong ? 600 : 400} ${fs}px system-ui`;
+  const w = ctx.measureText(text).width;
+  ctx.fillStyle = "rgba(4,14,26,.85)"; ctx.fillRect(x - w / 2 - pad, y, w + pad * 2, fs + pad * 1.6);
+  ctx.fillStyle = "#e8f6ff"; ctx.textAlign = "center"; ctx.textBaseline = "top"; ctx.fillText(text, x, y + pad * .8);
+}
+
+function showTip(n) {
+  const t = $("tip");
+  if (!n) { t.style.display = "none"; return; }
+  if (n.kind === "paper") { const p = paperOf(n.id);
+    t.innerHTML = `<b>${p.code} · ${esc(p.title)}</b><br>${esc(p.author)} ${p.year} · ${p.n_refs} referensi · ${fmt(p.global_cites)} sitasi global<br><span class="sub">klik untuk detail</span>`;
+  } else { const r = D.refs[n.id];
+    t.innerHTML = `<b>${esc(r.title)}</b><br>${esc(refLabel(r))} · dikutip ${r.citers.length} paper (${r.citers.join(", ")})<br>PageRank ${r.pr.toFixed(5)} · <span class="sub">klik untuk detail</span>`;
+  }
+  t.style.display = "block";
+}
+
+function select(n, cam) {
+  selected = n || null; showPanel(selected);
+  if (selected && cam) { Graph.centerAt(n.x, n.y, 600); if (Graph.zoom() < 2.2) Graph.zoom(2.6, 600); }
+}
+
+function itemList(arr) { return arr.map(([id, txt, extra]) => `<div class="it" data-id="${esc(id)}">${txt}${extra ? ` <i>${extra}</i>` : ""}</div>`).join("") || `<div class="sub" style="padding:4px 6px">Tidak ada</div>`; }
+
+function showPanel(n) {
+  const panel = $("panel");
+  if (!n) { panel.classList.remove("show"); return; }
+  if (n.kind === "paper") {
+    const p = paperOf(n.id), cpl = D.coupling.filter(c => c[0] === p.code || c[1] === p.code);
+    const refs = p.refs.map(r => D.refs[r]).filter(r => r.citers.length > 1).sort((a, b) => b.citers.length - a.citers.length);
+    $("pTitle").innerHTML = `<span style="color:${C.paper}">${p.code}</span> · ${esc(p.title)}`;
+    $("pBody").innerHTML = `<div class="sub" style="margin-top:6px">${esc(p.author)} · ${p.year}${p.venue ? " · " + esc(p.venue) : ""}</div>
+      <div style="margin-top:6px">Ditemukan di: ${(p.sources || ["openalex"]).map(s => s === "scopus" ? `<span class="pill sc">Scopus</span>` : `<span class="pill oa">OpenAlex</span>`).join("")}</div>
+      <div style="margin-top:6px">DOI: ${doiA(p.doi)}</div>
+      <div class="pst"><div><b>${p.n_refs}</b><span>Referensi (outlink)</span></div><div><b>${fmt(p.global_cites)}</b><span>Sitasi global</span></div>
+        <div><b>${refs.length}</b><span>Ref. dibagi dgn paper lain</span></div><div><b>${cpl.length}</b><span>Pasangan kopling</span></div></div>
+      <h4 style="color:${C.cpl}">Berbagi referensi dengan</h4>${itemList(cpl.map(c => { const o = c[0] === p.code ? c[1] : c[0]; return [o, `<b>${o}</b> ${esc(short(paperOf(o).title, 60))}`, `${c[2]} ref`]; }))}
+      <h4 style="color:${C.ref2}">Referensi yang juga dikutip paper lain</h4>${itemList(refs.map(r => [r.id, esc(short(r.title, 70)), `${r.citers.length}×`]))}`;
+  } else {
+    const r = D.refs[n.id], coc = COC.filter(c => c[0] === r.id || c[1] === r.id).slice(0, 60);
+    $("pTitle").textContent = r.title;
+    $("pBody").innerHTML = `<div class="sub" style="margin-top:6px">${esc(r.author)} · ${r.year}${r.venue ? " · " + esc(r.venue) : ""}</div>
+      <div style="margin-top:6px">DOI: ${doiA(r.doi)}</div>
+      <div class="pst"><div><b>${r.citers.length}</b><span>Dikutip paper (inlink)</span></div><div><b>${r.pr.toFixed(5)}</b><span>PageRank</span></div>
+        <div><b>${fmt(r.global_cites)}</b><span>Sitasi global</span></div><div><b>${coc.length}</b><span>Ko-sitasi (≥ ${cocW})</span></div></div>
+      <h4 style="color:${C.in}">Dikutip oleh</h4>${itemList(r.citers.map(c => [c, `<b>${c}</b> ${esc(short(paperOf(c).title, 60))}`]))}
+      ${coc.length ? `<h4 style="color:${C.ref2}">Sering dikutip bersama</h4>${itemList(coc.map(c => { const o = c[0] === r.id ? c[1] : c[0]; return [o, esc(short(D.refs[o].title, 60)), `bobot ${c[2]}`]; }))}` : ""}`;
+  }
+  panel.classList.add("show"); panel.scrollTop = 0;
+}
+
+function loadGraph() {
+  initGraph();
+  document.querySelectorAll("#mode button").forEach(b => b.classList.toggle("on", b.dataset.g === mode));
+  $("refFilter").style.display = mode === "cite" ? "" : "none";
+  $("cocWg").style.display = mode === "coc" ? "" : "none";
+  let extra = "";
+  if (mode === "coc") {
+    if (!COC.length) extra = `<div class="note warn" style="margin:8px 0 0"><b>Tidak ada pasangan ko-sitasi dengan bobot ≥ ${cocW}.</b> Bobot tertinggi di data ini = ${MAXW}. Turunkan ambang di menu atas.</div>`;
+    else if (COC.length > GRAPH_EDGE_MAX) extra = `<div class="note warn" style="margin:8px 0 0"><b>Info:</b> ada ${fmt(COC.length)} pasangan; graf hanya menggambar ${fmt(GRAPH_EDGE_MAX)} garis pertama supaya browser tidak berat. Naikkan ambang untuk graf yang lebih jelas.</div>`;
+  }
+  const txt = mode === "coc" ? EXPLAIN.coc.replace(/≥ 2/g, `≥ ${cocW}`) : EXPLAIN[mode];
+  $("gexp").innerHTML = txt + ` <span class="sub">${mode === "coc" ? `Ambang saat ini: bobot ≥ ${cocW} (ubah di menu atas).` : ""}</span>` + extra;
+  selected = hover = null; showPanel(null); fitted = false;
+  data = buildData();
+  nodeById = new Map(data.nodes.map(n => [n.id, n]));
+  nb = new Map(data.nodes.map(n => [n.id, new Set()]));
+  data.links.forEach(l => { nb.get(l.source).add(l.target); nb.get(l.target).add(l.source); });
+  $("cN").textContent = fmt(data.nodes.length); $("cL").textContent = fmt(data.links.length);
+  const leg = {
+    cite: [["dot", C.paper, `Paper · kedalaman 0 (${D.papers.length})`], ["dot", C.ref2, "Referensi dikutip ≥ 2 paper"], ...(refMin === 1 ? [["dot", C.ref1, "Referensi dikutip 1 paper"]] : []), ["line", "#46c8ff", "Paper mengutip referensi"]],
+    coc: [["dot", C.ref2, "Referensi (ukuran = jumlah pengutip)"], ["line", C.coc, "Dikutip bersama (tebal = bobot)"]],
+    cpl: [["dot", C.paper, "Paper (ukuran = total kopling)"], ["line", C.cpl, "Berbagi referensi (tebal = jumlah)"], ...(D.direct.length ? [["line", "#7cf29a", "Mengutip langsung (putus-putus)"]] : [])],
+  }[mode];
+  $("legend").innerHTML = `<div class="tt">Keterangan</div>` + leg.map(([k, c, t]) => `<div class="lg"><span class="${k}" style="background:${c};box-shadow:0 0 6px ${c}"></span>${t}</div>`).join("");
+  Graph.graphData({ nodes: data.nodes.map(n => ({ ...n })), links: data.links.map(l => ({ ...l })) });
+  // ambil objek node yang dipakai force-graph
+  nodeById = new Map(Graph.graphData().nodes.map(n => [n.id, n]));
+  const dense = data.links.length > 400;
+  Graph.d3Force("charge").strength(n => -(dense ? 35 : 70) * (0.5 + n.r / 8)).distanceMax(420);
+  Graph.d3Force("link").distance(l => mode === "cite" ? 34 : 60 / Math.sqrt(l.w)).strength(mode === "cite" ? 0.35 : 0.6);
+  Graph.d3Force("collide", d3.forceCollide(n => n.r + 2).strength(0.9));
+  Graph.d3ReheatSimulation();
+}
+
+function focusId(id) {
+  const isRef = !!D.refs[id];
+  if (isRef) {
+    const k = D.refs[id].citers.length;
+    if (mode === "cpl" || (mode === "coc" && !COC.some(c => c[0] === id || c[1] === id))) mode = "cite";
+    if (mode === "cite" && k < refMin) { refMin = 1; $("refFilter").value = "1"; }
+  } else if (mode === "coc") mode = "cite";
+  if (!nodeById.has(id) || mode !== currentMode) { currentMode = mode; loadGraph(); }
+  $("graf").scrollIntoView({ behavior: "smooth" });
+  setTimeout(() => { const n = nodeById.get(id); if (n) select(n, true); }, Graph && fitted ? 400 : 1600);
+}
+let currentMode = mode;
+
+/* ============================================================ event */
+document.querySelectorAll("#mode button").forEach(b => b.onclick = () => { mode = currentMode = b.dataset.g; loadGraph(); });
+$("refFilter").onchange = e => { refMin = +e.target.value; loadGraph(); };
+document.querySelectorAll(".cocW").forEach(s => s.onchange = e => setCocW(e.target.value));
+$("wsum").onclick = e => { const c = e.target.closest(".wchip"); if (c) setCocW(c.dataset.w); };
+$("labelMode").onchange = e => { labelMode = e.target.value; };
+$("btnFit").onclick = () => Graph.zoomToFit(600, 60);
+$("btnRe").onclick = () => { Graph.graphData().nodes.forEach(n => { n.fx = n.fy = undefined; }); fitted = false; Graph.d3ReheatSimulation(); };
+$("btnFs").onclick = () => { const c = $("graphCard"); document.fullscreenElement ? document.exitFullscreen() : c.requestFullscreen?.(); };
+$("pClose").onclick = () => select(null, false);
+$("pBody").onclick = e => { const it = e.target.closest(".it"); if (!it) return; const n = nodeById.get(it.dataset.id); n ? select(n, true) : focusId(it.dataset.id); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") select(null, false); });
+document.addEventListener("click", e => {
+  const tr = e.target.closest("tr.click[data-id]"); if (tr && !e.target.closest("a")) focusId(tr.dataset.id);
+  const fa = e.target.closest("[data-focus]"); if (fa) { e.preventDefault(); focusId(fa.dataset.focus); }
+  if (!e.target.closest(".search")) $("sugg").style.display = "none";
+});
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.id === "t-" + b.dataset.t));
+});
+
+// pencarian node
+const sq = $("sq"), sg = $("sugg");
+sq.addEventListener("input", () => {
+  const v = sq.value.trim().toLowerCase();
+  if (!v) { sg.style.display = "none"; return; }
+  const m = Graph.graphData().nodes.filter(n => (n.title + " " + n.label).toLowerCase().includes(v)).sort((a, b) => b.r - a.r).slice(0, 8);
+  sg.innerHTML = m.map(n => `<div data-id="${esc(n.id)}"><b style="color:${n.color}">${esc(n.kind === "paper" ? n.label : n.label)}</b> ${esc(short(n.title, 70))}</div>`).join("");
+  sg.style.display = m.length ? "block" : "none";
+});
+sq.addEventListener("keydown", e => { if (e.key === "Enter") { const f = sg.querySelector("div"); if (f) f.click(); } });
+sg.onclick = e => { const d = e.target.closest("div[data-id]"); if (!d) return; sg.style.display = "none"; sq.value = ""; select(nodeById.get(d.dataset.id), true); };
+
+// nav aktif
+const secs = [...document.querySelectorAll("main section")];
+addEventListener("scroll", () => {
+  let cur = secs[0].id; secs.forEach(s => { if (s.getBoundingClientRect().top < 120) cur = s.id; });
+  document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + cur));
+}, { passive: true });
+
+// crawling baru
+$("f").onsubmit = async ev => {
+  ev.preventDefault();
+  const btn = $("go"), st = $("status");
+  if (!$("sOA").checked && !$("sSC").checked) { st.className = "err"; st.textContent = "Pilih minimal satu sumber (OpenAlex atau Scopus)."; return; }
+  btn.disabled = true; btn.textContent = "Sedang crawling..."; st.className = "muted";
+  st.textContent = "Crawling paper (kedalaman 0) lalu referensinya (kedalaman 1)... biasanya 5–20 detik.";
+  try {
+    const res = await fetch(API_BASE + "/api/crawl", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ preset: $("preset").value, n: +$("n").value,
+        sources: [$("sOA").checked && "openalex", $("sSC").checked && "scopus"].filter(Boolean) }) });
+    const j = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(typeof j.detail === "string" ? j.detail : (j.detail ? JSON.stringify(j.detail) : `HTTP ${res.status}`));
+    D = j; render();
+    const scI = j.meta.source_info?.scopus;
+    st.textContent = `Selesai: ${j.stats.papers} paper (OpenAlex ${j.stats.from_openalex}, Scopus ${j.stats.from_scopus}), ${j.stats.unique_refs} referensi unik, ${j.stats.requests} request.`
+      + (scI && scI.status === "error" ? ` Scopus dilewati: ${scI.message}` : "");
+    $("ringkasan").scrollIntoView({ behavior: "smooth" });
+  } catch (e) { st.className = "err"; st.textContent = "Gagal: " + e.message; }
+  finally { btn.disabled = false; btn.textContent = "Mulai Crawling"; }
+};
+function fillPresets() {
+  const ps = D.presets || [];
+  $("preset").innerHTML = ps.map(p => `<option value="${esc(p.id)}">${esc(p.nama)}</option>`).join("");
+  $("preset").value = D.meta.preset || (ps[0] && ps[0].id);
+  const req = D.meta.sources_requested || ["openalex"];
+  $("sOA").checked = req.includes("openalex"); $("sSC").checked = req.includes("scopus");
+  showPreset();
+}
+function showPreset() {
+  const p = (D.presets || []).find(x => x.id === $("preset").value);
+  $("presetDesc").textContent = p ? p.keterangan : "";
+  $("yr").value = p ? `${p.tahun[0]}–${p.tahun[1]}` : "";
+}
+$("preset").onchange = showPreset;
+$("reset").onclick = () => { D = SAVED; fillPresets(); render(); $("status").className = "muted"; $("status").textContent = "Menampilkan data tersimpan."; };
+$("dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(D, null, 2)], { type: "application/json" })); a.download = "bibliometrik.json"; a.click(); };
+
+fetch(API_BASE + "/data.json").then(r => r.json()).then(j => {
+  SAVED = D = j; $("n").value = j.meta.n; fillPresets(); render();
+}).catch(err => { $("stats").innerHTML = `<div class="note warn"><b>data.json belum ada.</b> Jalankan <code>python crawl_lokal.py</code> dulu. (${esc(err.message)})</div>`; });
+</script>
+</body>
+</html>
